@@ -293,12 +293,10 @@ rice-paper-ppt/
 │   └── contact-sheet.py           # 截图拼缩略图
 └── examples/
     ├── preview.jpg                # 六页骨架预览
-    ├── wall-stagger|wave|depth|fan|coil|sec|crest|grid|fold|arc|arc-inner|sky|tarc|conc.html  # 十五式一式一页
-    ├── wall-stagger|wave|depth|fan.jpg      # 1–4 式 1280×720 整页实拍
-    ├── wall-coil.jpg              # 5 螺旋长卷式整页通栏实拍（637×720 三边出血）
-    ├── wall-sec|crest.jpg         # 6–7 式整页实拍
-    ├── wall-grid|fold|arc|arc-inner.jpg     # 8–11 式整页实拍
-    └── wall-sky.jpg              # 12 峰谷天际线式整页实拍
+    ├── wall-stagger|wave|depth|fan|coil|sec|crest|grid|fold|arc|arc-inner|sky|tarc|conc|tilt.html
+    │                              # 十五式一式一页（可运行单页成品）
+    └── wall-stagger|wave|depth|fan|coil|sec|crest|grid|fold|arc|arc-inner|sky|tarc|conc|tilt.jpg
+                                   # 十五式 1280×720 整页实拍，与上方 HTML 一一对应
 ```
 
 ## 参考资料
