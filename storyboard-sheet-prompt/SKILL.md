@@ -1,15 +1,12 @@
 ---
 name: storyboard-sheet-prompt
-version: 1.4.0
-display_name: 手绘分镜脚本提示词
-display_name_en: Storyboard Sheet Prompt
 description: "Turn one scene into a locked-consistent 16:9 hand-drawn storyboard sheet prompt: 3×3 red-ink panels with handwritten shot numbers and blue arrow notes, right-side character design panel (graphite sketch + Pixar-style 3D portrait), three handwritten note boxes. Designs every character and scene in Pixar's stylized-realistic language — silhouette-first, one shape language, eyes about a third of the face height, matte tactile materials, single warm key with one-sided rim, lifted blacks — never the five words 'in the style of Pixar'. Builds a Scene Bible internally so props, colors, light and screen axis never drift, then returns TWO paste-ready prompts — English first, then the full Chinese version built from the same constants. No JSON, no ledger, no per-cell files unless asked. 把一段情景转成手绘动画分镜脚本页的出图提示词，角色与场景强制按皮克斯风格化写实设计；触发词：分镜、分镜脚本、九宫格分镜、3×3 分镜、storyboard、角色设计页、皮克斯风格、镜头提示词、动画电影前期、情景转提示词、把这幕画成分镜。"
-metadata:
-  author: yanfang
-  philosophy: "lock the bible first, then write nine panels that all cite it — but ship one prompt, not a filing cabinet"
 ---
 
 # 手绘分镜脚本提示词
+
+**Skill type: 流程型**——一段情景进、两段提示词出的固定流程（Storyboard Sheet Prompt，v1.4.0）。
+方法论一句话：**先锁 Bible，再写九格**——所有格子引用同一份常量，只交付提示词，不做档案柜。
 
 ## 交付规则（先看这段，违反即返工）
 

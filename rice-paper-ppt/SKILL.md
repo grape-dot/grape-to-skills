@@ -1,11 +1,12 @@
 ---
 name: rice-paper-ppt
-version: 1.12.0
 description: 制作或改版「米纸质感」风格的 HTML 幻灯片时使用：1280×720 单页文件式 deck，暖米纸底 + 深林绿 + 哑光金的中式编辑版式，衬线大标题、投影级字号（正文不低于 20px，表格/代码不低于 18px），自带 theme.css 版式系统、6 页可运行骨架、十五种版式配方（含多图排版的图片墙十五式：1 齐边错落式 / 2 波浪贯通式 / 3 纵深渐进式 / 4 不对称叶片式 / 5 螺旋长卷式——内联 SVG 逐块裁形填图，整页通栏与内容页两种落位 / 6 半圆扇面式——扇骨即放射接缝 / 7 弧形切幅式——上缘左低右高单向抬起 / 8 矩阵网格式——5×3 十五格卷成圆柱面（棱柱面法：translateZ(-R) rotateY(φ) translateZ(R)，五列叠容器中点） / 9 折页长卷式与 10–11 弧幕连屏式（外弧、内弧）——共边梯形不用逐片旋转 / 12 峰谷天际线式——九扇底边对齐、高度对称起伏成峰谷，正中一扇深色主塔拔起压轴（.pk 压暗做全页锚点） / 13 四季弧线式——整页通栏左右贴边，整面一条贝塞尔弧裁出「远小近大」：顶边连续上拱左低右高、底边反向缓抬、四栏左薄右厚，金节点落在弧线上即时间轴刻度 / 14 弧形内凹式——三向出血：上缘内凹弧两侧舒展、下缘平直铺满页底左右贴边，不设页脚条 / 15 斜切折页式——六扇竖幅底边两段斜切向中央折脊收拢、中脊下漏斗托图注，曲线用 clip-path path、纵深用 perspective+rotateY、立体靠暖白拼缝、沿轮廓投影与受光差，2 / 4 的曲线按参考图逐列量得再转贝塞尔，4 左端下缘单调收束不留尖钩）、可选增强层 fx.js（无 GSAP 时自动退回纯 CSS，有 GSAP 时接管编排，并留出 WebGL / Canvas 的注册接口）与 Playwright 逐页版式审计脚本；视觉与文案双层规范、文案分语言与信息结构两份：版式层固定页码「当前/总页」、章节首页徽记（印章圆环 + 单色线稿）、视频暂停与进度条控件，文案层按 copywriting-spec.md 约束标题、句式、术语与标点，按 content-structure-spec.md 约束专业术语提炼、信息层级重构、内容压缩、章节封面定位与信息可视化，消除机械化对比句式、口语化引导语、模糊代称和空泛营销表达。适用于汇报、路演、方案宣讲、培训、分享会、文化展陈、课程等任何需要大屏投影且讲究纸感的场合，也适用于把已有同类 HTML 幻灯片按这套规范重构（放大字号、消除空旷、修溢出、重排层级、规范文案语言、给一组图排成整墙）；图片个数一维另有一张速查表——一页放几张图就查 references/image-count-layouts.md（1–10 张与超多图各有首选骨架与适配主题，与十五式「关系母题」互相校验）；examples/ 下十五式一式一页可运行示例（wall-*.html）配 1280×720 整页实拍（wall-*.jpg），是各式的风格基准，选样式后动手前先打开对应示例对照，不凭记忆手写。触发词：米纸风 PPT、中式学术风幻灯片、纸感 deck、把这份 PPT 改成米纸风格、HTML 幻灯片改版、放大字号、排得专业点、PPT 文案规范化、PPT 文案精炼、信息结构化、专业术语提炼、去掉模糊代称、章节封面精简、多图排版、几张图怎么排、一张图 / 两张图 / N 张图怎么排、这个数量怎么摆、图片墙、图片错落排布、去掉 AI 味。
-license: MIT
 ---
 
 # 米纸质感 HTML 幻灯片
+
+**Skill type: 流程型**——视觉/文案双层规范 + 五步工作流 + Playwright 审计脚本组成的流程包。
+当前版本 1.12.1（版本真源为仓库 `manifest.json`）；许可证 MIT（见根目录 `LICENSE`）。
 
 一套经 57 页真实幻灯片打磨的**演示文稿规范**，由视觉与文案两层构成，适用场合不限。
 版式层管配色、字号、版式与验收；文案层拆成两份：语言表达规范管标题、句式、术语口径与标点，
@@ -56,7 +57,7 @@ cp -r rice-paper-ppt ~/.claude/skills/
 |---|---|---|
 | Node.js ≥ 18 | 运行 `scripts/audit.js` | 常规安装 |
 | `playwright-core` + Chromium | 逐页真实渲染与截图 | `npm i -D playwright-core && npx playwright install chromium` |
-| Python 3 + Pillow | 运行 `scripts/contact-sheet.py` 拼缩略图 | `pip install pillow` |
+| Python 3 + Pillow（可选） | 运行 `tools/contact-sheet.py` 拼缩略图 | `pip install pillow` |
 
 已有 Chrome/Chromium 时不必再下载浏览器，用 `CHROME_PATH` 指过去即可；
 `playwright-core` 装在非常规位置时用 `PW_CORE` 指定模块路径。
@@ -217,7 +218,7 @@ mv <项目>/starter.html <项目>/index.html
 ```bash
 cd <项目> && python -m http.server 8000            # 起本地服务
 node <skill>/scripts/audit.js http://localhost:8000/index.html ./shots
-python <skill>/scripts/contact-sheet.py ./shots     # 拼成缩略图总览
+python <skill>/tools/contact-sheet.py ./shots      # 拼成缩略图总览
 ```
 
 `audit.js` 逐页真实渲染（1280×720，deviceScaleFactor 1），输出五类问题，
@@ -287,10 +288,11 @@ rice-paper-ppt/
 │   ├── components.md              # 类名词典 + 可复制片段（含图片墙十五式）
 │   ├── page-patterns.md           # 十五种版式配方 + 症状表
 │   ├── image-count-layouts.md     # 按图片个数选骨架：1–10 张与超多图的速查表 + 适配主题
-│   └── img/                       # 个数规则的 11 张参考图（count-01–11.jpg，对照表内嵌）
+│   └── img/                       # 个数规则的 11 张参考图（对照表内嵌）：count-01.jpg count-02.jpg count-03.jpg count-04.jpg count-05.jpg count-06.jpg count-07.jpg count-08.jpg count-09.jpg count-10.jpg count-11.jpg
 ├── scripts/
-│   ├── audit.js                   # 逐页版式审计
-│   └── contact-sheet.py           # 截图拼缩略图
+│   └── audit.js                   # 逐页版式审计
+├── tools/
+│   └── contact-sheet.py           # 截图拼缩略图（可选依赖 Pillow，非 scripts/ 标准库工具）
 └── examples/
     ├── preview.jpg                # 六页骨架预览
     ├── wall-stagger|wave|depth|fan|coil|sec|crest|grid|fold|arc|arc-inner|sky|tarc|conc|tilt.html
@@ -312,7 +314,7 @@ rice-paper-ppt/
 | `assets/starter.html` | 每次开工的起点；六类常规页的版式与措辞基准 |
 | `examples/wall-*.html` + `wall-*.jpg` | 图片墙定式后、写该页 HTML 前：打开对应式示例，取曲线 / 拼缝 / 投影 / 落位参数（十五式风格基准） |
 | `assets/fx.js` + `page-patterns.md` 第 12 节末 | 需要 GSAP / WebGL 增强时：接入约定与五条底线 |
-| `scripts/audit.js` · `scripts/contact-sheet.py` | 第 3–4 步的验收工具 |
+| `scripts/audit.js` · `tools/contact-sheet.py` | 第 3–4 步的验收工具 |
 
 ## 容易犯的错
 

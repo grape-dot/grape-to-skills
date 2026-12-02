@@ -47,7 +47,7 @@ def main():
         group = files[si:si + per]
         sheet = Image.new("RGB", (w * cols + gap * (cols + 1), h * rows + gap * (rows + 1)), (235, 232, 222))
         for k, f in enumerate(group):
-            im = Image.open(f).convert("RGB").resize((w, h), Image.LANCZOS)
+            im = Image.open(f).convert("RGB").resize((w, h), Image.Resampling.LANCZOS)
             x = gap + (k % cols) * (w + gap)
             y = gap + (k // cols) * (h + gap)
             sheet.paste(im, (x, y))

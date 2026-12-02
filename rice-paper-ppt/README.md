@@ -220,8 +220,9 @@ rice-paper-ppt/
 │   ├── page-patterns.md           # 12 种版式配方 + 空旷 / 拥挤症状表
 │   └── image-count-layouts.md     # 按图片个数选骨架：1–10 张与超多图速查 + 适配主题（含 img/ 参考图 11 张）
 ├── scripts/
-│   ├── audit.js                   # 逐页版式审计（Node + Playwright）
-│   └── contact-sheet.py           # 截图拼缩略图总览（Python + Pillow）
+│   └── audit.js                   # 逐页版式审计（Node + Playwright）
+├── tools/
+│   └── contact-sheet.py           # 截图拼缩略图总览（Python + Pillow，可选依赖）
 ├── evals/
 │   └── trigger_cases.json         # 路由用例（含触发与近邻负例）
 └── examples/
@@ -271,7 +272,7 @@ python -m http.server 8000        # 打开 http://localhost:8000
 ```bash
 npm i -D playwright-core && npx playwright install chromium   # 首次
 node <repo>/rice-paper-ppt/scripts/audit.js http://localhost:8000/index.html ./shots
-python <repo>/rice-paper-ppt/scripts/contact-sheet.py ./shots
+python <repo>/rice-paper-ppt/tools/contact-sheet.py ./shots
 ```
 
 输出示例：

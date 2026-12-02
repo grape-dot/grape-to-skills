@@ -9,12 +9,11 @@ description: >-
   (刺绣), porcelain (瓷器/青花), 文物, 玉器, 漆器 editorial themes, museum-catalog
   posters, or scroll-style layouts. Targets Midjourney, Stable Diffusion,
   DALL·E, 即梦, 通义万相.
-license: MIT
-metadata:
-  version: 1.1.0
 ---
 
 # Img Antiquity — 东方文化编辑设计图像生成
+
+**Skill type: 流程型**——「读模板 → 组装提示词 → 调图像生成」的固定流程。当前版本 1.1.0；许可证 MIT（见根目录 `LICENSE`）。
 
 ## 风格定位
 
