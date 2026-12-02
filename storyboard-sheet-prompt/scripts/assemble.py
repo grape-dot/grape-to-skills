@@ -264,14 +264,20 @@ def _panel_line(db: dict, shot: dict) -> str:
     n = shot["n"]
     framing = FRAMING_EN[shot["framing"].upper()]
     by_id = {p["id"]: p for p in db.get("props", [])}
-    pnames = [by_id[pid].get("name_en", pid) for pid in shot.get("props") or [] if pid in by_id]
+    pnames = [
+        by_id[pid].get("name_en", pid)
+        for pid in shot.get("props") or []
+        if pid in by_id
+    ]
     states = shot.get("state") or {}
     state_txt = "; ".join(
-        f"{by_id[k].get('name_en', k)} is {v.replace('_', ' ')}" for k, v in states.items() if k in by_id
+        f"{by_id[k].get('name_en', k)} is {v.replace('_', ' ')}"
+        for k, v in states.items()
+        if k in by_id
     )
     arrow = (shot.get("arrow_en") or "").strip()
     dlg = " / ".join(
-        f"{_who(db, d['who'])}: \"{d['line_en']}\"" for d in (shot.get("dialogue") or [])
+        f'{_who(db, d["who"])}: "{d["line_en"]}"' for d in (shot.get("dialogue") or [])
     )
     bits = [f"PANEL {n:02d} — {framing.upper()} — {shot['action_en'].strip()}"]
     if pnames:
@@ -361,7 +367,9 @@ def render_en(db: dict) -> str:
         pose = ch.get("render_pose_en", "neutral three-quarter view")
         L.append(
             "    3D portrait: Pixar-style 3D character render, "
-            f"{ch['lock_en'].strip()}. Pose: {pose}. " + PIXAR_DESIGN + " Individual fur "
+            f"{ch['lock_en'].strip()}. Pose: {pose}. "
+            + PIXAR_DESIGN
+            + " Individual fur "
             "strands catching rim light on ONE side only, oversized expressive eyes with wet "
             "catchlights placed on the key-light side, three-quarter view, shallow depth of "
             "field, warm key light from upper left, cool rim light from behind, neutral "
@@ -370,13 +378,17 @@ def render_en(db: dict) -> str:
         )
         caption = ch.get("caption_lines") or []
         if caption:
-            L.append("    caption (2 lines, small handwritten caps): " + " / ".join(caption))
+            L.append(
+                "    caption (2 lines, small handwritten caps): " + " / ".join(caption)
+            )
 
     villain = db.get("villain")
     if villain:
         L.append("")
         L.append("  VILLAIN / PROPS (small block, bottom quarter of the right column)")
-        L.append(f"    graphite mini-sketch: {villain.get('sketch_en', 'quick loose sketch')}")
+        L.append(
+            f"    graphite mini-sketch: {villain.get('sketch_en', 'quick loose sketch')}"
+        )
         L.append(
             f"    small 3D render: {villain['lock_en'].strip()}, clean studio render, "
             "soft key light, neutral grey backdrop"
@@ -417,11 +429,15 @@ def render_en(db: dict) -> str:
     L.append("NEGATIVE: " + (neg if neg else DEFAULT_NEGATIVE))
     L.append("")
     L.append("CONSISTENCY RULES (highest priority, override anything contradictory):")
-    L.append("  1. All nine panels share one world, one light, one screen axis, one palette.")
+    L.append(
+        "  1. All nine panels share one world, one light, one screen axis, one palette."
+    )
     L.append("  2. Never substitute, recolor, or restyle a prop between panels.")
     L.append("  3. Never add an object that is not in the PROP list.")
     L.append("  4. Exactly nine panels. No tenth panel, no blank panel.")
-    L.append("  5. The Pixar render and design language holds in all nine panels and in both portraits.")
+    L.append(
+        "  5. The Pixar render and design language holds in all nine panels and in both portraits."
+    )
     return "\n".join(L)
 
 
@@ -481,7 +497,9 @@ def render_zh(db: dict) -> str:
         framing = FRAMING_ZH[shot["framing"].upper()]
         bits = [f"{shot['n']:02d} {framing}：{_zh(db, shot, 'action')}"]
         if shot.get("props"):
-            bits.append("出现：" + "、".join(by_id[i].get("name_zh", i) for i in shot["props"]))
+            bits.append(
+                "出现：" + "、".join(by_id[i].get("name_zh", i) for i in shot["props"])
+            )
         if shot.get("state"):
             bits.append(
                 "道具状态："
@@ -497,13 +515,13 @@ def render_zh(db: dict) -> str:
             bits.append(
                 "对白 "
                 + " / ".join(
-                    f"{next((c.get('name_zh', d['who']) for c in db['characters'] if c['id'] == d['who']), d['who'])}：\"{d['line_en']}\""
+                    f'{next((c.get("name_zh", d["who"]) for c in db["characters"] if c["id"] == d["who"]), d["who"])}："{d["line_en"]}"'
                     for d in shot["dialogue"]
                 )
             )
         L.append("  " + "；".join(bits))
     L.append("")
-    L.append('右侧三分之一 —— 手写大写标题「角色设计与选角」')
+    L.append("右侧三分之一 —— 手写大写标题「角色设计与选角」")
     L.append(
         "竖排两条角色条目，每条包含：大字手写角色名、三个短特征标签、左侧铅笔素描、右侧皮克斯风 3D 肖像、下方两行手写图注。"
     )
@@ -530,7 +548,9 @@ def render_zh(db: dict) -> str:
         L.append("")
         L.append("  反派/道具设计（小栏，约占右栏下方四分之一）")
         L.append(f"    铅笔小图：{villain.get('sketch_zh', '快速松散草图')}")
-        L.append(f"    3D 小图：{_zh(db, villain, 'lock')}，干净影棚渲染，柔和主光，中性灰背景")
+        L.append(
+            f"    3D 小图：{_zh(db, villain, 'lock')}，干净影棚渲染，柔和主光，中性灰背景"
+        )
         cap = villain.get("caption_zh") or villain.get("caption_lines")
         if cap:
             L.append("    图注（两行）：" + " / ".join(cap))
@@ -546,7 +566,9 @@ def render_zh(db: dict) -> str:
     L.append("")
     L.append("色板 —— 全页只允许出现这些颜色：")
     for sw in db["palette"]:
-        L.append(f"  {sw['hex']} — {sw.get('name_zh', sw['id'])} — {_zh(db, sw, 'use')}")
+        L.append(
+            f"  {sw['hex']} — {sw.get('name_zh', sw['id'])} — {_zh(db, sw, 'use')}"
+        )
     L.append("  页面中性色（不计入色板）：纸白、石墨灰、红墨 #C0392B、蓝墨 #2F4C8A")
     L.append("")
     L.append(
@@ -577,33 +599,46 @@ def render_cell(db: dict, shot: dict, lang: str) -> str:
     by_id = {p["id"]: p for p in db.get("props", [])}
     world = db["world"]
     framing = FRAMING_EN[shot["framing"].upper()]
-    props = [f"{by_id[i].get('name_en', i)} — {(shot.get('state') or {}).get(i, 'as described')}" for i in shot.get("props") or []]
+    props = [
+        f"{by_id[i].get('name_en', i)} — {(shot.get('state') or {}).get(i, 'as described')}"
+        for i in shot.get("props") or []
+    ]
     if lang == "zh":
         L = [
             f"单张分镜，{db['meta'].get('aspect', '16:9')}，呈现在白色制作稿纸上，仍保留细红线手绘外框。",
             f"镜号「{shot['n']:02d}」与镜别「{FRAMING_ZH[shot['framing'].upper()]}」手写在框外左下角，下方一行短动作说明。",
             "",
             f"画面内容：{_zh(db, shot, 'action')}",
-            "角色（逐字照抄）：" + "；".join(_zh(db, c, 'lock') for c in db["characters"]),
+            "角色（逐字照抄）："
+            + "；".join(_zh(db, c, "lock") for c in db["characters"]),
             "画面内道具：" + "；".join(props) if props else "画面内道具：无",
             f"场景：{_zh(db, world, 'space')}",
             f"比例：{_zh(db, world, 'scale')}",
             f"光线：{_zh(db, world, 'light')}",
             f"机位：{shot.get('camera_zh') or '低机位，接近台面边缘高度，广角略变形以夸张台面体量'}",
             "",
-            "风格：松散石墨铅笔，可见排线，一处彩色铅笔强调色，电影感构图，先读剪影再读细节。"
-            "这一格描述的是皮克斯风 3D 电影画面：风格化写实，眼高约占脸高三分之一，单侧轮廓光，"
-            "阴影带天光色，暗部抬黑不死黑，35mm 浅景深。",
-            "色板：" + "、".join(f"{s['hex']} {s.get('name_zh', s['id'])}" for s in db["palette"]),
+            (
+                "风格：松散石墨铅笔，可见排线，一处彩色铅笔强调色，电影感构图，先读剪影再读细节。"
+                "这一格描述的是皮克斯风 3D 电影画面：风格化写实，眼高约占脸高三分之一，单侧轮廓光，"
+                "阴影带天光色，暗部抬黑不死黑，35mm 浅景深。"
+            ),
+            "色板："
+            + "、".join(
+                f"{s['hex']} {s.get('name_zh', s['id'])}" for s in db["palette"]
+            ),
             "负面提示：成段文字、签名、多余肢体、错误毛色花纹、丢失红框、"
             + PIXAR_NEG_ZH,
         ]
     else:
         L = [
-            f"Single storyboard panel, {db['meta'].get('aspect', '16:9')}, presented on white production "
-            "paper with the thin hand-drawn red ink frame still visible.",
-            f'Shot number "{shot["n"]:02d}" and framing label "{framing.upper()}" handwritten OUTSIDE '
-            "the frame at lower left, one short action note underneath.",
+            (
+                f"Single storyboard panel, {db['meta'].get('aspect', '16:9')}, presented on white production "
+                "paper with the thin hand-drawn red ink frame still visible."
+            ),
+            (
+                f'Shot number "{shot["n"]:02d}" and framing label "{framing.upper()}" handwritten OUTSIDE '
+                "the frame at lower left, one short action note underneath."
+            ),
             "",
             f"SUBJECT: {shot['action_en'].strip()}",
             "CHARACTERS: " + " | ".join(c["lock_en"].strip() for c in db["characters"]),
@@ -613,14 +648,21 @@ def render_cell(db: dict, shot: dict, lang: str) -> str:
             f"LIGHT: {world['light_en']}",
             f"CAMERA: {shot.get('camera_en') or 'low angle at counter-edge height, wide lens, slight distortion to exaggerate the counter mass'}",
             "",
-            "STYLE: loose graphite pencil with visible hatching, one accent color blocked in with "
-            "colored pencil, cinematic composition, readable silhouette first. This frame describes "
-            "a Pixar-style 3D film frame: stylized realism, eyes about one third of the face height, "
-            "one-sided rim light, shadows tinted toward the sky colour, lifted blacks, 35mm shallow "
-            "depth of field.",
-            "PALETTE: " + ", ".join(f"{s['hex']} {s.get('name_en', s['id'])}" for s in db["palette"]),
-            "NEGATIVE: text paragraphs, signature, extra limbs, wrong fur pattern, missing red frame, "
-            "plastic sheen, rim light on both sides, crushed blacks, photoreal uncanny human",
+            (
+                "STYLE: loose graphite pencil with visible hatching, one accent color blocked in with "
+                "colored pencil, cinematic composition, readable silhouette first. This frame describes "
+                "a Pixar-style 3D film frame: stylized realism, eyes about one third of the face height, "
+                "one-sided rim light, shadows tinted toward the sky colour, lifted blacks, 35mm shallow "
+                "depth of field."
+            ),
+            "PALETTE: "
+            + ", ".join(
+                f"{s['hex']} {s.get('name_en', s['id'])}" for s in db["palette"]
+            ),
+            (
+                "NEGATIVE: text paragraphs, signature, extra limbs, wrong fur pattern, missing red frame, "
+                "plastic sheen, rim light on both sides, crushed blacks, photoreal uncanny human"
+            ),
         ]
     return "\n".join(L)
 
@@ -630,21 +672,28 @@ def render_cell(db: dict, shot: dict, lang: str) -> str:
 
 def continuity_table(db: dict) -> str:
     props = db.get("props", [])
-    head = ["| 格 | 镜别 | " + " | ".join(p.get("name_zh", p["id"]) for p in props) + " |"]
+    head = [
+        "| 格 | 镜别 | " + " | ".join(p.get("name_zh", p["id"]) for p in props) + " |"
+    ]
     sep = ["| --- | --- | " + " | ".join("---" for _ in props) + " |"]
     rows = []
     for shot in db["shots"]:
         states = shot.get("state") or {}
         cells = [states.get(p["id"], "—") for p in props]
         rows.append(
-            f"| {shot['n']:02d} | {FRAMING_ZH[shot['framing'].upper()]} | " + " | ".join(cells) + " |"
+            f"| {shot['n']:02d} | {FRAMING_ZH[shot['framing'].upper()]} | "
+            + " | ".join(cells)
+            + " |"
         )
-    return "\n".join(
-        ["# 道具状态链台账", "", "由 assemble.py 生成，用于核对道具是否跳帧。", ""]
-        + head
-        + sep
-        + rows
-    ) + "\n"
+    return (
+        "\n".join(
+            ["# 道具状态链台账", "", "由 assemble.py 生成，用于核对道具是否跳帧。", ""]
+            + head
+            + sep
+            + rows
+        )
+        + "\n"
+    )
 
 
 # --------------------------------------------------------------------------- main
@@ -661,8 +710,12 @@ def main() -> int:
         default=None,
         help="输出位置：默认 ./prompt.md；给目录则写 <目录>/prompt.md；仅 --full 时视为输出目录",
     )
-    ap.add_argument("--stdout", action="store_true", help="直接打印到终端，不落盘（推荐）")
-    ap.add_argument("--en-only", action="store_true", help="只输出英文段（默认英文 + 中文两段）")
+    ap.add_argument(
+        "--stdout", action="store_true", help="直接打印到终端，不落盘（推荐）"
+    )
+    ap.add_argument(
+        "--en-only", action="store_true", help="只输出英文段（默认英文 + 中文两段）"
+    )
     ap.add_argument("--zh", action="store_true", help=argparse.SUPPRESS)
     ap.add_argument(
         "--full",

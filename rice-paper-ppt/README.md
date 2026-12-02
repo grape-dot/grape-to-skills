@@ -277,7 +277,7 @@ python <repo>/rice-paper-ppt/tools/contact-sheet.py ./shots
 
 输出示例：
 
-```
+```text
 页数 6｜硬问题页 0｜含微标签页 5
   仅小字号（人工判断是否为页码/图注）: P1,P2,P3,P4,P5
 截图 → ./shots

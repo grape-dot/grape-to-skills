@@ -96,7 +96,7 @@ Bible 定完后，排一张表。每格一行，每道具一列，填该格的�
 
 右侧那一栏是**全页唯一的 3D 皮克斯渲染**，也是模型最容易画成"塑料玩具"的地方。必须给材质与灯光词：
 
-```
+```text
 Pixar-style 3D character portrait, {character}, {lock_en},
 soft subsurface scattering on fur, individual fur strands catching rim light,
 oversized expressive eyes with wet catchlights, three-quarter view, shallow depth of field,
@@ -108,7 +108,7 @@ neutral warm-grey studio backdrop, high-end animation character sheet render, 8k
 
 图注是**手写小字**，2 行、每行 ≤ 12 个字符最稳。写成：
 
-```
+```text
 AGE: 1–2 YRS   ·   LENGTH: 15 CM
 CODENAME: NUT-01
 ```
@@ -142,7 +142,7 @@ CODENAME: NUT-01
 
 ### 右侧面板结构
 
-```
+```text
 CHARACTER DESIGN & CASTING
 ├─ 角色 A：名字（大字手写）
 │   ├─ 特征行：3 个短标签

@@ -63,7 +63,7 @@ Bible 是**过程**，不是交付物。它必须存在于提示词的 SETTING /
 
 **分层落法（别把整页做成 3D）**：纸面仍是白纸 + 细抖红框 + 石墨速写 + 蓝墨箭头；九格里的**世界**读作皮克斯电影分镜；右栏 3D 肖像是全页唯一的"完成品"。提示词里写一句就够：
 
-```
+```text
 Each panel is a graphite production sketch OF a Pixar-style 3D film frame — the
 drawing medium is pencil, the world inside the frame is Pixar.
 ```
@@ -91,7 +91,7 @@ drawing medium is pencil, the world inside the frame is Pixar.
 
 按这六行写完，写完才开始写第一格。这个格式够用，不用建表：
 
-```
+```text
 SPACE   一句话：什么空间、什么视角、多大
 AXIS    屏幕左＝ … ／ 屏幕右＝ …；全页不镜像
 SCALE   主角 ??cm : 场景 ??cm 的具体比

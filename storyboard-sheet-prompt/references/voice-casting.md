@@ -6,7 +6,7 @@
 
 有效写法是**在四个轴上把差值拉开并量化**：
 
-```
+```text
 PITCH CENTER     320–420 Hz   ←→   140–180 Hz        （差一个八度以上）
 SYLLABLE RATE    4.5–5.5 /s   ←→   2.5–3 /s          （差近两倍）
 SENTENCE LENGTH  3–7 words    ←→   3–6 words, 但句尾拖 0.6s
@@ -40,7 +40,7 @@ MIC POSITION     5 cm, dry    ←→   1.5 m, small room  （差一个空间）
 
 ### 全局语音导演条
 
-```
+```text
 VOICE DIRECTION — bilingual animation, dialogue in ENGLISH only.
 Two characters must sit at opposite ends of the same four axes. Never let them
 share pitch center, syllable rate, reverb, or mic distance.
@@ -64,7 +64,7 @@ two characters, rewrite it.
 
 ### 单角色语音卡（配音/语音合成用）
 
-```
+```text
 CHARACTER VOICE CARD
 name: AGENT JIAN
 body: 15 cm hamster, round, cheeks always full — the voice is squeezed by the cheeks
@@ -78,7 +78,7 @@ processing: close mic, dry, +2 dB, subtle walkie-talkie band-pass (300–3400 Hz
 never: warm, breathy, slow, resonant, whispery-villain
 ```
 
-```
+```text
 CHARACTER VOICE CARD
 name: DOUDOU
 body: 25 cm guinea pig, permanently horizontal, mouth usually full

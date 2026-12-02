@@ -40,6 +40,7 @@ class Base(unittest.TestCase):
             encoding="utf-8",
             cwd=str(ROOT),
             env=env,
+            check=False,
         )
 
     def render(self, board: dict, *extra: str) -> str:
@@ -102,13 +103,19 @@ class TestRender(Base):
         for name in expected:
             self.assertTrue((outdir / name).is_file(), f"缺少 {name}")
         for n in range(1, 10):
-            self.assertTrue((outdir / f"cell-{n:02d}.en.md").is_file(), f"缺少 cell-{n:02d}")
+            self.assertTrue(
+                (outdir / f"cell-{n:02d}.en.md").is_file(), f"缺少 cell-{n:02d}"
+            )
 
     def test_continuity_table_has_nine_rows(self) -> None:
         outdir = self.tmp / "full"
         self.run_cli(str(SAMPLE), "-o", str(outdir), "--full")
         table = (outdir / "continuity-table.md").read_text(encoding="utf-8")
-        rows = [line for line in table.splitlines() if line.startswith("| ") and line[2:4].strip().isdigit()]
+        rows = [
+            line
+            for line in table.splitlines()
+            if line.startswith("| ") and line[2:4].strip().isdigit()
+        ]
         self.assertEqual(len(rows), 9, f"台账应有 9 行，实得 {len(rows)}")
 
     def test_source_order_is_stable(self) -> None:

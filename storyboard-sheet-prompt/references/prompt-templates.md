@@ -31,7 +31,7 @@
 
 ## 模板 A：整页九格（默认）
 
-```
+```text
 A single flat sheet of white production paper, scanned overhead, no perspective on
 the paper itself. Aspect ratio 16:9. This is a professional animation pre-production
 storyboard sheet — mixed media, part graphite pencil, part red and blue ink, part
@@ -131,7 +131,7 @@ signature.
 
 ## 模板 B：单格放大（关键帧高清）
 
-```
+```text
 Single storyboard panel, 16:9, presented on white production paper with the thin
 hand-drawn red ink frame still visible. Shot number "{NN}" and the framing label
 "{FRAMING}" handwritten OUTSIDE the frame at lower left, one short action note
@@ -163,7 +163,7 @@ photoreal uncanny human.
 
 ## 模板 C：角色肖像（右侧栏用）
 
-```
+```text
 Pixar-style 3D character portrait of {character}, {lock_en}.
 {pose/expression: e.g. standing with tiny paws on hips, chin lifted, absolutely
 certain of himself}
@@ -187,7 +187,7 @@ perfect symmetry, extra fingers, anime style, photoreal uncanny human.
 
 ## 模板 D：反派/道具小卡
 
-```
+```text
 Small prop design card in the style of a pre-production prop sheet.
 {PROP lock_en}.
 Left: quick loose graphite sketch. Right: the same object as a small, clean 3D render.

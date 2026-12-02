@@ -200,7 +200,7 @@ Bible 是**过程产物**。它的最终形态是提示词里的 `SETTING` / `CH
 
 ## 目录结构
 
-```
+```text
 .
 ├── SKILL.md                      交付规则、四条硬前提、四步、13 条红线
 ├── agents/interface.yaml         可移植的激活/执行/信任元数据

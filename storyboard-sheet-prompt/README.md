@@ -231,7 +231,7 @@ lot to ask of one image — see [Known limits](#known-limits).
 
 ## Repository layout
 
-```
+```text
 .
 ├── SKILL.md                      the skill contract: delivery rules, 4 premises, 4 steps, 13 red lines
 ├── agents/interface.yaml         portable activation / execution / trust metadata

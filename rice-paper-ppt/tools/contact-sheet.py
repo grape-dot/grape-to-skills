@@ -7,6 +7,7 @@
 默认每张拼 6 页（2 列 × 3 行），输出到 <shots>/sheets/。
 逐页看 57 张原图太慢，先扫一遍总览定位可疑页，再单独放大看。
 """
+
 import argparse
 import glob
 import os
@@ -44,8 +45,12 @@ def main():
     gap = 10
 
     for si in range(0, len(files), per):
-        group = files[si:si + per]
-        sheet = Image.new("RGB", (w * cols + gap * (cols + 1), h * rows + gap * (rows + 1)), (235, 232, 222))
+        group = files[si : si + per]
+        sheet = Image.new(
+            "RGB",
+            (w * cols + gap * (cols + 1), h * rows + gap * (rows + 1)),
+            (235, 232, 222),
+        )
         for k, f in enumerate(group):
             im = Image.open(f).convert("RGB").resize((w, h), Image.Resampling.LANCZOS)
             x = gap + (k % cols) * (w + gap)

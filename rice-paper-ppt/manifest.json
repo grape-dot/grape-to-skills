@@ -1,6 +1,6 @@
 {
   "name": "rice-paper-ppt",
-  "version": "1.12.1",
+  "version": "1.12.2",
   "owner": "yanfang",
   "updated_at": "2026-12-02",
   "status": "active",
@@ -11,6 +11,7 @@
   "style_contract": "暖米纸 #FAF6E9 / 深林绿 #2F4A38 / 哑光金 #A87F3F；正文 20–24px、表格代码 18–22px、图注 15–17px、页脚 13–15px；内容区可用高度恒为 512px；放不下改结构，禁缩字号、禁 transform:scale/zoom、禁 overflow:hidden 藏内容（遮罩裁图除外）；多图并置先按图片墙十五式（1 齐边错落式 / 2 波浪贯通式 / 3 纵深渐进式 / 4 不对称叶片式 / 5 螺旋长卷式 / 6 半圆扇面式 / 7 弧形切幅式 / 8 矩阵网格式 / 9 折页长卷式 / 10 弧幕连屏式 / 11 弧幕连屏式·内弧 / 12 峰谷天际线式 / 13 四季弧线式 / 14 弧形内凹式 / 15 斜切折页式）按内容关系定母题，再按 references/image-count-layouts.md 的个数速查表（1–10 张与超多图）校验骨架，1–3 张与超 10 张不在十五式区间、各有独立骨架；墙内等宽等缝 2–3px、不逐图配卡，cover 仅限同题材并置且主体在居中 60% 安全区",
   "copywriting_contract": "视觉与文案双层、文案分语言与信息结构两份：语言表达按 references/copywriting-spec.md（8 节）约束标题命名、句式、术语口径与标点，禁用机械化对比句式、口语化引导语与空泛营销表达，成稿后逐页执行第 08 节八项语言审查；信息结构按 references/content-structure-spec.md（12 节）约束专业术语提炼、禁用模糊代称、长段压缩、章节封面定位与信息可视化，成稿后执行第 10 节 A–H 八项结构审查；问题直接改定、不展示审查过程",
   "changelog": [
+    "1.12.2 风格级清理：scripts/fan-wall.py 14 处 UP031 percent-format 手工改 f-string（改前后 stdout 逐字节比对一致）；scripts/ tools/ assets/ 全部过 ruff format 与 oxfmt （theme.css 由紧凑单行展开为标准多行 + hex 小写化，语义无损）；tools/contact-sheet.py 过 ruff format。",
     "1.12.1 合规修复：SKILL.md frontmatter 移除 version/license 两键（版本真源收敛到 manifest.json，版本号与许可证改在正文开头声明）；正文开头补「Skill type: 流程型」声明；references/img/count-01..11.jpg 十一个文件名逐字写入 SKILL.md 目录树（references-index 要求逐字指向）；scripts/render-examples.js 去机器本地路径——playwright-core 走 PW_CORE 环境变量链、Chromium 走 CHROME_PATH/os.homedir 自动探测（与 audit.js 同约定），BASE/输出路径改 __dirname 相对；tools/contact-sheet.py 由 scripts/ 移入 tools/（Pillow 为可选依赖，scripts/ 保持纯标准库），Image.LANCZOS 改 Image.Resampling.LANCZOS",
     "1.12.0 「示例即风格基准」写入工作流：SKILL.md 第 1 步新增「选样式后先看示例，不凭记忆手写」规则——图片墙定式后、写该页 HTML 前必须先打开 examples/ 对应式 wall-*.html 与 1280×720 整页实拍 wall-*.jpg 对照，clip-path 贝塞尔控制点照抄示例或 page-patterns §12 实测值、不凭印象重写；需要变形（改栏数/落位/图量）在示例参数基础上改、不推倒重来；六类常规页（封面/章节/图文/表格/流程/结语）同理以 assets/starter.html 为版式与措辞基准。文档同步：description 补示例基准句、参考资料表新增 examples/wall-*.html+jpg 行、starter.html 行补基准说明；manifest style_contract 顺带修正残留「十四式」为十五式。纯文档版，无 CSS/脚本/示例改动；改动前备份至 ~/.workbuddy/skill-backups/rice-paper-ppt-20261130.tar.gz",
     "1.11.2 14 弧形内凹式按用户参考图重做（类名 .w-conc 不变）：由「内容区内上下缘反向弧线」改为三向出血——.w-conc 在 .sb 内绝对定位（left/right: calc(var(--pad-x)*-1) 贴左右纸边、bottom:-58px 恰好吃掉 .sb 底部留白铺到页底），高度 470 写死，clip-path: path()（内层 .cin，1280×470 写死：上缘一条内凹弧 M0 40 Q640 250 1280 40，端 40 → 中 145，下缘平直 L1280 470 L0 470）；投影只有上弧裸露可见、挂外层 drop-shadow 向上打；页底被图墙占用，本式不设页脚条、图注并入 lead 行；wall-conc.html 重写（lead 文案与图注同步、删 .foot）并重渲；文档同步：README（特性段/14 条目文案与 alt/参数表）、page-patterns（总表行 + §14 重写）、components 14 骨架、SKILL（description/配方表，version 1.11.2）、manifest version。",

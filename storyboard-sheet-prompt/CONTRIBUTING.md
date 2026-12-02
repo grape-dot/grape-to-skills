@@ -33,7 +33,7 @@ python scripts/assemble.py examples/nut-crisis.json --stdout > /dev/null
 
 ## 提交信息
 
-```
+```text
 <类型>: <一句话>
 
 类型: feat / fix / docs / test / chore

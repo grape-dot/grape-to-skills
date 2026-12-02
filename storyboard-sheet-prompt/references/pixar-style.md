@@ -69,7 +69,7 @@
 
 **场景段（跟在 SETTING / LIGHT 后面）**
 
-```
+```text
 RENDER LANGUAGE: a Pixar-style 3D animated feature frame — stylized realism, not
 photoreal: forms pushed and simplified, materials kept tactile and believable.
 Soft area-light key with a single direction, one-sided rim light separating the
@@ -81,7 +81,7 @@ with shallow depth of field, one brightest focal point per frame.
 
 **角色段（造型锁之后）**
 
-```
+```text
 DESIGN LANGUAGE: Pixar character design — silhouette-first, one dominant shape
 language, eyes about one third of the face height and set low, features reduced to
 the minimum that reads, one deliberate imperfection kept, subsurface scattering
@@ -91,7 +91,7 @@ non-glossy surfaces, believable weight and contact shadows.
 
 **负面段（追加到 NEGATIVE）**
 
-```
+```text
 plastic or wax-like surfaces, glossy specular sheen, rim light on both sides,
 golden-hour haze everywhere, crushed blacks, clipped whites, neon oversaturation,
 perfectly symmetrical composition, over-detailed clutter, doll eyes without
@@ -112,7 +112,7 @@ faceted shading
 
 一句写进提示词的话，能省掉九格的解释：
 
-```
+```text
 Each panel is a graphite production sketch OF a Pixar-style 3D film frame — the
 drawing medium is pencil, the world inside the frame is Pixar.
 ```

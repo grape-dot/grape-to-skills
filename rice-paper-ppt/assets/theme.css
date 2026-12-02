@@ -7,53 +7,56 @@
 
 :root {
   /* 色 */
-  --paper:   #FAF6E9;
-  --paper-2: #F4EDDA;
-  --paper-3: #E9DFC4;
-  --ink:     #22302A;
-  --ink-2:   #4B584F;
-  --ink-3:   #7E8478;
-  --green:   #2F4A38;
-  --green-2: #3F5B4A;
-  --gold:    #A87F3F;
-  --warn:    #A34A28;
-  --ok:      #2C6E4F;
-  --rule:    #DCD2B9;
+  --paper: #faf6e9;
+  --paper-2: #f4edda;
+  --paper-3: #e9dfc4;
+  --ink: #22302a;
+  --ink-2: #4b584f;
+  --ink-3: #7e8478;
+  --green: #2f4a38;
+  --green-2: #3f5b4a;
+  --gold: #a87f3f;
+  --warn: #a34a28;
+  --ok: #2c6e4f;
+  --rule: #dcd2b9;
 
   /* 字体 */
   --serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STZhongsong", "SimSun", serif;
-  --sans:  "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", sans-serif;
-  --num:   "Bahnschrift", "DIN Alternate", "HarmonyOS Sans", var(--sans);
+  --sans: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC", sans-serif;
+  --num: "Bahnschrift", "DIN Alternate", "HarmonyOS Sans", var(--sans);
 
   /* 字号（1280×720 画布） */
   --fs-cover: 76px;
-  --fs-sec:   60px;
-  --fs-h1:    40px;
-  --fs-lead:  23px;
-  --fs-h2:    27px;
-  --fs-card:  23px;
-  --fs-body:  21px;
-  --fs-th:    18px;
-  --fs-td:    20px;
-  --fs-code:  18px;
-  --fs-note:  16px;
-  --fs-kick:  15px;
-  --fs-foot:  13px;
+  --fs-sec: 60px;
+  --fs-h1: 40px;
+  --fs-lead: 23px;
+  --fs-h2: 27px;
+  --fs-card: 23px;
+  --fs-body: 21px;
+  --fs-th: 18px;
+  --fs-td: 20px;
+  --fs-code: 18px;
+  --fs-note: 16px;
+  --fs-kick: 15px;
+  --fs-foot: 13px;
 
   /* 间距 */
   --pad-x: 46px;
   --pad-t: 30px;
   --gap-l: 22px;
-  --gap:   16px;
+  --gap: 16px;
   --gap-s: 10px;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html, body {
+html,
+body {
   margin: 0;
   height: 100%;
-  background: #171C18;
+  background: #171c18;
   overflow: hidden;
   font-family: var(--sans);
   color: var(--ink);
@@ -61,7 +64,12 @@ html, body {
 }
 
 /* ── 舞台 ─────────────────────────────────────────────────── */
-#deck { position: absolute; width: 1280px; height: 720px; transform-origin: top left; }
+#deck {
+  position: absolute;
+  width: 1280px;
+  height: 720px;
+  transform-origin: top left;
+}
 
 .slide {
   position: relative;
@@ -74,16 +82,31 @@ html, body {
 }
 
 @media screen {
-  .slide { position: absolute; left: 0; top: 0; visibility: hidden; opacity: 0; transition: opacity .16s ease; }
-  .slide.on { visibility: visible; opacity: 1; }
+  .slide {
+    position: absolute;
+    left: 0;
+    top: 0;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.16s ease;
+  }
+  .slide.on {
+    visibility: visible;
+    opacity: 1;
+  }
 }
 
 /* ── 页眉 / 页脚 ──────────────────────────────────────────── */
-.sh { position: absolute; left: var(--pad-x); right: var(--pad-x); top: var(--pad-t); }
+.sh {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  top: var(--pad-t);
+}
 
 .kick {
   font-size: var(--fs-kick);
-  letter-spacing: .18em;
+  letter-spacing: 0.18em;
   color: var(--gold);
   font-weight: 600;
 }
@@ -95,83 +118,175 @@ html, body {
   font-weight: 700;
   line-height: 1.22;
   color: var(--ink);
-  letter-spacing: .004em;
+  letter-spacing: 0.004em;
 }
 
 .sb {
   position: absolute;
-  left: var(--pad-x); right: var(--pad-x);
-  top: 150px; bottom: 58px;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  top: 150px;
+  bottom: 58px;
   display: flex;
   flex-direction: column;
   gap: var(--gap);
 }
-.sb.g18 { gap: 18px; }
-.sb > *:not(.grow) { flex-shrink: 0; }
-.grow { flex: 1; min-height: 0; }
+.sb.g18 {
+  gap: 18px;
+}
+.sb > *:not(.grow) {
+  flex-shrink: 0;
+}
+.grow {
+  flex: 1;
+  min-height: 0;
+}
 
-.lead { font-size: var(--fs-lead); line-height: 1.6; color: var(--ink-2); margin: 0; }
-.lead b, .lead strong { color: var(--ink); }
-.note { font-size: var(--fs-note); line-height: 1.55; color: var(--ink-3); margin: 0; }
-b, strong { font-weight: 700; color: var(--ink); }
-em { font-style: normal; font-weight: 700; color: var(--green); }
-.mono { font-family: var(--num); }
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: 0;
+}
+.lead b,
+.lead strong {
+  color: var(--ink);
+}
+.note {
+  font-size: var(--fs-note);
+  line-height: 1.55;
+  color: var(--ink-3);
+  margin: 0;
+}
+b,
+strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--green);
+}
+.mono {
+  font-family: var(--num);
+}
 
 .foot {
   position: absolute;
-  left: var(--pad-x); right: var(--pad-x); bottom: 16px;
-  display: flex; justify-content: space-between; align-items: baseline;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
   padding-top: 8px;
-  border-top: 1px solid #E7DDC6;
+  border-top: 1px solid #e7ddc6;
   font-size: var(--fs-foot);
-  letter-spacing: .14em;
+  letter-spacing: 0.14em;
   color: var(--ink-3);
 }
-.foot .pn { font-family: var(--num); letter-spacing: .06em; }
+.foot .pn {
+  font-family: var(--num);
+  letter-spacing: 0.06em;
+}
 
 /* ── 栅格 ─────────────────────────────────────────────────── */
-.g2 { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap-l); }
-.g2u { display: grid; grid-template-columns: 1.15fr .85fr; gap: var(--gap-l); }
-.g2v { display: grid; grid-template-columns: .85fr 1.15fr; gap: var(--gap-l); }
-.g3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--gap); }
-.g4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
-.row { display: flex; align-items: center; gap: 12px; }
-.col { display: flex; flex-direction: column; }
+.g2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-l);
+}
+.g2u {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--gap-l);
+}
+.g2v {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: var(--gap-l);
+}
+.g3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--gap);
+}
+.g4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.col {
+  display: flex;
+  flex-direction: column;
+}
 
 /* ── 卡片 ─────────────────────────────────────────────────── */
 .card {
   --c: var(--green);
-  background: #FDFBF3;
-  border: 1px solid color-mix(in srgb, var(--c) 24%, #E7DDC6);
+  background: #fdfbf3;
+  border: 1px solid color-mix(in srgb, var(--c) 24%, #e7ddc6);
   border-radius: 8px;
   padding: 18px 20px;
   display: flex;
   flex-direction: column;
   min-height: 0;
 }
-.card.tint { background: color-mix(in srgb, var(--c) 6%, #FFFDF4); }
-.card.flat { padding: 16px 18px; }
+.card.tint {
+  background: color-mix(in srgb, var(--c) 6%, #fffdf4);
+}
+.card.flat {
+  padding: 16px 18px;
+}
 .card .ct {
   font-size: var(--fs-card);
   font-weight: 700;
   color: var(--c);
-  letter-spacing: .01em;
+  letter-spacing: 0.01em;
   margin-bottom: 9px;
   line-height: 1.3;
 }
-.card .cb { font-size: var(--fs-body); line-height: 1.6; color: var(--ink-2); }
-.card .cb.sm { font-size: 19px; line-height: 1.58; }
-.card .cf { margin-top: auto; padding-top: 10px; border-top: 1px dashed #DED3B8; font-size: 17px; color: var(--ink-3); line-height: 1.45; }
+.card .cb {
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--ink-2);
+}
+.card .cb.sm {
+  font-size: 19px;
+  line-height: 1.58;
+}
+.card .cf {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px dashed #ded3b8;
+  font-size: 17px;
+  color: var(--ink-3);
+  line-height: 1.45;
+}
 
-.c-green { --c: var(--green); }
-.c-gold  { --c: var(--gold); }
-.c-warn  { --c: var(--warn); }
-.c-ok    { --c: var(--ok); }
+.c-green {
+  --c: var(--green);
+}
+.c-gold {
+  --c: var(--gold);
+}
+.c-warn {
+  --c: var(--warn);
+}
+.c-ok {
+  --c: var(--ok);
+}
 
 /* ── 强调条 ───────────────────────────────────────────────── */
 .bar {
   --c: var(--green);
-  background: color-mix(in srgb, var(--c) 7%, #FFFDF4);
+  background: color-mix(in srgb, var(--c) 7%, #fffdf4);
   border-left: 4px solid var(--c);
   padding: 13px 18px;
   font-size: var(--fs-body);
@@ -179,13 +294,16 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
   color: var(--ink);
   border-radius: 0 4px 4px 0;
 }
-.bar.sm { font-size: 19px; padding: 10px 16px; }
+.bar.sm {
+  font-size: 19px;
+  padding: 10px 16px;
+}
 
 /* ── 提示词 ───────────────────────────────────────────────── */
 .pbox {
   --c: var(--green);
-  background: #FFFDF6;
-  border: 1px solid #E9DFC7;
+  background: #fffdf6;
+  border: 1px solid #e9dfc7;
   border-left: 4px solid var(--c);
   border-radius: 5px;
   padding: 15px 18px;
@@ -193,105 +311,272 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
   flex-direction: column;
   min-height: 0;
 }
-.pbox .pl { font-size: 14px; letter-spacing: .14em; color: var(--c); margin-bottom: 8px; font-weight: 600; }
-.pbox .pt { font-size: 20px; line-height: 1.85; color: #2A342C; }
-.pbox .pt.sm { font-size: 19px; line-height: 1.8; }
+.pbox .pl {
+  font-size: 14px;
+  letter-spacing: 0.14em;
+  color: var(--c);
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.pbox .pt {
+  font-size: 20px;
+  line-height: 1.85;
+  color: #2a342c;
+}
+.pbox .pt.sm {
+  font-size: 19px;
+  line-height: 1.8;
+}
 .pbox .pt mark {
   background: color-mix(in srgb, var(--gold) 18%, transparent);
-  color: #7A5620;
+  color: #7a5620;
   font-weight: 700;
   padding: 1px 3px;
   border-radius: 2px;
 }
 
 /* ── 表格 ─────────────────────────────────────────────────── */
-.tbl { width: 100%; border-collapse: collapse; font-size: var(--fs-td); }
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--fs-td);
+}
 .tbl th {
-  text-align: left; font-weight: 700; font-size: var(--fs-th);
-  letter-spacing: .08em; color: #6E7565;
-  padding: 9px 12px; border-bottom: 1.4px solid #CFC4A9;
+  text-align: left;
+  font-weight: 700;
+  font-size: var(--fs-th);
+  letter-spacing: 0.08em;
+  color: #6e7565;
+  padding: 9px 12px;
+  border-bottom: 1.4px solid #cfc4a9;
 }
 .tbl td {
-  padding: 10px 12px; border-bottom: 1px solid #EBE2CD;
-  line-height: 1.45; color: #2A342C; vertical-align: middle;
+  padding: 10px 12px;
+  border-bottom: 1px solid #ebe2cd;
+  line-height: 1.45;
+  color: #2a342c;
+  vertical-align: middle;
 }
-.tbl tr:last-child td { border-bottom: none; }
-.tbl td.mut { color: var(--ink-2); }
-.tbl td.dim { color: var(--ink-3); }
-.tbl .n { font-family: var(--num); color: var(--gold); font-weight: 700; }
-.tbl.rows th { background: #F4EDDA; }
-.tbl.rows td { border-bottom: 1px solid #EFE7D3; }
-.tbl.hi tr.on td { background: #FBF4E2; }
-.tbl.tight th { padding: 7px 10px; }
-.tbl.tight td { padding: 7px 10px; }
-.tbl.xs th { padding: 5px 10px; }
-.tbl.xs td { padding: 3px 10px; }
+.tbl tr:last-child td {
+  border-bottom: none;
+}
+.tbl td.mut {
+  color: var(--ink-2);
+}
+.tbl td.dim {
+  color: var(--ink-3);
+}
+.tbl .n {
+  font-family: var(--num);
+  color: var(--gold);
+  font-weight: 700;
+}
+.tbl.rows th {
+  background: #f4edda;
+}
+.tbl.rows td {
+  border-bottom: 1px solid #efe7d3;
+}
+.tbl.hi tr.on td {
+  background: #fbf4e2;
+}
+.tbl.tight th {
+  padding: 7px 10px;
+}
+.tbl.tight td {
+  padding: 7px 10px;
+}
+.tbl.xs th {
+  padding: 5px 10px;
+}
+.tbl.xs td {
+  padding: 3px 10px;
+}
 
 /* ── 编号 / 步骤 ──────────────────────────────────────────── */
 .snum {
-  flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center;
-  font-family: var(--num); font-size: 16px; font-weight: 700;
-  color: #FFFDF4; background: var(--green);
+  flex: 0 0 30px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--num);
+  font-size: 16px;
+  font-weight: 700;
+  color: #fffdf4;
+  background: var(--green);
 }
-.snum.o { background: var(--gold); }
-.snum.w { background: var(--warn); }
+.snum.o {
+  background: var(--gold);
+}
+.snum.w {
+  background: var(--warn);
+}
 
 .big-n {
   font-family: var(--num);
-  font-size: 46px; font-weight: 700; line-height: 1;
-  color: color-mix(in srgb, var(--green) 32%, #FFFDF4);
-  letter-spacing: .02em;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1;
+  color: color-mix(in srgb, var(--green) 32%, #fffdf4);
+  letter-spacing: 0.02em;
 }
 
 /* 五步流程 */
-.flow { display: flex; align-items: stretch; gap: 8px; }
+.flow {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+}
 .fstep {
-  flex: 1; --c: var(--green);
-  background: #FDFBF3;
-  border: 1px solid #E2D7BD;
+  flex: 1;
+  --c: var(--green);
+  background: #fdfbf3;
+  border: 1px solid #e2d7bd;
   border-top: 4px solid var(--c);
   border-radius: 6px;
   padding: 12px 13px 14px;
-  display: flex; flex-direction: column;
+  display: flex;
+  flex-direction: column;
 }
-.fstep .fn { font-family: var(--num); font-size: 15px; letter-spacing: .12em; color: var(--c); font-weight: 700; }
-.fstep .ft { font-size: 21px; font-weight: 700; margin-top: 4px; line-height: 1.25; }
-.fstep .fa { font-size: 17px; line-height: 1.5; color: var(--ink-2); margin-top: 7px; }
-.fstep .fx { margin-top: auto; padding-top: 8px; border-top: 1px dashed #DDD2B7; font-size: 16px; color: var(--ink-3); line-height: 1.4; }
-.farrow { flex: 0 0 16px; align-self: center; text-align: center; color: #B9A87F; font-size: 20px; }
+.fstep .fn {
+  font-family: var(--num);
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  color: var(--c);
+  font-weight: 700;
+}
+.fstep .ft {
+  font-size: 21px;
+  font-weight: 700;
+  margin-top: 4px;
+  line-height: 1.25;
+}
+.fstep .fa {
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--ink-2);
+  margin-top: 7px;
+}
+.fstep .fx {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px dashed #ddd2b7;
+  font-size: 16px;
+  color: var(--ink-3);
+  line-height: 1.4;
+}
+.farrow {
+  flex: 0 0 16px;
+  align-self: center;
+  text-align: center;
+  color: #b9a87f;
+  font-size: 20px;
+}
 
 /* ── 键值行 ───────────────────────────────────────────────── */
-.kv { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; border-bottom: 1px dashed #E4DAC2; font-size: 20px; }
-.kv:last-child { border-bottom: 0; }
-.kv .k { color: var(--ink-3); flex: 0 0 auto; font-size: 19px; }
-.kv .v { color: var(--ink); font-weight: 700; text-align: right; }
+.kv {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed #e4dac2;
+  font-size: 20px;
+}
+.kv:last-child {
+  border-bottom: 0;
+}
+.kv .k {
+  color: var(--ink-3);
+  flex: 0 0 auto;
+  font-size: 19px;
+}
+.kv .v {
+  color: var(--ink);
+  font-weight: 700;
+  text-align: right;
+}
 
 /* ── 标签 ─────────────────────────────────────────────────── */
 .pillx {
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 4px 11px 5px; border: 1px solid #DCD2B9; border-radius: 999px;
-  font-size: 16px; letter-spacing: .04em; color: var(--ink-2); background: #FFFDF6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 11px 5px;
+  border: 1px solid #dcd2b9;
+  border-radius: 999px;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: var(--ink-2);
+  background: #fffdf6;
 }
-.pillx.g { border-color: color-mix(in srgb, var(--green) 32%, #E7DDC6); color: var(--green); }
-.pillx.o { border-color: color-mix(in srgb, var(--gold) 40%, #E7DDC6); color: #8A6428; }
-.pillx.w { border-color: color-mix(in srgb, var(--warn) 34%, #E7DDC6); color: var(--warn); }
+.pillx.g {
+  border-color: color-mix(in srgb, var(--green) 32%, #e7ddc6);
+  color: var(--green);
+}
+.pillx.o {
+  border-color: color-mix(in srgb, var(--gold) 40%, #e7ddc6);
+  color: #8a6428;
+}
+.pillx.w {
+  border-color: color-mix(in srgb, var(--warn) 34%, #e7ddc6);
+  color: var(--warn);
+}
 
-.sub-h { font-size: 16px; letter-spacing: .14em; color: var(--green); font-weight: 700; margin-bottom: 10px; }
-.sub-h.warn { color: var(--warn); }
-.sub-h.gold { color: #8A6428; }
+.sub-h {
+  font-size: 16px;
+  letter-spacing: 0.14em;
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+.sub-h.warn {
+  color: var(--warn);
+}
+.sub-h.gold {
+  color: #8a6428;
+}
 
 /* ── 图片 / 视频 ──────────────────────────────────────────── */
-.frame { position: relative; border: 1px solid #DED4BC; border-radius: 6px; overflow: hidden; background: #EFE8D6; line-height: 0; }
-.frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.frame .fl {
-  position: absolute; right: 8px; bottom: 8px;
-  font-family: var(--num); font-size: 14px; letter-spacing: .1em;
-  color: #F6EFDC; background: rgba(34,48,42,.78);
-  padding: 3px 7px; border-radius: 3px; line-height: 1.4;
+.frame {
+  position: relative;
+  border: 1px solid #ded4bc;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #efe8d6;
+  line-height: 0;
 }
-.figcap { font-size: var(--fs-note); line-height: 1.5; color: var(--ink-3); margin-top: 8px; }
-.figcap b { color: var(--ink-2); }
+.frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.frame .fl {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  font-family: var(--num);
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  color: #f6efdc;
+  background: rgba(34, 48, 42, 0.78);
+  padding: 3px 7px;
+  border-radius: 3px;
+  line-height: 1.4;
+}
+.figcap {
+  font-size: var(--fs-note);
+  line-height: 1.5;
+  color: var(--ink-3);
+  margin-top: 8px;
+}
+.figcap b {
+  color: var(--ink-2);
+}
 
 /* ── 图片墙：多图排版十五式（立体拼贴）─────────────────────────
    1 齐边错落 / 2 波浪贯通 / 3 纵深渐进 / 4 不对称叶片 / 5 螺旋长卷 / 6 半圆扇面
@@ -303,25 +588,62 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    立体感只有四个来源：暖白拼缝 / 沿轮廓的柔投影 / 照片白边 / 位置错落与倾斜。
    不做发光、玻璃、彩色阴影。缝用纸色 #FFFDF6，投影用暖褐 rgba(74,58,34)。
    用法与坑见 references/page-patterns.md 第 12 节。 */
-.wall { display: flex; gap: 3px; min-height: 0; background: #FFFDF6; }
-.wall img { flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; display: block; }
+.wall {
+  display: flex;
+  gap: 3px;
+  min-height: 0;
+  background: #fffdf6;
+}
+.wall img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
 /* 1：四张散落成照片卡——白边、投影、底部融进纸面、位置上下错落
    照片卡必须包一层 .pc：阴影要挂在卡片上，不能挂在 img 上，否则被渐隐一起淡掉 */
 .w-stag {
-  gap: 18px; height: 380px; align-items: flex-start;
-  background: none; padding: 0 2px;
+  gap: 18px;
+  height: 380px;
+  align-items: flex-start;
+  background: none;
+  padding: 0 2px;
 }
 .w-stag .pc {
-  position: relative; flex: 1 1 0; min-width: 0; height: 300px; padding: 7px;
-  background: #FFFDF6;
-  box-shadow: 0 24px 38px -14px rgba(74,58,34,.50), 0 4px 10px rgba(74,58,34,.18);
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 300px;
+  padding: 7px;
+  background: #fffdf6;
+  box-shadow:
+    0 24px 38px -14px rgba(74, 58, 34, 0.5),
+    0 4px 10px rgba(74, 58, 34, 0.18);
 }
-.w-stag .pc:nth-child(even) { margin-top: 66px; }
-.w-stag .pc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-stag .pc:nth-child(even) {
+  margin-top: 66px;
+}
+.w-stag .pc img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .w-stag .pc::after {
-  content: ""; position: absolute; left: 7px; right: 7px; bottom: 7px; height: 24px;
-  background: linear-gradient(to top, #FFFDF6 0%, rgba(255,253,246,.62) 42%, rgba(255,253,246,0) 100%);
+  content: "";
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  bottom: 7px;
+  height: 24px;
+  background: linear-gradient(
+    to top,
+    #fffdf6 0%,
+    rgba(255, 253, 246, 0.62) 42%,
+    rgba(255, 253, 246, 0) 100%
+  );
 }
 
 /* 2：一整条 S 形飘带——四张等宽，左右出血铺满画布
@@ -329,30 +651,54 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    曲线自参考图逐列量得：波峰在 20%、波谷在 81%、右端回升（不是对称拱门）。 */
 .w-wave {
   position: relative;
-  width: calc(100% + var(--pad-x) * 2); margin-left: calc(var(--pad-x) * -1);
+  width: calc(100% + var(--pad-x) * 2);
+  margin-left: calc(var(--pad-x) * -1);
   height: 400px;
-  clip-path: path("M0 74 C23 68 91 46 136 39 C181 32 227 31 272 31 C317 31 363 35 408 40 C453 45 499 55 544 63 C589 71 634 80 679 89 C724 98 770 108 815 114 C860 120 913 124 951 127 C989 130 1012 131 1042 130 C1072 129 1101 126 1131 121 C1161 116 1198 105 1223 98 C1248 91 1270 81 1280 78 L1280 348 C1270 351 1248 361 1223 368 C1198 375 1161 386 1131 391 C1101 396 1072 399 1042 400 C1012 401 989 400 951 397 C913 394 860 390 815 384 C770 378 724 368 679 359 C634 350 589 341 544 333 C499 325 453 315 408 310 C363 305 317 301 272 301 C227 301 181 302 136 309 C91 316 23 338 0 344 Z");
-  filter: drop-shadow(8px 12px 10px rgba(74,58,34,.40)) drop-shadow(0 26px 38px rgba(74,58,34,.30));
+  clip-path: path(
+    "M0 74 C23 68 91 46 136 39 C181 32 227 31 272 31 C317 31 363 35 408 40 C453 45 499 55 544 63 C589 71 634 80 679 89 C724 98 770 108 815 114 C860 120 913 124 951 127 C989 130 1012 131 1042 130 C1072 129 1101 126 1131 121 C1161 116 1198 105 1223 98 C1248 91 1270 81 1280 78 L1280 348 C1270 351 1248 361 1223 368 C1198 375 1161 386 1131 391 C1101 396 1072 399 1042 400 C1012 401 989 400 951 397 C913 394 860 390 815 384 C770 378 724 368 679 359 C634 350 589 341 544 333 C499 325 453 315 408 310 C363 305 317 301 272 301 C227 301 181 302 136 309 C91 316 23 338 0 344 Z"
+  );
+  filter: drop-shadow(8px 12px 10px rgba(74, 58, 34, 0.4))
+    drop-shadow(0 26px 38px rgba(74, 58, 34, 0.3));
 }
 
 /* 3：真透视——沿垂直轴旋转，右端贴纸边并被放大，向左逐列收进去
    skewX 只是斜切没有纵深，近大远小必须 perspective + rotateY */
-.w-depth-stage { position: relative; min-height: 0; }
+.w-depth-stage {
+  position: relative;
+  min-height: 0;
+}
 .w-depth {
-  position: absolute; right: calc(var(--pad-x) * -1); top: 50%; margin-top: -210px;
-  width: 1100px; height: 420px;
-  display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: repeat(2, 1fr);
-  gap: 3px; background: #FFFDF6;
+  position: absolute;
+  right: calc(var(--pad-x) * -1);
+  top: 50%;
+  margin-top: -210px;
+  width: 1100px;
+  height: 420px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 3px;
+  background: #fffdf6;
   transform-origin: 100% 50%;
   transform: perspective(1600px) rotateY(-25deg);
-  box-shadow: -22px 30px 46px -18px rgba(74,58,34,.42), 0 6px 14px rgba(74,58,34,.14);
+  box-shadow:
+    -22px 30px 46px -18px rgba(74, 58, 34, 0.42),
+    0 6px 14px rgba(74, 58, 34, 0.14);
 }
-.w-depth img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-depth img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .w-depth::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,255,255,.34) 0, rgba(255,255,255,0) 15%),
-    linear-gradient(to top, rgba(40,30,16,.26) 0, rgba(40,30,16,0) 17%);
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.34) 0, rgba(255, 255, 255, 0) 15%),
+    linear-gradient(to top, rgba(40, 30, 16, 0.26) 0, rgba(40, 30, 16, 0) 17%);
 }
 
 /* 4：不对称叶片——左端最厚 393、中间最薄 231、右端回升 283（不超过左端）
@@ -363,15 +709,26 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    这样左下角能继续向图注那行空白里探，而不必抬高整墙、挤掉内容区。 */
 .w-fan {
   position: relative;
-  width: calc(100% + var(--pad-x) * 2); margin-left: calc(var(--pad-x) * -1);
-  height: 400px; display: flex; align-items: stretch; gap: 3px;
-  background: #FFFDF6;
-  clip-path: path("M0 13 C31 17 125 26 186 35 C247 44 314 57 367 64 C420 71 448 74 503 78 C558 82 634 88 700 90 C766 92 827 94 900 93 C973 92 1082 87 1137 84 C1192 81 1204 79 1228 77 C1252 75 1271 74 1280 74 L1280 357 C1264 356 1214 352 1183 349 C1152 346 1122 342 1091 339 C1060 336 1045 335 1000 332 C955 329 856 324 819 322 C782 320 798 321 775 321 C752 321 714 321 684 321 C654 321 632 321 594 322 C556 323 511 323 458 328 C405 333 336 342 276 350 C207 359 130 392 74 398 C40 402 16 404.5 0 406 Z");
-  filter: drop-shadow(0 22px 26px rgba(74,58,34,.34)) drop-shadow(0 4px 8px rgba(74,58,34,.16));
+  width: calc(100% + var(--pad-x) * 2);
+  margin-left: calc(var(--pad-x) * -1);
+  height: 400px;
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  background: #fffdf6;
+  clip-path: path(
+    "M0 13 C31 17 125 26 186 35 C247 44 314 57 367 64 C420 71 448 74 503 78 C558 82 634 88 700 90 C766 92 827 94 900 93 C973 92 1082 87 1137 84 C1192 81 1204 79 1228 77 C1252 75 1271 74 1280 74 L1280 357 C1264 356 1214 352 1183 349 C1152 346 1122 342 1091 339 C1060 336 1045 335 1000 332 C955 329 856 324 819 322 C782 320 798 321 775 321 C752 321 714 321 684 321 C654 321 632 321 594 322 C556 323 511 323 458 328 C405 333 336 342 276 350 C207 359 130 392 74 398 C40 402 16 404.5 0 406 Z"
+  );
+  filter: drop-shadow(0 22px 26px rgba(74, 58, 34, 0.34))
+    drop-shadow(0 4px 8px rgba(74, 58, 34, 0.16));
 }
 .w-fan img {
-  flex: 1 1 0; min-width: 0; height: calc(100% + 20px); align-self: flex-start;
-  object-fit: cover; display: block;
+  flex: 1 1 0;
+  min-width: 0;
+  height: calc(100% + 20px);
+  align-self: flex-start;
+  object-fit: cover;
+  display: block;
 }
 
 /* 6：半圆扇面式——多张围绕半圆展开，扇骨就是放射接缝
@@ -384,37 +741,79 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    换张数 / 换张角用 scripts/fan-wall.py 重算，别手改下面这些数。 */
 .w-sec {
   position: relative;
-  width: calc(100% + var(--pad-x) * 2); margin-left: calc(var(--pad-x) * -1);
-  height: 449px; display: block; background: #FFFDF6;
-  clip-path: path("M0 220 C91 149 193 94 302 57 C410 19 525 0 640 0 C755 0 870 19 978 57 C1087 94 1189 149 1280 220 L1101 449 C1036 398 963 358 884 331 C806 304 723 290 640 290 C557 290 474 304 396 331 C317 358 244 398 179 449 Z");
-  filter: drop-shadow(0 16px 24px rgba(74,58,34,.34)) drop-shadow(0 4px 8px rgba(74,58,34,.16));
+  width: calc(100% + var(--pad-x) * 2);
+  margin-left: calc(var(--pad-x) * -1);
+  height: 449px;
+  display: block;
+  background: #fffdf6;
+  clip-path: path(
+    "M0 220 C91 149 193 94 302 57 C410 19 525 0 640 0 C755 0 870 19 978 57 C1087 94 1189 149 1280 220 L1101 449 C1036 398 963 358 884 331 C806 304 723 290 640 290 C557 290 474 304 396 331 C317 358 244 398 179 449 Z"
+  );
+  filter: drop-shadow(0 16px 24px rgba(74, 58, 34, 0.34))
+    drop-shadow(0 4px 8px rgba(74, 58, 34, 0.16));
 }
-.w-sec .sd { position: absolute; inset: 0; }
+.w-sec .sd {
+  position: absolute;
+  inset: 0;
+}
 .w-sec .sd img {
-  position: absolute; top: 0; height: 100%; width: 460px;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 460px;
   left: calc(var(--cx) - 230px);
-  object-fit: cover; display: block;
+  object-fit: cover;
+  display: block;
 }
-.w-sec .sd:nth-child(1) { --cx: 213px; clip-path: polygon(640px 1040px, 215px -189px, -159px 14px); }
-.w-sec .sd:nth-child(2) { --cx: 492px; clip-path: polygon(640px 1040px, 638px -260px, 219px -190px); }
-.w-sec .sd:nth-child(3) { --cx: 788px; clip-path: polygon(640px 1040px, 1061px -190px, 642px -260px); }
-.w-sec .sd:nth-child(4) { --cx: 1067px; clip-path: polygon(640px 1040px, 1439px 14px, 1065px -189px); }
+.w-sec .sd:nth-child(1) {
+  --cx: 213px;
+  clip-path: polygon(640px 1040px, 215px -189px, -159px 14px);
+}
+.w-sec .sd:nth-child(2) {
+  --cx: 492px;
+  clip-path: polygon(640px 1040px, 638px -260px, 219px -190px);
+}
+.w-sec .sd:nth-child(3) {
+  --cx: 788px;
+  clip-path: polygon(640px 1040px, 1061px -190px, 642px -260px);
+}
+.w-sec .sd:nth-child(4) {
+  --cx: 1067px;
+  clip-path: polygon(640px 1040px, 1439px 14px, 1065px -189px);
+}
 /* 标题压在扇柄：半透明纸色贴条，落在内弧下方的空档里；
    要参考图那种「字直接压在图上」，去掉 background / border / box-shadow，
    改 .sec-t 为 var(--paper) + 暖褐描边（-webkit-text-stroke 1.2px）。
    贴条必须挂在 .sec-wrap 里：扇面是裁剪区，贴条写进 .w-sec 会被整块裁掉。 */
-.sec-wrap { position: relative; }
+.sec-wrap {
+  position: relative;
+}
 .sec-cap {
-  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
-  padding: 12px 32px 14px; text-align: center; white-space: nowrap;
-  background: rgba(250,246,233,.88); border: 1px solid #DED4BC;
-  box-shadow: 0 10px 22px -8px rgba(74,58,34,.45);
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  padding: 12px 32px 14px;
+  text-align: center;
+  white-space: nowrap;
+  background: rgba(250, 246, 233, 0.88);
+  border: 1px solid #ded4bc;
+  box-shadow: 0 10px 22px -8px rgba(74, 58, 34, 0.45);
 }
 .sec-t {
-  font-family: var(--serif); font-size: var(--fs-h1); font-weight: 700;
-  color: var(--green); letter-spacing: .06em; line-height: 1.2;
+  font-family: var(--serif);
+  font-size: var(--fs-h1);
+  font-weight: 700;
+  color: var(--green);
+  letter-spacing: 0.06em;
+  line-height: 1.2;
 }
-.sec-s { font-size: var(--fs-note); color: var(--ink-3); margin-top: 6px; letter-spacing: .04em; }
+.sec-s {
+  font-size: var(--fs-note);
+  color: var(--ink-3);
+  margin-top: 6px;
+  letter-spacing: 0.04em;
+}
 
 /* 7：弧形切幅式——只弯上缘，下缘齐平贴内容区底
    四张竖图并排，上缘自左向右单向抬起（左端最低 200、右端最高 44），下缘齐平：
@@ -422,17 +821,38 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    单段三次贝塞尔，别拼两段——两段切向难接，接缝处会露折角。
    文字落在左上方那块三角纸面里，所以文字块必须挂在墙**外面**：
    clip-path 会把墙内所有子元素一起裁掉，写在墙里标题会整行消失。 */
-.crest-wrap { position: relative; margin-top: auto; }
-.w-crest {
-  width: calc(100% + var(--pad-x) * 2); margin-left: calc(var(--pad-x) * -1);
-  height: 440px; display: flex; align-items: flex-end; gap: 3px;
-  background: #FFFDF6;
-  clip-path: path("M0 200 C420 196 900 150 1280 44 L1280 440 L0 440 Z");
-  filter: drop-shadow(0 -12px 22px rgba(74,58,34,.22));
+.crest-wrap {
+  position: relative;
+  margin-top: auto;
 }
-.w-crest img { flex: 1 1 0; min-width: 0; height: 100%; object-fit: cover; display: block; }
-.crest-head { position: absolute; left: 0; top: 0; width: 660px; }
-.crest-head .wt { margin: 0 0 8px; font-size: var(--fs-h1); }
+.w-crest {
+  width: calc(100% + var(--pad-x) * 2);
+  margin-left: calc(var(--pad-x) * -1);
+  height: 440px;
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  background: #fffdf6;
+  clip-path: path("M0 200 C420 196 900 150 1280 44 L1280 440 L0 440 Z");
+  filter: drop-shadow(0 -12px 22px rgba(74, 58, 34, 0.22));
+}
+.w-crest img {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.crest-head {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 660px;
+}
+.crest-head .wt {
+  margin: 0 0 8px;
+  font-size: var(--fs-h1);
+}
 
 /* ── 8 矩阵网格式：5 列 × 3 行十五格，整面卷成一段圆柱面 ────────────────────
    做法＝正多边形棱柱面：每列 transform: translateZ(-R) rotateY(φ) translateZ(R)，
@@ -442,75 +862,130 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    立体感的大头不在形变而在光：中列离观众最近全亮，越往外越暗越窄；
    再补顶亮底暗与贴地影。容器禁止 filter——会把 3D 子层压平（投影走伪元素）。 */
 .w-cyl {
-  --cw: 212px;  /* 列宽（弦长） */
-  --ch: 132px;  /* 格高 */
-  --cg: 10px;   /* 白缝（横竖同宽） */
-  --R: 678px;   /* 圆柱半径 = 212 ÷ 2sin9° */
-  --a: 18deg;   /* 每列圆心角 δ */
+  --cw: 212px; /* 列宽（弦长） */
+  --ch: 132px; /* 格高 */
+  --cg: 10px; /* 白缝（横竖同宽） */
+  --R: 678px; /* 圆柱半径 = 212 ÷ 2sin9° */
+  --a: 18deg; /* 每列圆心角 δ */
   position: relative;
-  width: 100%; height: 416px; background: none;
-  perspective: 1200px; perspective-origin: 50% 50%;
+  width: 100%;
+  height: 416px;
+  background: none;
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
 }
 /* 贴地影：直接给容器加 filter 会把 3D 子层压平，投影用绝对定位伪元素。
    （此规则与 .w-arc 共用，弧幕几乎全宽所以 left/right 3%，网格墙更窄单独放宽。） */
 .w-cyl::before,
 .w-arc::before {
-  content: ""; position: absolute; left: 3%; right: 3%; bottom: -18px; height: 30px;
-  background: radial-gradient(ellipse at 50% 50%,
-    rgba(52,38,20,.40) 0, rgba(52,38,20,.15) 46%, rgba(52,38,20,0) 74%);
-  filter: blur(5px); pointer-events: none;
+  content: "";
+  position: absolute;
+  left: 3%;
+  right: 3%;
+  bottom: -18px;
+  height: 30px;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(52, 38, 20, 0.4) 0,
+    rgba(52, 38, 20, 0.15) 46%,
+    rgba(52, 38, 20, 0) 74%
+  );
+  filter: blur(5px);
+  pointer-events: none;
 }
-.w-cyl::before { left: 15%; right: 15%; }
+.w-cyl::before {
+  left: 15%;
+  right: 15%;
+}
 /* 列＝棱柱面的一片：五列全部叠在容器中点（absolute 同一位置），
    圆柱位置完全交给 transform——若再用 flex 排开，静态位置会与圆柱位移叠加，
    列距直接翻倍散开（实测踩过）。padding 让出竖缝，列内三格用 margin 让出横缝 */
 .w-cyl .cc {
-  position: absolute; left: calc(50% - var(--cw) / 2); top: 0;
-  width: var(--cw); padding: 0 calc(var(--cg) / 2);
+  position: absolute;
+  left: calc(50% - var(--cw) / 2);
+  top: 0;
+  width: var(--cw);
+  padding: 0 calc(var(--cg) / 2);
   transform: translateZ(calc(var(--R) * -1)) rotateY(var(--ry, 0deg)) translateZ(var(--R));
 }
 .w-cyl .cc img {
-  width: 100%; height: var(--ch); object-fit: cover; display: block;
+  width: 100%;
+  height: var(--ch);
+  object-fit: cover;
+  display: block;
   margin-bottom: var(--cg);
 }
-.w-cyl .cc img:last-child { margin-bottom: 0; }
+.w-cyl .cc img:last-child {
+  margin-bottom: 0;
+}
 /* 列角：−36 / −18 / 0 / 18 / 36（δ=18°），轴在各列自身格心、R 把棱推回圆柱面 */
-.w-cyl .cc:nth-child(1) { --ry: calc(var(--a) * -2); }
-.w-cyl .cc:nth-child(2) { --ry: calc(var(--a) * -1); }
-.w-cyl .cc:nth-child(4) { --ry: var(--a); }
-.w-cyl .cc:nth-child(5) { --ry: calc(var(--a) * 2); }
+.w-cyl .cc:nth-child(1) {
+  --ry: calc(var(--a) * -2);
+}
+.w-cyl .cc:nth-child(2) {
+  --ry: calc(var(--a) * -1);
+}
+.w-cyl .cc:nth-child(4) {
+  --ry: var(--a);
+}
+.w-cyl .cc:nth-child(5) {
+  --ry: calc(var(--a) * 2);
+}
 /* 逐列受光：光在上偏中——中列全亮，越往外越暗；外列外缘再压一道背光暗边 */
 .w-cyl .cc::after {
-  content: ""; position: absolute; inset: 0 calc(var(--cg) / 2); pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0 calc(var(--cg) / 2);
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.30) 0, rgba(255,251,238,0) 22%),
-    linear-gradient(to top, rgba(34,24,12,.30) 0, rgba(34,24,12,0) 20%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.3) 0, rgba(255, 251, 238, 0) 22%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.3) 0, rgba(34, 24, 12, 0) 20%);
 }
 .w-cyl .cc:nth-child(2)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.30) 0, rgba(255,251,238,0) 22%),
-    linear-gradient(to top, rgba(34,24,12,.30) 0, rgba(34,24,12,0) 20%),
-    linear-gradient(to right, rgba(255,250,235,.16) 0, rgba(255,250,235,0) 30%,
-      rgba(30,21,10,0) 55%, rgba(30,21,10,.30) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.3) 0, rgba(255, 251, 238, 0) 22%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.3) 0, rgba(34, 24, 12, 0) 20%),
+    linear-gradient(
+      to right,
+      rgba(255, 250, 235, 0.16) 0,
+      rgba(255, 250, 235, 0) 30%,
+      rgba(30, 21, 10, 0) 55%,
+      rgba(30, 21, 10, 0.3) 100%
+    );
 }
 .w-cyl .cc:nth-child(4)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.30) 0, rgba(255,251,238,0) 22%),
-    linear-gradient(to top, rgba(34,24,12,.30) 0, rgba(34,24,12,0) 20%),
-    linear-gradient(to left, rgba(255,250,235,.16) 0, rgba(255,250,235,0) 30%,
-      rgba(30,21,10,0) 55%, rgba(30,21,10,.30) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.3) 0, rgba(255, 251, 238, 0) 22%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.3) 0, rgba(34, 24, 12, 0) 20%),
+    linear-gradient(
+      to left,
+      rgba(255, 250, 235, 0.16) 0,
+      rgba(255, 250, 235, 0) 30%,
+      rgba(30, 21, 10, 0) 55%,
+      rgba(30, 21, 10, 0.3) 100%
+    );
 }
 .w-cyl .cc:nth-child(1)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.26) 0, rgba(255,251,238,0) 22%),
-    linear-gradient(to top, rgba(34,24,12,.32) 0, rgba(34,24,12,0) 20%),
-    linear-gradient(to right, rgba(30,21,10,.44) 0, rgba(30,21,10,.10) 55%, rgba(255,250,235,.22) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.26) 0, rgba(255, 251, 238, 0) 22%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.32) 0, rgba(34, 24, 12, 0) 20%),
+    linear-gradient(
+      to right,
+      rgba(30, 21, 10, 0.44) 0,
+      rgba(30, 21, 10, 0.1) 55%,
+      rgba(255, 250, 235, 0.22) 100%
+    );
 }
 .w-cyl .cc:nth-child(5)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.26) 0, rgba(255,251,238,0) 22%),
-    linear-gradient(to top, rgba(34,24,12,.32) 0, rgba(34,24,12,0) 20%),
-    linear-gradient(to left, rgba(30,21,10,.44) 0, rgba(30,21,10,.10) 55%, rgba(255,250,235,.22) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.26) 0, rgba(255, 251, 238, 0) 22%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.32) 0, rgba(34, 24, 12, 0) 20%),
+    linear-gradient(
+      to left,
+      rgba(30, 21, 10, 0.44) 0,
+      rgba(30, 21, 10, 0.1) 55%,
+      rgba(255, 250, 235, 0.22) 100%
+    );
 }
 
 /* ── 9 折页长卷式（之字形手风琴）：四片等宽梯形折成 W 形折屏 ────────────────────
@@ -521,34 +996,67 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    是之字形手风琴，不是中间鼓起的拱；落差约为页高 10%，太大两端就塌成窄条。
    四片等宽——原稿四片边界正好落在四等分点上。 */
 .w-fold {
-  display: flex; gap: 0; height: 404px; background: none;
-  filter: drop-shadow(0 22px 26px rgba(52,38,20,.34)) drop-shadow(0 4px 8px rgba(52,38,20,.16));
+  display: flex;
+  gap: 0;
+  height: 404px;
+  background: none;
+  filter: drop-shadow(0 22px 26px rgba(52, 38, 20, 0.34))
+    drop-shadow(0 4px 8px rgba(52, 38, 20, 0.16));
 }
-.w-fold .lf { position: relative; flex: 1 1 0; min-width: 0; }
-.w-fold .lf img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-fold .lf {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.w-fold .lf img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 折线端点：上缘 6 → 46 → 6 → 46 → 6，下缘 398 → 358 → 398 → 358 → 398。
    相邻两片共用同一对 y，接缝既没有台阶也没有白缝；奇数片向右收、偶数片向右放，
    拼出「高—矮—高—矮—高」的之字。上下各留 6px，别顶到 404 的边界。 */
-.w-fold .lf:nth-child(1) { clip-path: polygon(0 6px,  100% 46px, 100% 358px, 0 398px); }
-.w-fold .lf:nth-child(2) { clip-path: polygon(0 46px, 100% 6px,  100% 398px, 0 358px); }
-.w-fold .lf:nth-child(3) { clip-path: polygon(0 6px,  100% 46px, 100% 358px, 0 398px); }
-.w-fold .lf:nth-child(4) { clip-path: polygon(0 46px, 100% 6px,  100% 398px, 0 358px); }
+.w-fold .lf:nth-child(1) {
+  clip-path: polygon(0 6px, 100% 46px, 100% 358px, 0 398px);
+}
+.w-fold .lf:nth-child(2) {
+  clip-path: polygon(0 46px, 100% 6px, 100% 398px, 0 358px);
+}
+.w-fold .lf:nth-child(3) {
+  clip-path: polygon(0 6px, 100% 46px, 100% 358px, 0 398px);
+}
+.w-fold .lf:nth-child(4) {
+  clip-path: polygon(0 46px, 100% 6px, 100% 398px, 0 358px);
+}
 /* 折缝：每片左端一道 3px 高光（#FFFDF6）、右端一道 6% 宽的暗边，
    相邻两片一拼就是「亮—暗」的折角；两侧都压暗只会糊成一条黑边，读不出折。 */
 .w-fold .lf::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.22) 0, rgba(255,251,238,0) 14%),
-    linear-gradient(to top, rgba(34,24,12,.24) 0, rgba(34,24,12,0) 14%),
-    linear-gradient(to right,
-      rgba(255,253,246,.60) 0, rgba(255,253,246,.14) 0.8%, rgba(255,253,246,0) 2.6%,
-      rgba(34,24,12,0) 94%, rgba(34,24,12,.56) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.22) 0, rgba(255, 251, 238, 0) 14%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.24) 0, rgba(34, 24, 12, 0) 14%),
+    linear-gradient(
+      to right,
+      rgba(255, 253, 246, 0.6) 0,
+      rgba(255, 253, 246, 0.14) 0.8%,
+      rgba(255, 253, 246, 0) 2.6%,
+      rgba(34, 24, 12, 0) 94%,
+      rgba(34, 24, 12, 0.56) 100%
+    );
 }
 /* 片间亮度差：折屏的两片是朝着相反方向转的，不压暗就会读成一整张连续全景图 */
 .w-fold .lf:nth-child(1) img,
-.w-fold .lf:nth-child(4) img { filter: brightness(.84) saturate(.96); }
+.w-fold .lf:nth-child(4) img {
+  filter: brightness(0.84) saturate(0.96);
+}
 .w-fold .lf:nth-child(2) img,
-.w-fold .lf:nth-child(3) img { filter: brightness(1.04); }
+.w-fold .lf:nth-child(3) img {
+  filter: brightness(1.04);
+}
 
 /* ── 10/11 弧幕连屏式（弧带）：一条相纸带被掰弯 ──────────────────────────────────
    与 9 同法：四片共边裁切，相邻两片共用同一对折线端点，接缝不留台阶——
@@ -557,55 +1065,112 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    默认「中段收」，加 .sag 反过来（中段鼓、两端收）。五张加 .n5。 */
 .w-arc {
   position: relative;
-  display: flex; gap: 0; background: none;
-  width: calc(100% + 30px); margin-left: -15px;
+  display: flex;
+  gap: 0;
+  background: none;
+  width: calc(100% + 30px);
+  margin-left: -15px;
   height: 404px;
 }
-.w-arc .ai { position: relative; flex: 1 1 0; min-width: 0; overflow: hidden; }
-.w-arc .ai > img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-arc .ai {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.w-arc .ai > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 左右各让 3px 出来当缝：缝靠裁切留白，不靠 gap——gap 会把梯形接缝撕开 */
-.w-arc .ai:nth-child(1) { clip-path: polygon(3px 6%, calc(100% - 3px) 12.5%, calc(100% - 3px) 87.5%, 3px 94%); }
-.w-arc .ai:nth-child(2) { clip-path: polygon(3px 12.5%, calc(100% - 3px) 14.5%, calc(100% - 3px) 85.5%, 3px 87.5%); }
-.w-arc .ai:nth-child(3) { clip-path: polygon(3px 14.5%, calc(100% - 3px) 12.5%, calc(100% - 3px) 87.5%, 3px 85.5%); }
-.w-arc .ai:nth-child(4) { clip-path: polygon(3px 12.5%, calc(100% - 3px) 6%, calc(100% - 3px) 94%, 3px 87.5%); }
-.w-arc.sag .ai:nth-child(1) { clip-path: polygon(3px 14.5%, calc(100% - 3px) 8%, calc(100% - 3px) 92%, 3px 85.5%); }
-.w-arc.sag .ai:nth-child(2) { clip-path: polygon(3px 8%, calc(100% - 3px) 6%, calc(100% - 3px) 94%, 3px 92%); }
-.w-arc.sag .ai:nth-child(3) { clip-path: polygon(3px 6%, calc(100% - 3px) 8%, calc(100% - 3px) 92%, 3px 94%); }
-.w-arc.sag .ai:nth-child(4) { clip-path: polygon(3px 8%, calc(100% - 3px) 14.5%, calc(100% - 3px) 85.5%, 3px 92%); }
+.w-arc .ai:nth-child(1) {
+  clip-path: polygon(3px 6%, calc(100% - 3px) 12.5%, calc(100% - 3px) 87.5%, 3px 94%);
+}
+.w-arc .ai:nth-child(2) {
+  clip-path: polygon(3px 12.5%, calc(100% - 3px) 14.5%, calc(100% - 3px) 85.5%, 3px 87.5%);
+}
+.w-arc .ai:nth-child(3) {
+  clip-path: polygon(3px 14.5%, calc(100% - 3px) 12.5%, calc(100% - 3px) 87.5%, 3px 85.5%);
+}
+.w-arc .ai:nth-child(4) {
+  clip-path: polygon(3px 12.5%, calc(100% - 3px) 6%, calc(100% - 3px) 94%, 3px 87.5%);
+}
+.w-arc.sag .ai:nth-child(1) {
+  clip-path: polygon(3px 14.5%, calc(100% - 3px) 8%, calc(100% - 3px) 92%, 3px 85.5%);
+}
+.w-arc.sag .ai:nth-child(2) {
+  clip-path: polygon(3px 8%, calc(100% - 3px) 6%, calc(100% - 3px) 94%, 3px 92%);
+}
+.w-arc.sag .ai:nth-child(3) {
+  clip-path: polygon(3px 6%, calc(100% - 3px) 8%, calc(100% - 3px) 92%, 3px 94%);
+}
+.w-arc.sag .ai:nth-child(4) {
+  clip-path: polygon(3px 8%, calc(100% - 3px) 14.5%, calc(100% - 3px) 85.5%, 3px 92%);
+}
 /* 受光：外端离观众近、更亮；中段退远、压暗。方向写在每片自己的渐变里，
    不靠整体叠一层——整条带子压一层，弯的地方就没有明暗交界了。 */
 .w-arc .ai::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.26) 0, rgba(255,251,238,0) 18%),
-    linear-gradient(to top, rgba(34,24,12,.26) 0, rgba(34,24,12,0) 16%),
-    linear-gradient(to right, rgba(255,253,246,.42) 0, rgba(255,253,246,0) 1%,
-      rgba(34,24,12,.20) 2.4%, rgba(34,24,12,0) 12%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.26) 0, rgba(255, 251, 238, 0) 18%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.26) 0, rgba(34, 24, 12, 0) 16%),
+    linear-gradient(
+      to right,
+      rgba(255, 253, 246, 0.42) 0,
+      rgba(255, 253, 246, 0) 1%,
+      rgba(34, 24, 12, 0.2) 2.4%,
+      rgba(34, 24, 12, 0) 12%
+    );
 }
 .w-arc .ai:nth-child(1)::after,
 .w-arc .ai:nth-child(4)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.30) 0, rgba(255,251,238,0) 20%),
-    linear-gradient(to top, rgba(34,24,12,.24) 0, rgba(34,24,12,0) 18%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.3) 0, rgba(255, 251, 238, 0) 20%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.24) 0, rgba(34, 24, 12, 0) 18%);
 }
 .w-arc .ai:nth-child(2)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.16) 0, rgba(255,251,238,0) 18%),
-    linear-gradient(to top, rgba(34,24,12,.34) 0, rgba(34,24,12,0) 18%),
-    linear-gradient(to right, rgba(30,21,10,.10) 0, rgba(30,21,10,0) 30%, rgba(30,21,10,.18) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.16) 0, rgba(255, 251, 238, 0) 18%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.34) 0, rgba(34, 24, 12, 0) 18%),
+    linear-gradient(
+      to right,
+      rgba(30, 21, 10, 0.1) 0,
+      rgba(30, 21, 10, 0) 30%,
+      rgba(30, 21, 10, 0.18) 100%
+    );
 }
 .w-arc .ai:nth-child(3)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.16) 0, rgba(255,251,238,0) 18%),
-    linear-gradient(to top, rgba(34,24,12,.34) 0, rgba(34,24,12,0) 18%),
-    linear-gradient(to left, rgba(30,21,10,.10) 0, rgba(30,21,10,0) 30%, rgba(30,21,10,.18) 100%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.16) 0, rgba(255, 251, 238, 0) 18%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.34) 0, rgba(34, 24, 12, 0) 18%),
+    linear-gradient(
+      to left,
+      rgba(30, 21, 10, 0.1) 0,
+      rgba(30, 21, 10, 0) 30%,
+      rgba(30, 21, 10, 0.18) 100%
+    );
 }
 /* 五张：缝更密，端的放大与中段的压缩各让一步，否则端张被挤成细条 */
-.w-arc.n5 .ai:nth-child(1) { clip-path: polygon(3px 9%, calc(100% - 3px) 13%, calc(100% - 3px) 87.6%, 3px 92%); }
-.w-arc.n5 .ai:nth-child(2) { clip-path: polygon(3px 13%, calc(100% - 3px) 12.4%, calc(100% - 3px) 88.2%, 3px 87.6%); }
-.w-arc.n5 .ai:nth-child(3) { clip-path: polygon(3px 12.4%, calc(100% - 3px) 12.4%, calc(100% - 3px) 88.2%, 3px 88.2%); }
-.w-arc.n5 .ai:nth-child(4) { clip-path: polygon(3px 12.4%, calc(100% - 3px) 13%, calc(100% - 3px) 87.6%, 3px 88.2%); }
-.w-arc.n5 .ai:nth-child(5) { clip-path: polygon(3px 13%, calc(100% - 3px) 9%, calc(100% - 3px) 92%, 3px 87.6%); }
+.w-arc.n5 .ai:nth-child(1) {
+  clip-path: polygon(3px 9%, calc(100% - 3px) 13%, calc(100% - 3px) 87.6%, 3px 92%);
+}
+.w-arc.n5 .ai:nth-child(2) {
+  clip-path: polygon(3px 13%, calc(100% - 3px) 12.4%, calc(100% - 3px) 88.2%, 3px 87.6%);
+}
+.w-arc.n5 .ai:nth-child(3) {
+  clip-path: polygon(3px 12.4%, calc(100% - 3px) 12.4%, calc(100% - 3px) 88.2%, 3px 88.2%);
+}
+.w-arc.n5 .ai:nth-child(4) {
+  clip-path: polygon(3px 12.4%, calc(100% - 3px) 13%, calc(100% - 3px) 87.6%, 3px 88.2%);
+}
+.w-arc.n5 .ai:nth-child(5) {
+  clip-path: polygon(3px 13%, calc(100% - 3px) 9%, calc(100% - 3px) 92%, 3px 87.6%);
+}
 
 /* 5：螺旋长卷式（旧称「盘旋丝带」）——七块拼成一条自上而下绕行的带子，末端两块并排落地
    十二式里唯一用内联 SVG 的一式：七块共享轮廓、还要在主图之上描出纸白缝，
@@ -614,28 +1179,38 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    每块的 <image> 铺满自己的 bbox、按 slice 裁切，所以每块都近似独立取景。
    七条 path 与 bbox 原样抄自 components.md 第八节，改动时两边同步。 */
 .w-coil {
-  width: 100%; height: auto; display: block;
-  filter: drop-shadow(0 16px 22px rgba(74,58,34,.22)) drop-shadow(0 3px 6px rgba(74,58,34,.10));
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 16px 22px rgba(74, 58, 34, 0.22))
+    drop-shadow(0 3px 6px rgba(74, 58, 34, 0.1));
 }
 /* 立体感主力在逐段投影：后画的段压在前一段上，各带自己的影，带子才读得出层叠；
    只留塔级一层会显得平（2026-11-27 用户反馈后从「投影只挂 svg」改过来）。
    投影必须用 SVG 原生滤镜（defs 里的 #coilShadow，挂在每段 filter 属性上）——
    CSS filter 挂内层 <g> 会先按用户单位栅格化再放大，整塔发虚。 */
 /* 受光层：.lit 内按段交替铺 coilLiteA（上亮下暗）/ coilLiteB（反向），渐变写在 SVG defs 里 */
-.w-coil .lit { pointer-events: none; }
+.w-coil .lit {
+  pointer-events: none;
+}
 
 /* 立体的最后一道：沿遮罩轮廓压一层顶亮底暗，读出弯曲受光 */
 .w-wave::after,
 .w-fan::after,
 .w-sec::after,
 .w-crest::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,255,255,.50) 0, rgba(255,255,255,0) 14%),
-    linear-gradient(to top, rgba(40,30,16,.34) 0, rgba(40,30,16,0) 18%);
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.5) 0, rgba(255, 255, 255, 0) 14%),
+    linear-gradient(to top, rgba(40, 30, 16, 0.34) 0, rgba(40, 30, 16, 0) 18%);
 }
 /* 左端下探段也要有底部压暗：::after 跟着延到图片底（超出看板的部分被同一条 path 裁掉） */
-.w-fan::after { bottom: -20px; }
+.w-fan::after {
+  bottom: -20px;
+}
 
 /* ── 12 峰谷天际线式：一排竖幅底边对齐，高度对称起伏，正中深色主塔拔起压轴 ──────────
    这一式的全部戏剧性都在「高差」上：端塔最高，向中递减成谷，主塔在正中拔起到容器满高；
@@ -646,48 +1221,91 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    平铺无裁切，贴地影可以直接用伪元素 ::before。 */
 .w-sky {
   position: relative;
-  display: flex; align-items: flex-end; gap: 10px;
-  width: 100%; height: 380px; background: none;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  width: 100%;
+  height: 380px;
+  background: none;
 }
 .w-sky .pc {
-  position: relative; flex: 1 1 0; min-width: 0;
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
   height: var(--h, 200px);
-  box-shadow: 0 14px 18px rgba(74,58,34,.16), 0 3px 6px rgba(74,58,34,.10);
+  box-shadow:
+    0 14px 18px rgba(74, 58, 34, 0.16),
+    0 3px 6px rgba(74, 58, 34, 0.1);
 }
-.w-sky .pc img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-sky .pc img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 高度表（9 扇对称）：端塔 300 → 158 → 178 → 198 → 主塔满高 380 */
-.w-sky .pc:nth-child(1), .w-sky .pc:nth-last-child(1) { height: 300px; }
-.w-sky .pc:nth-child(2), .w-sky .pc:nth-last-child(2) { height: 158px; }
-.w-sky .pc:nth-child(3), .w-sky .pc:nth-last-child(3) { height: 178px; }
-.w-sky .pc:nth-child(4), .w-sky .pc:nth-last-child(4) { height: 198px; }
-.w-sky .pc.pk { height: 100%; }
+.w-sky .pc:nth-child(1),
+.w-sky .pc:nth-last-child(1) {
+  height: 300px;
+}
+.w-sky .pc:nth-child(2),
+.w-sky .pc:nth-last-child(2) {
+  height: 158px;
+}
+.w-sky .pc:nth-child(3),
+.w-sky .pc:nth-last-child(3) {
+  height: 178px;
+}
+.w-sky .pc:nth-child(4),
+.w-sky .pc:nth-last-child(4) {
+  height: 198px;
+}
+.w-sky .pc.pk {
+  height: 100%;
+}
 /* 主塔：全页唯一深色块，与两侧亮谷拉开两个层次的明度差 */
-.w-sky .pk img { filter: brightness(.55) saturate(.72) contrast(1.02); }
+.w-sky .pk img {
+  filter: brightness(0.55) saturate(0.72) contrast(1.02);
+}
 /* 受光：共用顶亮底暗；端塔外缘补侧光；主塔上缘留一点天光、底部沉到近黑 */
 .w-sky .pc::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.26) 0, rgba(255,251,238,0) 18%),
-    linear-gradient(to top, rgba(34,24,12,.22) 0, rgba(34,24,12,0) 16%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.26) 0, rgba(255, 251, 238, 0) 18%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.22) 0, rgba(34, 24, 12, 0) 16%);
 }
-.w-sky .pc:nth-child(1)::after, .w-sky .pc:nth-last-child(1)::after {
+.w-sky .pc:nth-child(1)::after,
+.w-sky .pc:nth-last-child(1)::after {
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.30) 0, rgba(255,251,238,0) 18%),
-    linear-gradient(to top, rgba(34,24,12,.22) 0, rgba(34,24,12,0) 16%),
-    linear-gradient(to right, rgba(255,253,246,.30) 0, rgba(255,253,246,0) 26%),
-    linear-gradient(to left, rgba(255,253,246,.30) 0, rgba(255,253,246,0) 26%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.3) 0, rgba(255, 251, 238, 0) 18%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.22) 0, rgba(34, 24, 12, 0) 16%),
+    linear-gradient(to right, rgba(255, 253, 246, 0.3) 0, rgba(255, 253, 246, 0) 26%),
+    linear-gradient(to left, rgba(255, 253, 246, 0.3) 0, rgba(255, 253, 246, 0) 26%);
 }
 .w-sky .pk::after {
   background:
-    linear-gradient(to bottom, rgba(255,246,220,.30) 0, rgba(255,246,220,0) 14%),
-    linear-gradient(to top, rgba(10,14,10,.50) 0, rgba(10,14,10,0) 30%);
+    linear-gradient(to bottom, rgba(255, 246, 220, 0.3) 0, rgba(255, 246, 220, 0) 14%),
+    linear-gradient(to top, rgba(10, 14, 10, 0.5) 0, rgba(10, 14, 10, 0) 30%);
 }
 /* 贴地影：一条整影压在底边线上 */
 .w-sky::before {
-  content: ""; position: absolute; left: 1%; right: 1%; bottom: -16px; height: 26px;
-  background: radial-gradient(ellipse at 50% 50%,
-    rgba(52,38,20,.34) 0, rgba(52,38,20,.12) 48%, rgba(52,38,20,0) 74%);
-  filter: blur(4px); pointer-events: none;
+  content: "";
+  position: absolute;
+  left: 1%;
+  right: 1%;
+  bottom: -16px;
+  height: 26px;
+  background: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(52, 38, 20, 0.34) 0,
+    rgba(52, 38, 20, 0.12) 48%,
+    rgba(52, 38, 20, 0) 74%
+  );
+  filter: blur(4px);
+  pointer-events: none;
 }
 
 /* ── 13 四季弧线式：整页通栏、左右贴边，一条贝塞尔弧裁出「远小近大」─────────────────
@@ -703,24 +1321,48 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    与 12 峰谷天际线的分野：那式对称压轴靠深色主塔；这式弧顶偏右、单向行进讲时间。 */
 .w-tarc {
   position: relative;
-  width: calc(100% + var(--pad-x) * 2); margin-left: calc(var(--pad-x) * -1);
-  height: 420px; background: none;
-  filter: drop-shadow(0 16px 20px rgba(74,58,34,.20)) drop-shadow(0 3px 6px rgba(74,58,34,.10));
+  width: calc(100% + var(--pad-x) * 2);
+  margin-left: calc(var(--pad-x) * -1);
+  height: 420px;
+  background: none;
+  filter: drop-shadow(0 16px 20px rgba(74, 58, 34, 0.2))
+    drop-shadow(0 3px 6px rgba(74, 58, 34, 0.1));
 }
 .w-tarc .cin {
-  display: flex; gap: 8px; width: 100%; height: 100%;
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
   clip-path: path("M0 159 C522 74 892 23 1280 52 L1280 420 C697 293 261 220 0 340 Z");
 }
-.w-tarc .cl { position: relative; flex: 1 1 0; min-width: 0; }
-.w-tarc .cl img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-tarc .cl {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.w-tarc .cl img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 弧形时间轴：金色细线沿顶弧走，四枚金节点钉在弧线上（圆心即弧上的点） */
-.w-tarc .axis { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.w-tarc .axis {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
 /* 受光随弧走：顶缘补亮、底缘压暗；::after 在 .cin 内，跟着同一条 path 裁 */
 .w-tarc .cin::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   background:
-    linear-gradient(to bottom, rgba(255,251,238,.20) 0, rgba(255,251,238,0) 14%),
-    linear-gradient(to top, rgba(34,24,12,.22) 0, rgba(34,24,12,0) 12%);
+    linear-gradient(to bottom, rgba(255, 251, 238, 0.2) 0, rgba(255, 251, 238, 0) 14%),
+    linear-gradient(to top, rgba(34, 24, 12, 0.22) 0, rgba(34, 24, 12, 0) 12%);
 }
 
 /* ── 14 弧形内凹式：三向出血——上缘一条内凹弧，下缘铺满页底、左右贴纸边 ──────────────
@@ -734,20 +1376,40 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    向上打（clip 会裁掉元素自身的影子）。页底被图墙占用，本式**不设页脚条**，
    图注写进 lead 行。 */
 .w-conc {
-  position: absolute; left: calc(var(--pad-x) * -1); right: calc(var(--pad-x) * -1);
-  bottom: -58px; height: 470px; background: none;
-  filter: drop-shadow(0 -10px 16px rgba(74,58,34,.18)) drop-shadow(0 -2px 5px rgba(74,58,34,.10));
+  position: absolute;
+  left: calc(var(--pad-x) * -1);
+  right: calc(var(--pad-x) * -1);
+  bottom: -58px;
+  height: 470px;
+  background: none;
+  filter: drop-shadow(0 -10px 16px rgba(74, 58, 34, 0.18))
+    drop-shadow(0 -2px 5px rgba(74, 58, 34, 0.1));
 }
 .w-conc .cin {
-  display: flex; gap: 8px; width: 100%; height: 100%;
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
   clip-path: path("M0 40 Q640 250 1280 40 L1280 470 L0 470 Z");
 }
-.w-conc .cl { position: relative; flex: 1 1 0; min-width: 0; }
-.w-conc .cl img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-conc .cl {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+}
+.w-conc .cl img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 受光随弧走：底缘压暗沉到页底；::after 在 .cin 内，跟着同一条 path 裁 */
 .w-conc .cin::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(to top, rgba(34,24,12,.22) 0, rgba(34,24,12,0) 14%);
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(to top, rgba(34, 24, 12, 0.22) 0, rgba(34, 24, 12, 0) 14%);
 }
 
 /* ── 15 斜切折页式：左右两翼竖幅，底边向中脊斜切收拢，中脊下方展开漏斗托图注 ──────────
@@ -758,104 +1420,282 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    裁切写在 img 的 clip-path 上，投影挂 .lf 的 filter——clip 会裁掉元素自身的
    box-shadow / 自身 filter 影子，挂在父级 drop-shadow 才能沿斜边落下。 */
 .w-tilt {
-  position: relative; display: flex; align-items: flex-start; gap: 6px;
-  height: 470px; background: none;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  height: 470px;
+  background: none;
 }
-.w-tilt .lf { position: relative; flex: 1 1 0; min-width: 0; height: 310px;
-  filter: drop-shadow(0 12px 14px rgba(74,58,34,.18)); }
-.w-tilt .lf img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.w-tilt .lf {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  height: 310px;
+  filter: drop-shadow(0 12px 14px rgba(74, 58, 34, 0.18));
+}
+.w-tilt .lf img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 /* 斜切端点：外→内逐级收拢，左右两翼镜像；第 1/6 片齐底不裁 */
-.w-tilt .lf:nth-child(2) { clip-path: polygon(0 0, 100% 0, 100% 230px, 0 274px); }
-.w-tilt .lf:nth-child(3) { clip-path: polygon(0 0, 100% 0, 100% 168px, 0 213px); }
-.w-tilt .lf:nth-child(5) { clip-path: polygon(0 0, 100% 0, 100% 213px, 0 168px); }
-.w-tilt .lf:nth-child(6) { clip-path: polygon(0 0, 100% 0, 100% 274px, 0 230px); }
+.w-tilt .lf:nth-child(2) {
+  clip-path: polygon(0 0, 100% 0, 100% 230px, 0 274px);
+}
+.w-tilt .lf:nth-child(3) {
+  clip-path: polygon(0 0, 100% 0, 100% 168px, 0 213px);
+}
+.w-tilt .lf:nth-child(5) {
+  clip-path: polygon(0 0, 100% 0, 100% 213px, 0 168px);
+}
+.w-tilt .lf:nth-child(6) {
+  clip-path: polygon(0 0, 100% 0, 100% 274px, 0 230px);
+}
 /* 中脊：两翼之间的折缝，两侧各一道被翼片压出的暗边，中间一线高光读出「脊」 */
-.w-tilt .spine { flex: 0 0 30px; height: 310px; pointer-events: none; }
+.w-tilt .spine {
+  flex: 0 0 30px;
+  height: 310px;
+  pointer-events: none;
+}
 .w-tilt .spine::before {
-  content: ""; position: absolute; inset: 0;
-  background: linear-gradient(to right,
-    rgba(34,24,12,.12) 0, rgba(34,24,12,0) 26%,
-    rgba(255,253,246,.55) 50%,
-    rgba(34,24,12,0) 74%, rgba(34,24,12,.12) 100%);
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(34, 24, 12, 0.12) 0,
+    rgba(34, 24, 12, 0) 26%,
+    rgba(255, 253, 246, 0.55) 50%,
+    rgba(34, 24, 12, 0) 74%,
+    rgba(34, 24, 12, 0.12) 100%
+  );
 }
 /* 折脊漏斗：内扇斜线向下继续展开成梯形，图注坐在里面；投影向上打在斜切边上。
    居中用 margin-left 不用 translateX——wallRise 的 transform 会把它整个覆盖掉 */
 .w-tilt .funnel {
-  position: absolute; left: 50%; top: 168px; width: 620px; height: 288px;
-  margin-left: -310px; pointer-events: none;
-  filter: drop-shadow(0 -10px 14px rgba(74,58,34,.17)) drop-shadow(0 6px 10px rgba(74,58,34,.08));
+  position: absolute;
+  left: 50%;
+  top: 168px;
+  width: 620px;
+  height: 288px;
+  margin-left: -310px;
+  pointer-events: none;
+  filter: drop-shadow(0 -10px 14px rgba(74, 58, 34, 0.17))
+    drop-shadow(0 6px 10px rgba(74, 58, 34, 0.08));
 }
 .w-tilt .funnel::before {
-  content: ""; position: absolute; inset: 0;
+  content: "";
+  position: absolute;
+  inset: 0;
   clip-path: polygon(calc(50% - 15px) 0, calc(50% + 15px) 0, 100% 100%, 0 100%);
-  background: linear-gradient(180deg, #FBF7EE 0%, #F1E9D9 66%, #E4D8C0 100%);
+  background: linear-gradient(180deg, #fbf7ee 0%, #f1e9d9 66%, #e4d8c0 100%);
 }
 .w-tilt .funnel .fcap {
-  position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%);
-  width: 82%; text-align: center; font-size: 14px; line-height: 1.65; color: #6F6350;
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  width: 82%;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #6f6350;
 }
 /* 顶缘高光与片间亮度差：内扇刚展开、受光最足，往外逐级压暗读出纵深 */
 .w-tilt .lf::after {
-  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14%; pointer-events: none;
-  background: linear-gradient(to bottom, rgba(255,251,238,.20) 0, rgba(255,251,238,0) 100%);
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 14%;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(255, 251, 238, 0.2) 0, rgba(255, 251, 238, 0) 100%);
 }
-.w-tilt .lf:nth-child(1) img, .w-tilt .lf:nth-child(7) img { filter: brightness(.93); }
-.w-tilt .lf:nth-child(2) img, .w-tilt .lf:nth-child(6) img { filter: brightness(.98); }
-.w-tilt .lf:nth-child(3) img, .w-tilt .lf:nth-child(5) img { filter: brightness(1.03); }
+.w-tilt .lf:nth-child(1) img,
+.w-tilt .lf:nth-child(7) img {
+  filter: brightness(0.93);
+}
+.w-tilt .lf:nth-child(2) img,
+.w-tilt .lf:nth-child(6) img {
+  filter: brightness(0.98);
+}
+.w-tilt .lf:nth-child(3) img,
+.w-tilt .lf:nth-child(5) img {
+  filter: brightness(1.03);
+}
 
 /* ── 图墙入场：默认纯 CSS，零依赖 ────────────────────────────
    静态形态已经成立，动画只做「浮起 / 转正」一件事，0.7s 内结束不抢讲者节奏。
    若引入 assets/fx.js 并检测到 GSAP，会加上 html.fx-js 改由 GSAP 编排，下面的 CSS 入场自动让位。 */
 @media (prefers-reduced-motion: no-preference) {
-  @keyframes wallRise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
-  @keyframes wallFade { from { opacity: 0; } to { opacity: 1; } }
-  @keyframes wallTurn {
-    from { opacity: 0; transform: perspective(1600px) rotateY(-38deg); }
-    to   { opacity: 1; transform: perspective(1600px) rotateY(-25deg); }
+  @keyframes wallRise {
+    from {
+      opacity: 0;
+      transform: translateY(22px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
-  .slide.on .w-wave { animation: wallRise .7s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-fan { animation: wallRise .7s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-fan img { animation: wallFade .55s ease-out both; }
-  .slide.on .w-fan img:nth-child(2) { animation-delay: .07s; }
-  .slide.on .w-fan img:nth-child(3) { animation-delay: .14s; }
-  .slide.on .w-fan img:nth-child(4) { animation-delay: .21s; }
-  .slide.on .w-fan img:nth-child(5) { animation-delay: .28s; }
-  .slide.on .w-coil { animation: wallRise .75s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-sec { animation: wallRise .7s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-sec .sd img { animation: wallFade .55s ease-out both; }
-  .slide.on .w-sec .sd:nth-child(2) img { animation-delay: .07s; }
-  .slide.on .w-sec .sd:nth-child(3) img { animation-delay: .14s; }
-  .slide.on .w-sec .sd:nth-child(4) img { animation-delay: .21s; }
-  .slide.on .w-crest { animation: wallRise .7s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-depth { animation: wallTurn .8s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-cyl .cc { animation: wallFade .5s ease-out both; }
-  .slide.on .w-cyl .cc:nth-child(2) { animation-delay: .06s; }
-  .slide.on .w-cyl .cc:nth-child(3) { animation-delay: .12s; }
-  .slide.on .w-cyl .cc:nth-child(4) { animation-delay: .18s; }
-  .slide.on .w-cyl .cc:nth-child(5) { animation-delay: .24s; }
-  .slide.on .w-fold .lf { animation: wallRise .6s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-fold .lf:nth-child(3), .slide.on .w-fold .lf:nth-child(5) { animation-delay: 0s; }
-  .slide.on .w-fold .lf:nth-child(2), .slide.on .w-fold .lf:nth-child(6) { animation-delay: .09s; }
-  .slide.on .w-fold .lf:nth-child(1), .slide.on .w-fold .lf:nth-child(7) { animation-delay: .18s; }
-  .slide.on .w-fold .funnel { animation: wallFade .7s ease-out both; animation-delay: .30s; }
-  .slide.on .w-arc .ai { animation: wallFade .55s ease-out both; }
-  .slide.on .w-arc .ai:nth-child(2) { animation-delay: .07s; }
-  .slide.on .w-arc .ai:nth-child(3) { animation-delay: .14s; }
-  .slide.on .w-arc .ai:nth-child(4) { animation-delay: .21s; }
-  .slide.on .w-arc .ai:nth-child(5) { animation-delay: .28s; }
-  .slide.on .w-sky .pc { animation: wallRise .6s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-sky .pc.pk { animation: wallRise .75s cubic-bezier(.22,.75,.2,1) both; animation-delay: .20s; }
-  .slide.on .w-tarc .cl { animation: wallRise .6s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-tarc .cl:nth-child(2) { animation-delay: .07s; }
-  .slide.on .w-tarc .cl:nth-child(3) { animation-delay: .14s; }
-  .slide.on .w-tarc .cl:nth-child(4) { animation-delay: .21s; }
-  .slide.on .w-tarc .axis { animation: wallFade .5s ease-out .28s both; }
-  .slide.on .w-conc .cl { animation: wallRise .6s cubic-bezier(.22,.75,.2,1) both; }
-  .slide.on .w-conc .cl:nth-child(2) { animation-delay: .08s; }
-  .slide.on .w-conc .cl:nth-child(3) { animation-delay: .16s; }
-  .slide.on .w-sky .pc:nth-child(2), .slide.on .w-sky .pc:nth-last-child(2) { animation-delay: .05s; }
-  .slide.on .w-sky .pc:nth-child(3), .slide.on .w-sky .pc:nth-last-child(3) { animation-delay: .10s; }
-  .slide.on .w-sky .pc:nth-child(4), .slide.on .w-sky .pc:nth-last-child(4) { animation-delay: .15s; }
+  @keyframes wallFade {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes wallTurn {
+    from {
+      opacity: 0;
+      transform: perspective(1600px) rotateY(-38deg);
+    }
+    to {
+      opacity: 1;
+      transform: perspective(1600px) rotateY(-25deg);
+    }
+  }
+  .slide.on .w-wave {
+    animation: wallRise 0.7s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-fan {
+    animation: wallRise 0.7s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-fan img {
+    animation: wallFade 0.55s ease-out both;
+  }
+  .slide.on .w-fan img:nth-child(2) {
+    animation-delay: 0.07s;
+  }
+  .slide.on .w-fan img:nth-child(3) {
+    animation-delay: 0.14s;
+  }
+  .slide.on .w-fan img:nth-child(4) {
+    animation-delay: 0.21s;
+  }
+  .slide.on .w-fan img:nth-child(5) {
+    animation-delay: 0.28s;
+  }
+  .slide.on .w-coil {
+    animation: wallRise 0.75s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-sec {
+    animation: wallRise 0.7s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-sec .sd img {
+    animation: wallFade 0.55s ease-out both;
+  }
+  .slide.on .w-sec .sd:nth-child(2) img {
+    animation-delay: 0.07s;
+  }
+  .slide.on .w-sec .sd:nth-child(3) img {
+    animation-delay: 0.14s;
+  }
+  .slide.on .w-sec .sd:nth-child(4) img {
+    animation-delay: 0.21s;
+  }
+  .slide.on .w-crest {
+    animation: wallRise 0.7s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-depth {
+    animation: wallTurn 0.8s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-cyl .cc {
+    animation: wallFade 0.5s ease-out both;
+  }
+  .slide.on .w-cyl .cc:nth-child(2) {
+    animation-delay: 0.06s;
+  }
+  .slide.on .w-cyl .cc:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+  .slide.on .w-cyl .cc:nth-child(4) {
+    animation-delay: 0.18s;
+  }
+  .slide.on .w-cyl .cc:nth-child(5) {
+    animation-delay: 0.24s;
+  }
+  .slide.on .w-fold .lf {
+    animation: wallRise 0.6s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-fold .lf:nth-child(3),
+  .slide.on .w-fold .lf:nth-child(5) {
+    animation-delay: 0s;
+  }
+  .slide.on .w-fold .lf:nth-child(2),
+  .slide.on .w-fold .lf:nth-child(6) {
+    animation-delay: 0.09s;
+  }
+  .slide.on .w-fold .lf:nth-child(1),
+  .slide.on .w-fold .lf:nth-child(7) {
+    animation-delay: 0.18s;
+  }
+  .slide.on .w-fold .funnel {
+    animation: wallFade 0.7s ease-out both;
+    animation-delay: 0.3s;
+  }
+  .slide.on .w-arc .ai {
+    animation: wallFade 0.55s ease-out both;
+  }
+  .slide.on .w-arc .ai:nth-child(2) {
+    animation-delay: 0.07s;
+  }
+  .slide.on .w-arc .ai:nth-child(3) {
+    animation-delay: 0.14s;
+  }
+  .slide.on .w-arc .ai:nth-child(4) {
+    animation-delay: 0.21s;
+  }
+  .slide.on .w-arc .ai:nth-child(5) {
+    animation-delay: 0.28s;
+  }
+  .slide.on .w-sky .pc {
+    animation: wallRise 0.6s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-sky .pc.pk {
+    animation: wallRise 0.75s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+    animation-delay: 0.2s;
+  }
+  .slide.on .w-tarc .cl {
+    animation: wallRise 0.6s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-tarc .cl:nth-child(2) {
+    animation-delay: 0.07s;
+  }
+  .slide.on .w-tarc .cl:nth-child(3) {
+    animation-delay: 0.14s;
+  }
+  .slide.on .w-tarc .cl:nth-child(4) {
+    animation-delay: 0.21s;
+  }
+  .slide.on .w-tarc .axis {
+    animation: wallFade 0.5s ease-out 0.28s both;
+  }
+  .slide.on .w-conc .cl {
+    animation: wallRise 0.6s cubic-bezier(0.22, 0.75, 0.2, 1) both;
+  }
+  .slide.on .w-conc .cl:nth-child(2) {
+    animation-delay: 0.08s;
+  }
+  .slide.on .w-conc .cl:nth-child(3) {
+    animation-delay: 0.16s;
+  }
+  .slide.on .w-sky .pc:nth-child(2),
+  .slide.on .w-sky .pc:nth-last-child(2) {
+    animation-delay: 0.05s;
+  }
+  .slide.on .w-sky .pc:nth-child(3),
+  .slide.on .w-sky .pc:nth-last-child(3) {
+    animation-delay: 0.1s;
+  }
+  .slide.on .w-sky .pc:nth-child(4),
+  .slide.on .w-sky .pc:nth-last-child(4) {
+    animation-delay: 0.15s;
+  }
 }
 
 /* 增强层接管时让位：fx.js 只在检测到 GSAP 时加 .fx-js，避免两套动画叠加 */
@@ -875,146 +1715,421 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
 .fx-js .slide.on .w-fold .lf,
 .fx-js .slide.on .w-fold .funnel,
 .fx-js .slide.on .w-arc img,
-.fx-js .slide.on .w-depth { animation: none; }
+.fx-js .slide.on .w-depth {
+  animation: none;
+}
 
 /* 图墙标题带：一条标题 + 一条图注，不逐图配字 */
-.wcap { text-align: center; }
-.wcap-l { text-align: left; }
-.wt {
-  font-family: var(--serif); font-size: var(--fs-h2); font-weight: 700;
-  color: var(--ink); margin: 14px 0 6px; letter-spacing: .01em; line-height: 1.3;
+.wcap {
+  text-align: center;
 }
-.wcap .figcap { margin-top: 0; }
+.wcap-l {
+  text-align: left;
+}
+.wt {
+  font-family: var(--serif);
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 14px 0 6px;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+}
+.wcap .figcap {
+  margin-top: 0;
+}
 
 .vid {
-  position: relative; width: 100%; aspect-ratio: 16/9;
-  border-radius: 8px; overflow: hidden; border: 1px solid #DED4BC; background: #0C1117;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16/9;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #ded4bc;
+  background: #0c1117;
 }
-.vid video { display: block; width: 100%; height: 100%; object-fit: cover; }
-.vid .vid-print { display: none; }
+.vid video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.vid .vid-print {
+  display: none;
+}
 .vid .snd {
-  position: absolute; top: 10px; right: 10px; z-index: 3;
-  display: inline-flex; align-items: center; gap: 6px;
-  padding: 7px 13px 7px 10px; border: 0; border-radius: 999px;
-  background: rgba(18,26,22,.8); color: #F3EADA;
-  font-family: var(--sans); font-size: 15px; font-weight: 700; letter-spacing: .04em;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px 7px 10px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(18, 26, 22, 0.8);
+  color: #f3eada;
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
   cursor: pointer;
 }
-.vid .snd svg { width: 16px; height: 16px; flex: 0 0 auto; }
-.vid .snd:hover { background: var(--green); }
-.vid .snd.gone { display: none; }
+.vid .snd svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+}
+.vid .snd:hover {
+  background: var(--green);
+}
+.vid .snd.gone {
+  display: none;
+}
 .vid .vt {
-  position: absolute; left: 10px; top: 10px; z-index: 2;
-  font-size: 14px; letter-spacing: .08em; color: #F3EADA;
-  background: rgba(18,26,22,.66); padding: 4px 9px; border-radius: 3px;
+  position: absolute;
+  left: 10px;
+  top: 10px;
+  z-index: 2;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #f3eada;
+  background: rgba(18, 26, 22, 0.66);
+  padding: 4px 9px;
+  border-radius: 3px;
 }
 /* 视频控件：播放/暂停 + 可拖拽进度条（deck.js 自动注入，视频页不许缺） */
 .vctl {
-  position: absolute; left: 0; right: 0; bottom: 0; z-index: 3;
-  display: flex; align-items: center; gap: 10px;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
   padding: 16px 12px 9px;
-  background: linear-gradient(to top, rgba(12,17,23,.9) 0%, rgba(12,17,23,.42) 44%, rgba(12,17,23,0) 100%);
+  background: linear-gradient(
+    to top,
+    rgba(12, 17, 23, 0.9) 0%,
+    rgba(12, 17, 23, 0.42) 44%,
+    rgba(12, 17, 23, 0) 100%
+  );
 }
 .vctl .vpp {
-  flex: 0 0 auto; width: 30px; height: 30px; padding: 0;
-  border: 0; border-radius: 50%; background: rgba(243,234,218,.94); color: #1B241D;
-  display: grid; place-items: center; cursor: pointer;
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(243, 234, 218, 0.94);
+  color: #1b241d;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
 }
-.vctl .vpp:hover { background: #FFFDF4; }
-.vctl .vpp svg { width: 15px; height: 15px; display: block; }
-.vctl .vbar { flex: 1 1 auto; padding: 9px 0; cursor: pointer; touch-action: none; }
-.vctl .vbar:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
-.vctl .vtrack { position: relative; height: 4px; border-radius: 999px; background: rgba(243,234,218,.3); }
-.vctl .vfill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 999px; background: #F3EADA; }
+.vctl .vpp:hover {
+  background: #fffdf4;
+}
+.vctl .vpp svg {
+  width: 15px;
+  height: 15px;
+  display: block;
+}
+.vctl .vbar {
+  flex: 1 1 auto;
+  padding: 9px 0;
+  cursor: pointer;
+  touch-action: none;
+}
+.vctl .vbar:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+.vctl .vtrack {
+  position: relative;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(243, 234, 218, 0.3);
+}
+.vctl .vfill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 0;
+  border-radius: 999px;
+  background: #f3eada;
+}
 .vctl .vfill::after {
-  content: ""; position: absolute; right: -4px; top: 50%; width: 8px; height: 8px;
-  margin-top: -4px; border-radius: 50%; background: #F3EADA;
+  content: "";
+  position: absolute;
+  right: -4px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: #f3eada;
 }
 .vctl .vtime {
-  flex: 0 0 auto; font-family: var(--num); font-size: 12px; letter-spacing: .02em;
-  color: #E4DBC5; font-variant-numeric: tabular-nums;
+  flex: 0 0 auto;
+  font-family: var(--num);
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  color: #e4dbc5;
+  font-variant-numeric: tabular-nums;
 }
 
 /* ── 代码 / 终端 ──────────────────────────────────────────── */
 .code {
-  background: #F8F3E3; border: 1px solid #E4DAC2; border-left: 4px solid var(--green);
-  border-radius: 6px; padding: 12px 15px;
+  background: #f8f3e3;
+  border: 1px solid #e4dac2;
+  border-left: 4px solid var(--green);
+  border-radius: 6px;
+  padding: 12px 15px;
   font-family: ui-monospace, "Cascadia Code", "Consolas", var(--num), monospace;
-  font-size: var(--fs-code); line-height: 1.85; color: #2A342C;
-  white-space: pre; overflow: hidden;
+  font-size: var(--fs-code);
+  line-height: 1.85;
+  color: #2a342c;
+  white-space: pre;
+  overflow: hidden;
 }
-.code .cm { color: #8B9184; }
-.code .kw { color: var(--green); font-weight: 700; }
-.code .st { color: #8A6428; }
-.code .nm { color: var(--warn); }
+.code .cm {
+  color: #8b9184;
+}
+.code .kw {
+  color: var(--green);
+  font-weight: 700;
+}
+.code .st {
+  color: #8a6428;
+}
+.code .nm {
+  color: var(--warn);
+}
 .term {
-  background: #1E2A23; border-radius: 7px; padding: 13px 16px;
+  background: #1e2a23;
+  border-radius: 7px;
+  padding: 13px 16px;
   font-family: ui-monospace, "Cascadia Code", "Consolas", monospace;
-  font-size: 17px; line-height: 1.85; color: #DED9C4; white-space: pre; overflow: hidden;
+  font-size: 17px;
+  line-height: 1.85;
+  color: #ded9c4;
+  white-space: pre;
+  overflow: hidden;
 }
-.term .p { color: #C9A15C; }
-.term .o { color: #8A9481; }
+.term .p {
+  color: #c9a15c;
+}
+.term .o {
+  color: #8a9481;
+}
 
 /* ── 列表 ─────────────────────────────────────────────────── */
-.li { display: flex; gap: 12px; align-items: flex-start; }
-.li::before { content: ""; flex: 0 0 auto; width: 3px; height: .8em; margin-top: .42em; background: var(--c, var(--gold)); }
-.li .lt { font-size: var(--fs-body); line-height: 1.55; color: var(--ink-2); }
+.li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.li::before {
+  content: "";
+  flex: 0 0 auto;
+  width: 3px;
+  height: 0.8em;
+  margin-top: 0.42em;
+  background: var(--c, var(--gold));
+}
+.li .lt {
+  font-size: var(--fs-body);
+  line-height: 1.55;
+  color: var(--ink-2);
+}
 
 /* ── 封面 ─────────────────────────────────────────────────── */
-.cover { background: linear-gradient(166deg, #F9F4E5 0%, #FAF6E9 48%, #F1EAD5 100%); }
+.cover {
+  background: linear-gradient(166deg, #f9f4e5 0%, #faf6e9 48%, #f1ead5 100%);
+}
 .cv-art {
-  position: absolute; inset: 0;
+  position: absolute;
+  inset: 0;
   /* 有封面配图时：background: url("assets/cover-art.jpg") center / 100% 100% no-repeat; */
   background:
-    radial-gradient(120% 90% at 78% 32%, rgba(168,127,63,.22), rgba(168,127,63,0) 62%),
-    radial-gradient(90% 70% at 96% 88%, rgba(47,74,56,.20), rgba(47,74,56,0) 60%);
+    radial-gradient(120% 90% at 78% 32%, rgba(168, 127, 63, 0.22), rgba(168, 127, 63, 0) 62%),
+    radial-gradient(90% 70% at 96% 88%, rgba(47, 74, 56, 0.2), rgba(47, 74, 56, 0) 60%);
   clip-path: inset(0 0 0 46%);
   -webkit-mask-image: linear-gradient(90deg, transparent 44%, #000 62%);
   mask-image: linear-gradient(90deg, transparent 44%, #000 62%);
 }
-.cv-top { position: absolute; left: 56px; top: 34px; display: flex; align-items: center; gap: 13px; }
-.cv-ico { width: 32px; height: 32px; display: block; }
-.cv-crumb { font-size: 17px; color: #4B5147; display: flex; align-items: center; }
-.cv-crumb i { font-style: normal; color: #A8AC9C; font-size: 14px; margin: 0 12px; }
-.cv-pill {
-  position: absolute; left: 56px; top: 108px; height: 52px; padding: 0 20px;
-  display: flex; align-items: center; background: #3F5B4A; color: #FBF7EA;
-  border-radius: 9px; font-size: 23px; letter-spacing: .05em;
+.cv-top {
+  position: absolute;
+  left: 56px;
+  top: 34px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
 }
-.cv-gap { display: inline-block; width: .2em; }
+.cv-ico {
+  width: 32px;
+  height: 32px;
+  display: block;
+}
+.cv-crumb {
+  font-size: 17px;
+  color: #4b5147;
+  display: flex;
+  align-items: center;
+}
+.cv-crumb i {
+  font-style: normal;
+  color: #a8ac9c;
+  font-size: 14px;
+  margin: 0 12px;
+}
+.cv-pill {
+  position: absolute;
+  left: 56px;
+  top: 108px;
+  height: 52px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  background: #3f5b4a;
+  color: #fbf7ea;
+  border-radius: 9px;
+  font-size: 23px;
+  letter-spacing: 0.05em;
+}
+.cv-gap {
+  display: inline-block;
+  width: 0.2em;
+}
 .cv-t1 {
-  position: absolute; left: 54px; top: 176px; margin: 0;
-  font-family: var(--serif); font-size: 88px; font-weight: 700; line-height: 1;
-  letter-spacing: -.04em; color: #22342A; white-space: nowrap;
+  position: absolute;
+  left: 54px;
+  top: 176px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 88px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #22342a;
+  white-space: nowrap;
 }
 .cv-t2 {
-  position: absolute; left: 54px; top: 282px; margin: 0;
-  font-family: var(--serif); font-size: 50px; font-weight: 700; line-height: 1.1;
-  letter-spacing: .01em; color: #22342A; white-space: nowrap;
+  position: absolute;
+  left: 54px;
+  top: 282px;
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 50px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #22342a;
+  white-space: nowrap;
 }
-.cv-hr { position: absolute; left: 56px; top: 372px; width: 300px; height: 1px; background: #C6B998; }
-.cv-sub { position: absolute; left: 56px; top: 388px; margin: 0; font-size: 22px; line-height: 1.55; letter-spacing: .02em; color: #56604F; }
-.cv-feats { position: absolute; left: 18px; top: 470px; margin: 0; padding: 0; list-style: none; display: flex; }
-.cv-feat { width: 148px; text-align: center; }
+.cv-hr {
+  position: absolute;
+  left: 56px;
+  top: 372px;
+  width: 300px;
+  height: 1px;
+  background: #c6b998;
+}
+.cv-sub {
+  position: absolute;
+  left: 56px;
+  top: 388px;
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+  color: #56604f;
+}
+.cv-feats {
+  position: absolute;
+  left: 18px;
+  top: 470px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.cv-feat {
+  width: 148px;
+  text-align: center;
+}
 .cv-ring {
-  width: 42px; height: 42px; margin: 0 auto 10px;
-  border: 1.3px solid #575F51; border-radius: 50%;
-  display: flex; align-items: center; justify-content: center; color: #4E5749;
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 10px;
+  border: 1.3px solid #575f51;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4e5749;
 }
-.cv-ring svg { width: 20px; height: 20px; display: block; }
-.cv-fl { font-size: 17px; font-weight: 700; color: #2C3A2C; letter-spacing: .02em; line-height: 1.35; }
-.cv-fd { margin-top: 4px; font-size: 14px; color: #7C8374; white-space: nowrap; }
-.cv-mark { position: absolute; left: 56px; top: 668px; display: flex; align-items: center; gap: 14px; font-size: 12px; letter-spacing: .24em; color: #6E7565; }
-.cv-mark::after { content: ""; width: 380px; height: 1px; background: #D9CFB4; }
+.cv-ring svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+.cv-fl {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2c3a2c;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+}
+.cv-fd {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #7c8374;
+  white-space: nowrap;
+}
+.cv-mark {
+  position: absolute;
+  left: 56px;
+  top: 668px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 12px;
+  letter-spacing: 0.24em;
+  color: #6e7565;
+}
+.cv-mark::after {
+  content: "";
+  width: 380px;
+  height: 1px;
+  background: #d9cfb4;
+}
 .cv-pn {
-  position: absolute; right: 56px; top: 664px;
-  font-family: var(--num); font-size: 11px; letter-spacing: .24em;
-  color: rgba(247, 240, 222, .74);
+  position: absolute;
+  right: 56px;
+  top: 664px;
+  font-family: var(--num);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  color: rgba(247, 240, 222, 0.74);
 }
 .cv-sign {
-  position: absolute; left: 1046px; top: 566px; width: 190px;
-  font-family: "KaiTi", "STKaiti", var(--serif); font-size: 28px; line-height: 1.45;
-  letter-spacing: .12em; color: #35493B; transform: rotate(-7deg); transform-origin: left center;
+  position: absolute;
+  left: 1046px;
+  top: 566px;
+  width: 190px;
+  font-family: "KaiTi", "STKaiti", var(--serif);
+  font-size: 28px;
+  line-height: 1.45;
+  letter-spacing: 0.12em;
+  color: #35493b;
+  transform: rotate(-7deg);
+  transform-origin: left center;
 }
 
 /* ── 5 式整页通栏盘绕塔（右缘 + 底缘出血）────────────────────────
@@ -1023,177 +2138,541 @@ em { font-style: normal; font-weight: 700; color: var(--green); }
    必须写在 .w-coil 之后——两者特异度相同，靠顺序把 width:100% 覆盖掉。
    文字不另设类：.sh / .sb（宽限到 520px）/ .foot 与其他页同一套。 */
 .cv-coil {
-  position: absolute; right: -30px; top: 0; width: 637px; height: 720px; display: block;
-  filter: drop-shadow(0 14px 20px rgba(74,58,34,.16));
+  position: absolute;
+  right: -30px;
+  top: 0;
+  width: 637px;
+  height: 720px;
+  display: block;
+  filter: drop-shadow(0 14px 20px rgba(74, 58, 34, 0.16));
 }
 
 /* ── 章节页 ───────────────────────────────────────────────── */
 .sec-num {
-  position: absolute; right: 40px; top: 26px;
-  font-family: var(--serif); font-size: 224px; font-weight: 700; line-height: 1;
-  color: var(--paper-3); letter-spacing: -.02em;
+  position: absolute;
+  right: 40px;
+  top: 26px;
+  font-family: var(--serif);
+  font-size: 224px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--paper-3);
+  letter-spacing: -0.02em;
 }
-.sec-body { position: absolute; left: 92px; top: 138px; width: 760px; }
-.sec-en { font-size: 15px; letter-spacing: .26em; color: var(--gold); font-weight: 600; }
+.sec-body {
+  position: absolute;
+  left: 92px;
+  top: 138px;
+  width: 760px;
+}
+.sec-en {
+  font-size: 15px;
+  letter-spacing: 0.26em;
+  color: var(--gold);
+  font-weight: 600;
+}
 .sec-h {
-  margin: 18px 0 0; font-family: var(--serif); font-size: var(--fs-sec); font-weight: 700;
-  line-height: 1.3; color: var(--green); letter-spacing: .01em;
+  margin: 18px 0 0;
+  font-family: var(--serif);
+  font-size: var(--fs-sec);
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--green);
+  letter-spacing: 0.01em;
 }
-.sec-lead { margin: 20px 0 0; font-size: 22px; line-height: 1.72; color: var(--ink-2); max-width: 660px; }
+.sec-lead {
+  margin: 20px 0 0;
+  font-size: 22px;
+  line-height: 1.72;
+  color: var(--ink-2);
+  max-width: 660px;
+}
 .sec-pts {
-  position: absolute; left: 92px; bottom: 74px; width: 830px;
-  margin: 0; padding: 20px 0 0; list-style: none;
-  border-top: 1px solid #DED3B8; display: flex; flex-direction: column; gap: 10px;
+  position: absolute;
+  left: 92px;
+  bottom: 74px;
+  width: 830px;
+  margin: 0;
+  padding: 20px 0 0;
+  list-style: none;
+  border-top: 1px solid #ded3b8;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
-.sec-pts li { display: flex; gap: 12px; align-items: baseline; font-size: 19px; color: var(--ink-2); line-height: 1.5; }
-.sec-pts li::before { content: ""; width: 3px; height: .76em; background: var(--gold); flex: 0 0 auto; }
-.sec-foot { position: absolute; left: 92px; bottom: 30px; font-size: 13px; letter-spacing: .16em; color: var(--ink-3); }
-.sec-rule { position: absolute; left: 0; top: 0; width: 6px; height: 720px; background: var(--green); }
+.sec-pts li {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  font-size: 19px;
+  color: var(--ink-2);
+  line-height: 1.5;
+}
+.sec-pts li::before {
+  content: "";
+  width: 3px;
+  height: 0.76em;
+  background: var(--gold);
+  flex: 0 0 auto;
+}
+.sec-foot {
+  position: absolute;
+  left: 92px;
+  bottom: 30px;
+  font-size: 13px;
+  letter-spacing: 0.16em;
+  color: var(--ink-3);
+}
+.sec-rule {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 720px;
+  background: var(--green);
+}
 .sec-mark {
-  position: absolute; right: 96px; bottom: 78px; width: 300px;
-  font-family: var(--serif); font-size: 27px; line-height: 1.7; color: #6C7A6B;
-  text-align: right; letter-spacing: .04em;
+  position: absolute;
+  right: 96px;
+  bottom: 78px;
+  width: 300px;
+  font-family: var(--serif);
+  font-size: 27px;
+  line-height: 1.7;
+  color: #6c7a6b;
+  text-align: right;
+  letter-spacing: 0.04em;
 }
 /* 章节页徽记：印章圆环 + 单色线稿（本章讲什么，就画什么） */
 .sec-emblem {
-  position: absolute; right: 92px; top: 268px; width: 300px;
-  display: flex; flex-direction: column; align-items: center;
+  position: absolute;
+  right: 92px;
+  top: 268px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   color: var(--green);
 }
 .sec-emblem .ring {
-  position: relative; width: 184px; height: 184px; border-radius: 50%;
-  border: 1px solid #DED3B8; display: grid; place-items: center;
+  position: relative;
+  width: 184px;
+  height: 184px;
+  border-radius: 50%;
+  border: 1px solid #ded3b8;
+  display: grid;
+  place-items: center;
 }
 .sec-emblem .ring::before {
-  content: ""; position: absolute; inset: 9px; border-radius: 50%;
-  border: 1px dashed rgba(168,127,63,.32);
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border-radius: 50%;
+  border: 1px dashed rgba(168, 127, 63, 0.32);
 }
-.sec-emblem .ring > svg { width: 96px; height: 96px; position: relative; }
-.sec-emblem .em-rule { width: 26px; height: 1px; background: var(--gold); opacity: .55; margin: 16px 0 9px; }
+.sec-emblem .ring > svg {
+  width: 96px;
+  height: 96px;
+  position: relative;
+}
+.sec-emblem .em-rule {
+  width: 26px;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.55;
+  margin: 16px 0 9px;
+}
 .sec-emblem .em-lb {
-  font-family: var(--num); font-size: 12.5px; letter-spacing: .24em;
-  color: var(--ink-3); text-indent: .24em;
+  font-family: var(--num);
+  font-size: 12.5px;
+  letter-spacing: 0.24em;
+  color: var(--ink-3);
+  text-indent: 0.24em;
 }
 .sec-pn {
-  position: absolute; right: 96px; bottom: 30px;
-  font-family: var(--num); font-size: 12px; letter-spacing: .16em; color: var(--ink-3);
+  position: absolute;
+  right: 96px;
+  bottom: 30px;
+  font-family: var(--num);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--ink-3);
 }
 
 /* ── 模块首页：深绿章板（底色加重，翻到这一页立刻知道换章了） ── */
 .slide.plate {
   background:
-    radial-gradient(120% 92% at 86% 14%, rgba(168,127,63,.15) 0%, rgba(168,127,63,0) 58%),
-    linear-gradient(155deg, #2C4436 0%, #1E2E25 58%, #17241C 100%);
+    radial-gradient(120% 92% at 86% 14%, rgba(168, 127, 63, 0.15) 0%, rgba(168, 127, 63, 0) 58%),
+    linear-gradient(155deg, #2c4436 0%, #1e2e25 58%, #17241c 100%);
 }
-.plate .sec-rule { background: linear-gradient(180deg, #C8A96A 0%, #8A6830 100%); }
-.plate .sec-num { color: rgba(233,223,196,.11); }
-.plate .sec-en { color: #C8A96A; }
-.plate .sec-h { color: #F4ECDA; }
-.plate .sec-lead { color: #BFC9B9; }
-.plate .sec-lead b { color: #F4ECDA; }
-.plate .sec-pts { border-top-color: rgba(200,169,106,.3); }
-.plate .sec-pts li { color: #C9D2C3; }
-.plate .sec-pts li::before { background: #C8A96A; }
-.plate .sec-pts li b { color: #F4ECDA; }
-.plate .sec-foot, .plate .sec-pn { color: #8FA08A; }
-.plate .sec-mark { color: #A6B29E; }
-.plate .sec-emblem { color: #F1E8D3; }
-.plate .sec-emblem .ring { border-color: rgba(200,169,106,.44); }
-.plate .sec-emblem .ring::before { border-color: rgba(200,169,106,.24); }
-.plate .sec-emblem .em-lb { color: #96A491; }
-.plate .sec-emblem .em-rule { background: #C8A96A; }
-.plate .sec-emblem [fill="#A87F3F"] { fill: #CDA96A; }
-.plate .sec-emblem [stroke="#A87F3F"] { stroke: #CDA96A; }
+.plate .sec-rule {
+  background: linear-gradient(180deg, #c8a96a 0%, #8a6830 100%);
+}
+.plate .sec-num {
+  color: rgba(233, 223, 196, 0.11);
+}
+.plate .sec-en {
+  color: #c8a96a;
+}
+.plate .sec-h {
+  color: #f4ecda;
+}
+.plate .sec-lead {
+  color: #bfc9b9;
+}
+.plate .sec-lead b {
+  color: #f4ecda;
+}
+.plate .sec-pts {
+  border-top-color: rgba(200, 169, 106, 0.3);
+}
+.plate .sec-pts li {
+  color: #c9d2c3;
+}
+.plate .sec-pts li::before {
+  background: #c8a96a;
+}
+.plate .sec-pts li b {
+  color: #f4ecda;
+}
+.plate .sec-foot,
+.plate .sec-pn {
+  color: #8fa08a;
+}
+.plate .sec-mark {
+  color: #a6b29e;
+}
+.plate .sec-emblem {
+  color: #f1e8d3;
+}
+.plate .sec-emblem .ring {
+  border-color: rgba(200, 169, 106, 0.44);
+}
+.plate .sec-emblem .ring::before {
+  border-color: rgba(200, 169, 106, 0.24);
+}
+.plate .sec-emblem .em-lb {
+  color: #96a491;
+}
+.plate .sec-emblem .em-rule {
+  background: #c8a96a;
+}
+.plate .sec-emblem [fill="#A87F3F"] {
+  fill: #cda96a;
+}
+.plate .sec-emblem [stroke="#A87F3F"] {
+  stroke: #cda96a;
+}
 
 /* ── 结构图 / 多模块总览 ───────────────────────────────────── */
-.mapwrap { display: grid; grid-template-columns: 636px 1fr; gap: 26px; height: 100%; }
-.map-line { display: flex; flex-direction: column; gap: 3px; }
+.mapwrap {
+  display: grid;
+  grid-template-columns: 636px 1fr;
+  gap: 26px;
+  height: 100%;
+}
+.map-line {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
 .mrow {
-  display: flex; align-items: center; gap: 13px;
-  background: #EFF2E8; border-radius: 7px; padding: 3px 14px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #eff2e8;
+  border-radius: 7px;
+  padding: 3px 14px;
   border-left: 3px solid transparent;
 }
-.mrow .mn { font-family: var(--num); font-size: 20px; font-weight: 700; color: var(--green); width: 26px; flex: 0 0 auto; }
-.mrow .mt { font-size: 19px; font-weight: 700; color: var(--ink); }
-.mrow .md { font-size: 15px; color: var(--ink-3); margin-top: 2px; }
-.mrow.on { background: #E7EDDD; border-left-color: var(--green); }
-.mdown { text-align: center; color: #B9A87F; font-size: 13px; line-height: .8; margin: 0; }
-.mbranch { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.mcard { border-radius: 7px; padding: 7px 14px; }
-.mcard.a { background: #F3ECDA; }
-.mcard.b { background: #E9EDF0; }
-.mcard .ml { font-size: 14px; letter-spacing: .1em; color: var(--ink-3); }
-.mcard .mt2 { font-size: 19px; font-weight: 700; margin-top: 4px; line-height: 1.3; }
-.mcard .md2 { font-size: 15px; color: var(--ink-2); margin-top: 4px; line-height: 1.45; }
- .mend { background: var(--green); color: #F3EADA; border-radius: 7px; padding: 7px 16px; display: flex; align-items: center; gap: 14px; }
-.mend .mn2 { font-family: var(--num); font-size: 20px; font-weight: 700; color: #C9A15C; }
-.mend .mt3 { font-size: 19px; font-weight: 700; }
-.mend .md3 { font-size: 15px; color: #C9D2C4; margin-top: 2px; }
+.mrow .mn {
+  font-family: var(--num);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--green);
+  width: 26px;
+  flex: 0 0 auto;
+}
+.mrow .mt {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.mrow .md {
+  font-size: 15px;
+  color: var(--ink-3);
+  margin-top: 2px;
+}
+.mrow.on {
+  background: #e7eddd;
+  border-left-color: var(--green);
+}
+.mdown {
+  text-align: center;
+  color: #b9a87f;
+  font-size: 13px;
+  line-height: 0.8;
+  margin: 0;
+}
+.mbranch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.mcard {
+  border-radius: 7px;
+  padding: 7px 14px;
+}
+.mcard.a {
+  background: #f3ecda;
+}
+.mcard.b {
+  background: #e9edf0;
+}
+.mcard .ml {
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  color: var(--ink-3);
+}
+.mcard .mt2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-top: 4px;
+  line-height: 1.3;
+}
+.mcard .md2 {
+  font-size: 15px;
+  color: var(--ink-2);
+  margin-top: 4px;
+  line-height: 1.45;
+}
+.mend {
+  background: var(--green);
+  color: #f3eada;
+  border-radius: 7px;
+  padding: 7px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.mend .mn2 {
+  font-family: var(--num);
+  font-size: 20px;
+  font-weight: 700;
+  color: #c9a15c;
+}
+.mend .mt3 {
+  font-size: 19px;
+  font-weight: 700;
+}
+.mend .md3 {
+  font-size: 15px;
+  color: #c9d2c4;
+  margin-top: 2px;
+}
 
 /* ── 结语 ─────────────────────────────────────────────────── */
-.end { background: linear-gradient(145deg, #22362B 0%, #16241C 100%); }
-.end-bar { position: absolute; left: 30px; top: 0; width: 2px; height: 190px; background: var(--gold); }
-.end-t {
-  position: absolute; left: 66px; top: 168px; width: 1040px;
-  font-family: var(--serif); font-size: 46px; font-weight: 700; line-height: 1.7; color: #E7DFC9;
+.end {
+  background: linear-gradient(145deg, #22362b 0%, #16241c 100%);
 }
-.end-l { position: absolute; left: 66px; top: 404px; width: 150px; height: 2px; background: var(--gold); }
-.end-s { position: absolute; left: 66px; top: 436px; width: 940px; font-size: 19px; line-height: 1.85; color: #9FAC9B; }
+.end-bar {
+  position: absolute;
+  left: 30px;
+  top: 0;
+  width: 2px;
+  height: 190px;
+  background: var(--gold);
+}
+.end-t {
+  position: absolute;
+  left: 66px;
+  top: 168px;
+  width: 1040px;
+  font-family: var(--serif);
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.7;
+  color: #e7dfc9;
+}
+.end-l {
+  position: absolute;
+  left: 66px;
+  top: 404px;
+  width: 150px;
+  height: 2px;
+  background: var(--gold);
+}
+.end-s {
+  position: absolute;
+  left: 66px;
+  top: 436px;
+  width: 940px;
+  font-size: 19px;
+  line-height: 1.85;
+  color: #9fac9b;
+}
 .end-sign {
-  position: absolute; right: 62px; bottom: 56px;
-  font-family: "KaiTi", "STKaiti", var(--serif); font-size: 28px; line-height: 1.5;
-  letter-spacing: .12em; color: #8B9A86; transform: rotate(-4deg);
+  position: absolute;
+  right: 62px;
+  bottom: 56px;
+  font-family: "KaiTi", "STKaiti", var(--serif);
+  font-size: 28px;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  color: #8b9a86;
+  transform: rotate(-4deg);
 }
 .end-pn {
-  position: absolute; left: 66px; bottom: 46px;
-  font-family: var(--num); font-size: 12px; letter-spacing: .18em; color: #6E7D6A;
+  position: absolute;
+  left: 66px;
+  bottom: 46px;
+  font-family: var(--num);
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: #6e7d6a;
 }
 
 /* ── 高密度卡片（同一卡片内多行键值） ──────────────────── */
-.card.dense .kv { padding: 4px 0; font-size: 19px; }
-.card.dense .kv .k { font-size: 18px; }
-.card.dense .bar.sm { font-size: 17px; padding: 8px 12px; }
+.card.dense .kv {
+  padding: 4px 0;
+  font-size: 19px;
+}
+.card.dense .kv .k {
+  font-size: 18px;
+}
+.card.dense .bar.sm {
+  font-size: 17px;
+  padding: 8px 12px;
+}
 
 /* ── 版本轨：右上角 V0—V4 进度 ───────────────────────────── */
 .vrail {
-  display: flex; align-items: center; gap: 12px;
-  font-family: var(--num); font-size: 16px; letter-spacing: .1em;
-  color: #C9BFA6;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--num);
+  font-size: 16px;
+  letter-spacing: 0.1em;
+  color: #c9bfa6;
 }
-.vrail span { padding-bottom: 3px; border-bottom: 2px solid transparent; }
-.vrail .done { color: var(--ink-3); }
-.vrail .cur { color: var(--green); font-weight: 700; border-bottom-color: var(--gold); }
+.vrail span {
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+.vrail .done {
+  color: var(--ink-3);
+}
+.vrail .cur {
+  color: var(--green);
+  font-weight: 700;
+  border-bottom-color: var(--gold);
+}
 
 /* ── 帧条 ─────────────────────────────────────────────────── */
-.film { display: flex; gap: 6px; }
-.fr { flex: 1; position: relative; overflow: hidden; border: 1px solid #DED4BC; border-radius: 4px; background: #FBF7E9; }
-.fr .fn {
-  position: absolute; left: 0; bottom: 0;
-  padding: 1px 5px 2px; font-family: var(--num); font-size: 13px; letter-spacing: .06em;
-  color: #7C8374; background: rgba(251,247,233,.92);
+.film {
+  display: flex;
+  gap: 6px;
 }
-.fr.cur { border-color: var(--gold); box-shadow: inset 0 0 0 1px var(--gold); }
-.fr.cur .fn { color: #8A6428; }
+.fr {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #ded4bc;
+  border-radius: 4px;
+  background: #fbf7e9;
+}
+.fr .fn {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 1px 5px 2px;
+  font-family: var(--num);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: #7c8374;
+  background: rgba(251, 247, 233, 0.92);
+}
+.fr.cur {
+  border-color: var(--gold);
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.fr.cur .fn {
+  color: #8a6428;
+}
 
 /* ── 导航 / 打印 ──────────────────────────────────────────── */
 .hud {
-  position: fixed; right: 16px; bottom: 12px;
-  font-size: 12px; letter-spacing: .1em; color: rgba(250,246,233,.45);
-  font-family: var(--num); pointer-events: none; user-select: none;
+  position: fixed;
+  right: 16px;
+  bottom: 12px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  color: rgba(250, 246, 233, 0.45);
+  font-family: var(--num);
+  pointer-events: none;
+  user-select: none;
 }
-.pbar { position: fixed; left: 0; top: 0; height: 2px; background: var(--gold); transition: width .18s ease; pointer-events: none; }
-body.shot .hud, body.shot .pbar { display: none; }
+.pbar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 2px;
+  background: var(--gold);
+  transition: width 0.18s ease;
+  pointer-events: none;
+}
+body.shot .hud,
+body.shot .pbar {
+  display: none;
+}
 
 @media print {
-  @page { size: 1280px 720px; margin: 0; }
-  html, body { background: #fff; overflow: visible; }
+  @page {
+    size: 1280px 720px;
+    margin: 0;
+  }
+  html,
+  body {
+    background: #fff;
+    overflow: visible;
+  }
   /* 动画与 transition 一律停掉：纸张上只留终态，别把 tween 中间帧印进去 */
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-  #deck { position: static; transform: none !important; width: auto; height: auto; }
-  .slide { position: relative !important; visibility: visible !important; opacity: 1 !important; break-after: page; page-break-after: always; }
-  .hud, .pbar { display: none !important; }
-  .vid video { display: none !important; }
-  .vid .snd { display: none !important; }
-  .vid .vctl { display: none !important; }
-  .vid .vid-print { display: block !important; width: 100%; height: 100%; object-fit: cover; }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  #deck {
+    position: static;
+    transform: none !important;
+    width: auto;
+    height: auto;
+  }
+  .slide {
+    position: relative !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    break-after: page;
+    page-break-after: always;
+  }
+  .hud,
+  .pbar {
+    display: none !important;
+  }
+  .vid video {
+    display: none !important;
+  }
+  .vid .snd {
+    display: none !important;
+  }
+  .vid .vctl {
+    display: none !important;
+  }
+  .vid .vid-print {
+    display: block !important;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
 }

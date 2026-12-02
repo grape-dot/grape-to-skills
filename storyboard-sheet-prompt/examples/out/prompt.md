@@ -20,6 +20,7 @@ CHARACTERS (identical in all nine panels, copy verbatim):
 DESIGN LANGUAGE: Pixar character design — silhouette-first, one dominant shape language per character, eyes about one third of the face height and set low, features reduced to the minimum that reads, one deliberate imperfection kept, subsurface scattering only at fur edges, ears, nose and cheeks, soft short-scatter warm tone, matte non-glossy surfaces, believable weight and contact shadows.
 
 PROPS (the only objects permitted to appear; invent nothing else):
+
 - a ceramic seed bowl, matte off-white with one chipped spot on the rim, diameter about twice the hamster's body, piled high with mixed nuts and exactly half a raisin resting on top, 12 cm across — appears in panels 01, 02, 08, 09
 - half a dark-brown raisin, deeply wrinkled, about the size of the hamster's head — appears only in panel 01
 - a wire running wheel with steel spokes and a pale blue plastic base, diameter five times the hamster's height — appears only in panel 02
@@ -82,11 +83,12 @@ STYLE: authentic film pre-production document, drawn from a Pixar-style 3D featu
 NEGATIVE: more than nine panels, an empty panel, tenth panel, photo-real humans, extra characters, clothing or accessories on the animals, glossy plastic toy look, wax-like surfaces, specular sheen, rim light on both sides, golden-hour haze everywhere, crushed blacks, clipped whites, neon oversaturation, perfectly symmetrical composition, over-detailed clutter, doll eyes without catchlights, neon rim light, gradient backgrounds, long paragraphs of text, garbled lettering, thick colored borders, drop shadow on the frames, watermark, signature
 
 CONSISTENCY RULES (highest priority, override anything contradictory):
-  1. All nine panels share one world, one light, one screen axis, one palette.
-  2. Never substitute, recolor, or restyle a prop between panels.
-  3. Never add an object that is not in the PROP list.
-  4. Exactly nine panels. No tenth panel, no blank panel.
-  5. The Pixar render and design language holds in all nine panels and in both portraits.
+
+1. All nine panels share one world, one light, one screen axis, one palette.
+2. Never substitute, recolor, or restyle a prop between panels.
+3. Never add an object that is not in the PROP list.
+4. Exactly nine panels. No tenth panel, no blank panel.
+5. The Pixar render and design language holds in all nine panels and in both portraits.
 
 ---
 
@@ -112,16 +114,17 @@ CONSISTENCY RULES (highest priority, override anything contradictory):
 设计语言：皮克斯式角色设计——剪影优先，每个角色只用一种主动力形状，眼高约占脸高三分之一且位置偏低，五官减到刚好能读的程度，保留一处刻意的不完美，次表面散射只给毛边、耳、鼻、颊，散射距离短、偏暖，表面哑光不反光，重量与接触阴影可信。
 
 道具（画面中只允许出现以下物件，不得自行添加）：
-  - 陶瓷食盆，哑光米白，盆沿有一处缺口，直径约为仓鼠体长的两倍，堆满混合坚果，最上面放着半颗葡萄干
-  - 半颗深棕葡萄干，褶皱很深，大小约等于仓鼠的头
-  - 钢丝跑轮，钢制辐条，浅蓝色塑料底座，直径约为仓鼠身高的五倍
-  - 巴掌大的线圈笔记本，封面手写 FIELD MANUAL，书页卷边，摊开且歪歪扭扭
-  - 土制弹射器：一把木勺绑在绷紧的橡皮筋上，固定在笼门框上
-  - 扫地机器人，一个扁平的深金属灰圆盘，上沿贴着一只贴纸眼睛，表面有淡淡划痕，没有任何品牌字样
-  - 灰色软布拖鞋，后跟磨损且被啃过，长度足以藏下整只仓鼠
-  - 一根透明塑料吸管，中段可弯折，被当作冰镐握着
-  - 粗麻小坚果袋，暖中棕 #8A5A2B，一角磨毛，高度约为仓鼠的三分之一
-  - 白色平盘上的小圆海绵蛋糕，正中央插一根手指胡萝卜，蛋糕顶部用瓜子拼出 HAPPY BDAY JIAN
+
+- 陶瓷食盆，哑光米白，盆沿有一处缺口，直径约为仓鼠体长的两倍，堆满混合坚果，最上面放着半颗葡萄干
+- 半颗深棕葡萄干，褶皱很深，大小约等于仓鼠的头
+- 钢丝跑轮，钢制辐条，浅蓝色塑料底座，直径约为仓鼠身高的五倍
+- 巴掌大的线圈笔记本，封面手写 FIELD MANUAL，书页卷边，摊开且歪歪扭扭
+- 土制弹射器：一把木勺绑在绷紧的橡皮筋上，固定在笼门框上
+- 扫地机器人，一个扁平的深金属灰圆盘，上沿贴着一只贴纸眼睛，表面有淡淡划痕，没有任何品牌字样
+- 灰色软布拖鞋，后跟磨损且被啃过，长度足以藏下整只仓鼠
+- 一根透明塑料吸管，中段可弯折，被当作冰镐握着
+- 粗麻小坚果袋，暖中棕 #8A5A2B，一角磨毛，高度约为仓鼠的三分之一
+- 白色平盘上的小圆海绵蛋糕，正中央插一根手指胡萝卜，蛋糕顶部用瓜子拼出 HAPPY BDAY JIAN
 
 九格内容
 对白写成框外的短手写行，每格最多两句，绝不写进画面内部。
@@ -174,8 +177,9 @@ CONSISTENCY RULES (highest priority, override anything contradictory):
 负面提示：超过九格、空分镜、第十格、照片级真人、多余角色、额外角色造型、塑料玩具光泽、霓虹轮廓光、渐变背景、成段文字、乱码字、粗彩色边框、投影、水印、签名、塑料蜡感、镜面高光、双侧轮廓光、处处黄金时刻、死黑、切白、霓虹过饱和、正中对称、堆细节、无高光的死鱼眼、近写实恐怖谷
 
 一致性规则（最高优先级，与任何描述冲突时以此为准）：
-  1. 九格共用同一个世界、同一束光、同一视轴、同一色板。
-  2. 任何道具都不得换色、换形、换称呼。
-  3. 不得添加道具清单以外的物件。
-  4. 正好九格，不许有第十格，不许留空。
-  5. 皮克斯的渲染语言与设计语言，九格与两张肖像全程成立。
+
+1. 九格共用同一个世界、同一束光、同一视轴、同一色板。
+2. 任何道具都不得换色、换形、换称呼。
+3. 不得添加道具清单以外的物件。
+4. 正好九格，不许有第十格，不许留空。
+5. 皮克斯的渲染语言与设计语言，九格与两张肖像全程成立。

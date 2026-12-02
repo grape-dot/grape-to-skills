@@ -20,6 +20,7 @@ CHARACTERS (identical in all nine panels, copy verbatim):
 DESIGN LANGUAGE: Pixar character design — silhouette-first, one dominant shape language per character, eyes about one third of the face height and set low, features reduced to the minimum that reads, one deliberate imperfection kept, subsurface scattering only at fur edges, ears, nose and cheeks, soft short-scatter warm tone, matte non-glossy surfaces, believable weight and contact shadows.
 
 PROPS (the only objects permitted to appear; invent nothing else):
+
 - a ceramic seed bowl, matte off-white with one chipped spot on the rim, diameter about twice the hamster's body, piled high with mixed nuts and exactly half a raisin resting on top, 12 cm across — appears in panels 01, 02, 08, 09
 - half a dark-brown raisin, deeply wrinkled, about the size of the hamster's head — appears only in panel 01
 - a wire running wheel with steel spokes and a pale blue plastic base, diameter five times the hamster's height — appears only in panel 02
@@ -82,8 +83,9 @@ STYLE: authentic film pre-production document, drawn from a Pixar-style 3D featu
 NEGATIVE: more than nine panels, an empty panel, tenth panel, photo-real humans, extra characters, clothing or accessories on the animals, glossy plastic toy look, wax-like surfaces, specular sheen, rim light on both sides, golden-hour haze everywhere, crushed blacks, clipped whites, neon oversaturation, perfectly symmetrical composition, over-detailed clutter, doll eyes without catchlights, neon rim light, gradient backgrounds, long paragraphs of text, garbled lettering, thick colored borders, drop shadow on the frames, watermark, signature
 
 CONSISTENCY RULES (highest priority, override anything contradictory):
-  1. All nine panels share one world, one light, one screen axis, one palette.
-  2. Never substitute, recolor, or restyle a prop between panels.
-  3. Never add an object that is not in the PROP list.
-  4. Exactly nine panels. No tenth panel, no blank panel.
-  5. The Pixar render and design language holds in all nine panels and in both portraits.
+
+1. All nine panels share one world, one light, one screen axis, one palette.
+2. Never substitute, recolor, or restyle a prop between panels.
+3. Never add an object that is not in the PROP list.
+4. Exactly nine panels. No tenth panel, no blank panel.
+5. The Pixar render and design language holds in all nine panels and in both portraits.
