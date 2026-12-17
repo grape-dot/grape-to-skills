@@ -3,7 +3,7 @@
 路演演示制作包——按《路演第十版》的蓝白金风格，直接产出**带图、可编辑**的
 `.pptx`，而不是一份排版建议。
 
-- **版本**：1.0.0（真源见 `manifest.json`）
+- **版本**：2.0.0（真源见 `manifest.json`）
 - **许可**：MIT（见 `LICENSE`）
 - **类型**：模板资产型——直接产出可编辑的 PPTX 文件
 
@@ -22,7 +22,7 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `SKILL.md` | 核心逻辑：接收材料规则、六种版式的内容组织、配图与交付四步 |
+| `SKILL.md` | 核心逻辑：接收材料规则、原稿 27 页的内容组织、配图与交付四步 |
 | `references/layout.md` | 《路演第十版》27 页的选页对照表（按原页号 → 版式类型）+ JSON 结构说明 |
 | `references/overview.jpg` | 模板总览图，用于对照选页 |
 | `scripts/build.py` | 组装脚本：JSON → `.pptx`（Python 3 + python-pptx + Pillow） |
@@ -38,28 +38,31 @@ python scripts/build.py 方案.json
 # 3. 导出预览，逐页核对标题换行、文字溢出、主体裁切、证据可读性、图文对应
 ```
 
-版式只有六种：`cover` / `end`（一图）、`split` / `focus`（一图三项）、
-`three` / `steps`（三图三项）。特殊页面、无图要求或长文本，
-在工作目录复制并改写 `scripts/build.py`，保留用户指定内容。
+## 复用与验证
 
-## 配色
+在 references/layout.md 查看全套字段和示例。使用 references/cover.pptx 的原生飘带和可编辑文字，在同一文件内生成封面。单图、并列图、时间线、人物、矩阵、图表和证据有不同的布局。默认使用 PowerPoint 图片对象，支持焦点裁切和完整展示。凭证文字为原件的一部分。
 
-| 角色 | 色值 |
-| --- | --- |
-| 藏蓝（主色） | `#0C2350` |
-| 亮蓝（强调） | `#006BE5` |
-| 金（序号、细线、关键词） | `#D7A447` |
-| 白底 | `#F5FAFF` |
+安装 Python 3.10+、python-pptx 1.x 和 Pillow 后运行以下命令。
 
-中文标题微软雅黑粗体，正文常规；顶部小节名 + 细线 + 右上项目短名，
-下方一句结论，底部深蓝横条收束或留白配页码。图片一律等比完整显示，不裁主体。
+```bash
+python scripts/build.py 方案.json 成品.pptx
+python scripts/audit.py 方案.json 成品.pptx
+python scripts/replace.py 成品.pptx 01-01 课堂.jpg 换图版.pptx
+python evals/test_layout.py
+```
 
-## 依赖
+选中照片右键“更改图片”也可以直接换图。请结合预览检查长文、裁切和表格。只有主题时，由调用技能的智能体准备大纲和配图，组装脚本本身不联网。参考图仅用于对照，不代表原稿中照片、人物和商标可供任意项目使用。
+## 复用与验证
 
-Python 3 + `python-pptx` + `Pillow`。
+在 references/layout.md 查看全套字段和示例。使用 references/cover.pptx 的原生飘带和可编辑文字，在同一文件内生成封面。单图、并列图、时间线、人物、矩阵、图表和证据有不同的布局。默认使用 PowerPoint 图片对象，支持焦点裁切和完整展示。凭证文字为原件的一部分。
 
-## 边界
+安装 Python 3.10+、python-pptx 1.x 和 Pillow 后运行以下命令。
 
-- 换配色、换风格不在本包职责内。
-- 没有自动化版式审计，导出预览靠人眼逐页核对。
-- `build.py` 只覆盖常用布局，是起点不是通用引擎。
+```bash
+python scripts/build.py 方案.json 成品.pptx
+python scripts/audit.py 方案.json 成品.pptx
+python scripts/replace.py 成品.pptx 01-01 课堂.jpg 换图版.pptx
+python evals/test_layout.py
+```
+
+选中照片右键“更改图片”也可以直接换图。请结合预览检查长文、裁切和表格。只有主题时，由调用技能的智能体准备大纲和配图，组装脚本本身不联网。参考图仅用于对照，不代表原稿中照片、人物和商标可供任意项目使用。
