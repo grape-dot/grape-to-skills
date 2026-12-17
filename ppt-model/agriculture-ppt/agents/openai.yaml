@@ -1,0 +1,4 @@
+interface:
+  display_name: "农业主题 PPT"
+  short_description: "制作智慧农业、农产品与乡村振兴创赛答辩演示，沿用绿金版式和分层动画"
+  default_prompt: "请使用 $agriculture-ppt 制作一份农业主题演示文稿。"
