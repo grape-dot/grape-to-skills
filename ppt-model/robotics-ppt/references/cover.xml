@@ -1,0 +1,736 @@
+<p:cSld xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <p:bg>
+    <p:bgPr>
+      <a:gradFill flip="none" rotWithShape="1">
+        <a:gsLst>
+          <a:gs pos="0">
+            <a:srgbClr val="E2F1FF"/>
+          </a:gs>
+          <a:gs pos="100000">
+            <a:srgbClr val="FFFFFF"/>
+          </a:gs>
+        </a:gsLst>
+        <a:lin ang="0" scaled="1"/>
+        <a:tileRect/>
+      </a:gradFill>
+      <a:effectLst/>
+    </p:bgPr>
+  </p:bg>
+  <p:spTree>
+    <p:nvGrpSpPr>
+      <p:cNvPr id="1" name=""/>
+      <p:cNvGrpSpPr/>
+      <p:nvPr/>
+    </p:nvGrpSpPr>
+    <p:grpSpPr>
+      <a:xfrm>
+        <a:off x="0" y="0"/>
+        <a:ext cx="0" cy="0"/>
+        <a:chOff x="0" y="0"/>
+        <a:chExt cx="0" cy="0"/>
+      </a:xfrm>
+    </p:grpSpPr>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="2" name="背景光带"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="12192001" cy="2349501"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst>
+            <a:path w="12192001" h="2349501">
+              <a:moveTo>
+                <a:pt x="0" y="0"/>
+              </a:moveTo>
+              <a:cubicBezTo>
+                <a:pt x="4572000" y="25400"/>
+                <a:pt x="7366000" y="2082800"/>
+                <a:pt x="12192000" y="495300"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="8293100" y="2349500"/>
+                <a:pt x="4076700" y="762000"/>
+                <a:pt x="0" y="2032000"/>
+              </a:cubicBezTo>
+              <a:close/>
+            </a:path>
+          </a:pathLst>
+        </a:custGeom>
+        <a:gradFill flip="none" rotWithShape="1">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:srgbClr val="FFFFFF"/>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:srgbClr val="E9F5FF"/>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="0" scaled="1"/>
+          <a:tileRect/>
+        </a:gradFill>
+        <a:ln w="12700" cap="flat" cmpd="sng" algn="ctr">
+          <a:noFill/>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="3" name="冰蓝飘带"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="0" y="4610100"/>
+          <a:ext cx="12192001" cy="2374901"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst>
+            <a:path w="12192001" h="2374901">
+              <a:moveTo>
+                <a:pt x="0" y="469900"/>
+              </a:moveTo>
+              <a:cubicBezTo>
+                <a:pt x="4191000" y="0"/>
+                <a:pt x="8001000" y="2374900"/>
+                <a:pt x="12192000" y="1219200"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="12192000" y="1638300"/>
+                <a:pt x="12192000" y="1968500"/>
+                <a:pt x="12192000" y="2247900"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="7645400" y="2247900"/>
+                <a:pt x="3835400" y="2247900"/>
+                <a:pt x="0" y="2247900"/>
+              </a:cubicBezTo>
+              <a:close/>
+            </a:path>
+          </a:pathLst>
+        </a:custGeom>
+        <a:gradFill flip="none" rotWithShape="1">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:srgbClr val="D3E8FD"/>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:srgbClr val="F6FAFF"/>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="0" scaled="1"/>
+          <a:tileRect/>
+        </a:gradFill>
+        <a:ln w="12700" cap="flat" cmpd="sng" algn="ctr">
+          <a:noFill/>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="4" name="蓝色飘带"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="0" y="4686300"/>
+          <a:ext cx="8051801" cy="2171701"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst>
+            <a:path w="8051801" h="2171701">
+              <a:moveTo>
+                <a:pt x="0" y="546100"/>
+              </a:moveTo>
+              <a:cubicBezTo>
+                <a:pt x="3175000" y="0"/>
+                <a:pt x="5969000" y="914400"/>
+                <a:pt x="8051800" y="2171700"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="7810500" y="2171700"/>
+                <a:pt x="7493000" y="2171700"/>
+                <a:pt x="6908800" y="2171700"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="4826000" y="825500"/>
+                <a:pt x="2209800" y="292100"/>
+                <a:pt x="0" y="736600"/>
+              </a:cubicBezTo>
+              <a:close/>
+            </a:path>
+          </a:pathLst>
+        </a:custGeom>
+        <a:gradFill flip="none" rotWithShape="1">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:srgbClr val="A4D7FF"/>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:srgbClr val="075ECD"/>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="0" scaled="1"/>
+          <a:tileRect/>
+        </a:gradFill>
+        <a:ln w="12700" cap="flat" cmpd="sng" algn="ctr">
+          <a:noFill/>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="5" name="金色飘带"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="1333500" y="4978400"/>
+          <a:ext cx="7594601" cy="1879601"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst>
+            <a:path w="7594601" h="1879601">
+              <a:moveTo>
+                <a:pt x="0" y="101600"/>
+              </a:moveTo>
+              <a:cubicBezTo>
+                <a:pt x="3251200" y="0"/>
+                <a:pt x="5511800" y="723900"/>
+                <a:pt x="7594600" y="1879600"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="7467600" y="1879600"/>
+                <a:pt x="7213600" y="1879600"/>
+                <a:pt x="7099300" y="1879600"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="4508500" y="393700"/>
+                <a:pt x="2578100" y="139700"/>
+                <a:pt x="0" y="101600"/>
+              </a:cubicBezTo>
+              <a:close/>
+            </a:path>
+          </a:pathLst>
+        </a:custGeom>
+        <a:gradFill flip="none" rotWithShape="1">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:srgbClr val="FFEFCE"/>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:srgbClr val="D39A3C"/>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="0" scaled="1"/>
+          <a:tileRect/>
+        </a:gradFill>
+        <a:ln w="12700" cap="flat" cmpd="sng" algn="ctr">
+          <a:noFill/>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:cxnSp>
+      <p:nvCxnSpPr>
+        <p:cNvPr id="6" name="直接连接符 5"/>
+        <p:cNvCxnSpPr/>
+        <p:nvPr/>
+      </p:nvCxnSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="457200" y="749300"/>
+          <a:ext cx="393700" cy="0"/>
+        </a:xfrm>
+        <a:prstGeom prst="line">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:ln w="38100">
+          <a:solidFill>
+            <a:srgbClr val="C58A30"/>
+          </a:solidFill>
+        </a:ln>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:lnRef>
+        <a:fillRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="tx1"/>
+        </a:fontRef>
+      </p:style>
+    </p:cxnSp>
+    <p:cxnSp>
+      <p:nvCxnSpPr>
+        <p:cNvPr id="7" name="直接连接符 6"/>
+        <p:cNvCxnSpPr/>
+        <p:nvPr/>
+      </p:nvCxnSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="850900" y="749300"/>
+          <a:ext cx="393700" cy="0"/>
+        </a:xfrm>
+        <a:prstGeom prst="line">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:ln w="38100">
+          <a:solidFill>
+            <a:srgbClr val="071F50"/>
+          </a:solidFill>
+        </a:ln>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:lnRef>
+        <a:fillRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="tx1"/>
+        </a:fontRef>
+      </p:style>
+    </p:cxnSp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="9" name="品牌下划线"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="2501900" y="1917700"/>
+          <a:ext cx="3416301" cy="317501"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst>
+            <a:path w="3416301" h="317501">
+              <a:moveTo>
+                <a:pt x="0" y="317500"/>
+              </a:moveTo>
+              <a:cubicBezTo>
+                <a:pt x="1016000" y="76200"/>
+                <a:pt x="2438400" y="0"/>
+                <a:pt x="3416300" y="254000"/>
+              </a:cubicBezTo>
+              <a:cubicBezTo>
+                <a:pt x="2336800" y="127000"/>
+                <a:pt x="1511300" y="177800"/>
+                <a:pt x="0" y="317500"/>
+              </a:cubicBezTo>
+              <a:close/>
+            </a:path>
+          </a:pathLst>
+        </a:custGeom>
+        <a:gradFill flip="none" rotWithShape="1">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:srgbClr val="0066CF"/>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:srgbClr val="8FCAF7"/>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="0" scaled="1"/>
+          <a:tileRect/>
+        </a:gradFill>
+        <a:ln w="12700" cap="flat" cmpd="sng" algn="ctr">
+          <a:noFill/>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="12" name="椭圆 11"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="977900" y="3695700"/>
+          <a:ext cx="533400" cy="533400"/>
+        </a:xfrm>
+        <a:prstGeom prst="ellipse">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:noFill/>
+        <a:ln w="17780" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:srgbClr val="0066CF"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:cxnSp>
+      <p:nvCxnSpPr>
+        <p:cNvPr id="16" name="直接连接符 15"/>
+        <p:cNvCxnSpPr/>
+        <p:nvPr/>
+      </p:nvCxnSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="2171700" y="3822700"/>
+          <a:ext cx="0" cy="774700"/>
+        </a:xfrm>
+        <a:prstGeom prst="line">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:ln w="12700">
+          <a:solidFill>
+            <a:srgbClr val="C5DAF2"/>
+          </a:solidFill>
+        </a:ln>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:lnRef>
+        <a:fillRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="tx1"/>
+        </a:fontRef>
+      </p:style>
+    </p:cxnSp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="17" name="椭圆 16"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="2844800" y="3695700"/>
+          <a:ext cx="533400" cy="533400"/>
+        </a:xfrm>
+        <a:prstGeom prst="ellipse">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:noFill/>
+        <a:ln w="17780" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:srgbClr val="0066CF"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+    <p:cxnSp>
+      <p:nvCxnSpPr>
+        <p:cNvPr id="21" name="直接连接符 20"/>
+        <p:cNvCxnSpPr/>
+        <p:nvPr/>
+      </p:nvCxnSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="4038600" y="3822700"/>
+          <a:ext cx="0" cy="774700"/>
+        </a:xfrm>
+        <a:prstGeom prst="line">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:ln w="12700">
+          <a:solidFill>
+            <a:srgbClr val="C5DAF2"/>
+          </a:solidFill>
+        </a:ln>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:lnRef>
+        <a:fillRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="tx1"/>
+        </a:fontRef>
+      </p:style>
+    </p:cxnSp>
+    <p:sp>
+      <p:nvSpPr>
+        <p:cNvPr id="22" name="椭圆 21"/>
+        <p:cNvSpPr/>
+        <p:nvPr/>
+      </p:nvSpPr>
+      <p:spPr>
+        <a:xfrm>
+          <a:off x="4711700" y="3695700"/>
+          <a:ext cx="533400" cy="533400"/>
+        </a:xfrm>
+        <a:prstGeom prst="ellipse">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:noFill/>
+        <a:ln w="17780" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:srgbClr val="C58A30"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+          <a:miter lim="800000"/>
+        </a:ln>
+        <a:effectLst/>
+      </p:spPr>
+      <p:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="15000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </p:style>
+      <p:txBody>
+        <a:bodyPr rtlCol="0" anchor="ctr"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:endParaRPr lang="zh-CN" altLang="en-US"/>
+        </a:p>
+      </p:txBody>
+    </p:sp>
+  </p:spTree>
+</p:cSld>

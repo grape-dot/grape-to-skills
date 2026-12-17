@@ -19,7 +19,7 @@ from pptx.util import Pt
 
 N, B, G, W, D, L = "09234F", "006AD8", "C58B31", "FFFFFF", "324869", "E6F3FF"
 rgb = RGBColor.from_string
-MASTER = Path(__file__).resolve().parents[1] / "references/cover.pptx"
+MASTER = Path(__file__).resolve().parents[1] / "references/cover.xml"
 
 
 def width(t):
@@ -209,6 +209,84 @@ def frame(d):
     text(871, 498, 78, 32, f"{num:02} / {total:02}", 12, W, False, True)
 
 
+def perspective(slide, d):
+    """Place scene photos from back to front. Captions remain in the slide plane."""
+    from pptx.enum.shapes import MSO_CONNECTOR
+
+    def axis(x1, y1, x2, y2, color="B8D2EB"):
+        line = slide.shapes.add_connector(
+            MSO_CONNECTOR.STRAIGHT, *map(Pt, (x1, y1, x2, y2))
+        )
+        line.line.width = Pt(0.9)
+        line.line.color.rgb = rgb(color)
+        line.name = "空间轴线" if color != G else "技术引线"
+
+    def layer(index, bounds, opacity, fit="fill"):
+        q = photo(index, *bounds, fit)
+        if opacity < 100:
+            alpha = OxmlElement("a:alphaModFix")
+            alpha.set("amt", str(opacity * 1000))
+            q._element.blipFill.blip.append(alpha)
+        return q
+
+    if d["type"] == "twin":
+        if len(imgs) not in (1, 2) or len(items) != 4:
+            raise ValueError("twin 需要一张模型、可选一张远景和四条标注")
+        if len(imgs) == 2:
+            layer(1, (265, 117, 430, 351), 14)
+        for x in (251, 350, 610, 709):
+            axis(x, 468, 480, 244)
+        for y in (346, 374, 411, 460):
+            t = (y - 244) / 224
+            axis(480 - 229 * t, y, 480 + 229 * t, y)
+        model = layer(0, (285, 137, 390, 305), 100, "contain")
+        anchors = d.get("anchors")
+        if anchors is not None and len(anchors) != 4:
+            raise ValueError("anchors 须按四条标注提供四对坐标")
+        for j in range(4):
+            left = j < 2
+            x = 25 if left else 710
+            y = 144 + 163 * (j % 2)
+            item(j, x, y, 225, 115)
+            if anchors is not None:
+                fx, fy = anchors[j]
+                if not (0 <= fx <= 1 and 0 <= fy <= 1):
+                    raise ValueError("锚点超出图片")
+                axis(
+                    254 if left else 706,
+                    y + 14,
+                    (model.left + model.width * fx) / 12700,
+                    (model.top + model.height * fy) / 12700,
+                    G,
+                )
+        return
+
+    n = len(items)
+    if not 2 <= n <= 5 or len(imgs) != n:
+        raise ValueError("展廊需要 2 至 5 组图文，按由近到远排列")
+    gap = 14
+    weights = [0.78**j for j in range(n)]
+    unit = (912 - gap * (n - 1)) / sum(weights)
+    slots = []
+    x = 24
+    for j, weight in enumerate(weights):
+        w = unit * weight
+        h = 212 * (0.35 + 0.65 * weight)
+        y = 138 + 40 * weight
+        slots.append((x, y, w, h))
+        x += w + gap
+    for y in (129, 395):
+        axis(24, y, 936, 191)
+    for j in reversed(range(n)):
+        x, y, w, h = slots[j]
+        q = layer(j, (x, y, w, h), round(100 - 22 * j / (n - 1)))
+        q.top = Pt(y + h) - q.height
+        box(x, y + h, w, 2, G if not j else B)
+        title, body = items[j]
+        text(x, y + h + 5, w, 29, title, 19 if not j else 16, N if not j else B)
+        text(x, y + h + 35, w, 54, body, 13, D, False, False, 3)
+
+
 def render(d):
     k = d["type"]
     n = len(items)
@@ -219,7 +297,13 @@ def render(d):
     if k == "auto":
         if not n or n > 5 or m > 6:
             raise ValueError("auto 需要 1–5 项、最多 6 图，请拆页")
-        k = "split" if m <= 1 else "three" if n == m and n <= 4 else "mosaic"
+        k = (
+            "split"
+            if m <= 1
+            else ("depth" if d.get("depth", True) else "three")
+            if n == m
+            else "mosaic"
+        )
     if k in ("steps", "three", "customers", "services", "roadmap") and n > 5:
         raise ValueError("请将超过五列的内容拆页")
     if k == "cover":
@@ -279,6 +363,9 @@ def render(d):
         text(126, 323, 470, 55, d.get("subtitle", ""), 18, D, False, False, 2)
         return
     frame(d)
+    if m and k in ("depth", "twin"):
+        perspective(s, d)
+        return
     if m and k == "value" and d.get("returns"):
         for j, x in enumerate([25, 644]):
             box(x, 120, 291, 296, W)
@@ -517,7 +604,15 @@ def build(src, out):
     plan = json.loads(src.read_text(encoding="utf-8-sig"))
     base = src.parent
     brand = plan.get("brand", "")
-    deck = Presentation(MASTER)
+    from pptx.oxml import parse_xml
+
+    deck = Presentation()
+    deck.slide_width, deck.slide_height = Pt(960), Pt(540)
+    cover = deck.slides.add_slide(deck.slide_layouts[6])
+    canvas = parse_xml(MASTER.read_bytes())
+    cover._element.cSld.insert(0, canvas.bg)
+    for shape in list(canvas.spTree)[2:]:
+        cover.shapes._spTree.insert_element_before(shape, "p:extLst")
     pages = plan["slides"]
     total = len(pages)
     if not pages:

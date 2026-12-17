@@ -49,3 +49,14 @@ with tempfile.TemporaryDirectory() as temp:
         else:
             raise AssertionError("invalid plan accepted")
     test([dict(page(0), allow_no_image=True)])
+
+    photos = [a for a in p.slides[2].shapes if a.name.startswith("换图")]
+    assert photos[0].width < photos[1].width < photos[2].width
+    assert "alphaModFix" in photos[0]._element.xml
+    twin = page(2, "twin")
+    twin["items"].append(["监测点", "以实测为准"])
+    twin["anchors"] = [[0.1, 0.2], [0.2, 0.8], [0.9, 0.2], [0.9, 0.8]]
+    slides = test([twin, dict(page(3), depth=False)]).slides
+    assert sum(a.name == "技术引线" for a in slides[0].shapes) == 4
+    assert len({a.width for a in slides[1].shapes if a.name.startswith("换图")}) == 1
+    assert all(a.rotation == 0 for s in slides for a in s.shapes if a.has_text_frame)

@@ -3,9 +3,11 @@
 路演演示制作包——按《路演第十版》的蓝白金风格，直接产出**带图、可编辑**的
 `.pptx`，而不是一份排版建议。
 
-- **版本**：2.0.0（真源见 `manifest.json`）
+- **版本**：2.1.0（真源见 `manifest.json`）
 - **许可**：MIT（见 `LICENSE`）
 - **类型**：模板资产型——直接产出可编辑的 PPTX 文件
+
+[空间构图与立体视觉指南](references/spatial.md) 涵盖三层景深、标注、素材处理和换图验收。
 
 ## 它做什么
 
@@ -20,11 +22,13 @@
 
 ## 目录
 
+[版式与字段](references/layout.md) · [空间设计](references/spatial.md)
+
 | 路径 | 内容 |
 | --- | --- |
 | `SKILL.md` | 核心逻辑：接收材料规则、原稿 27 页的内容组织、配图与交付四步 |
 | `references/layout.md` | 《路演第十版》27 页的选页对照表（按原页号 → 版式类型）+ JSON 结构说明 |
-| `references/overview.jpg` | 模板总览图，用于对照选页 |
+| `references/cover.xml` | 仅包含封面几何与颜色 |
 | `scripts/build.py` | 组装脚本：JSON → `.pptx`（Python 3 + python-pptx + Pillow） |
 | `agents/interface.yaml` | 跨平台接口：默认 prompt、激活方式、信任边界、降级策略 |
 | `evals/trigger_cases.json` | 12 条路由用例（6 正例 + 6 近邻负例） |
@@ -40,7 +44,7 @@ python scripts/build.py 方案.json
 
 ## 复用与验证
 
-在 references/layout.md 查看全套字段和示例。使用 references/cover.pptx 的原生飘带和可编辑文字，在同一文件内生成封面。单图、并列图、时间线、人物、矩阵、图表和证据有不同的布局。默认使用 PowerPoint 图片对象，支持焦点裁切和完整展示。凭证文字为原件的一部分。
+在 references/layout.md 查看全套字段和示例。使用 references/cover.xml 的原生飘带和可编辑文字，在同一文件内生成封面。单图、并列图、时间线、人物、矩阵、图表和证据有不同的布局。默认使用 PowerPoint 图片对象，支持焦点裁切和完整展示。凭证文字为原件的一部分。
 
 安装 Python 3.10+、python-pptx 1.x 和 Pillow 后运行以下命令。
 
@@ -51,18 +55,4 @@ python scripts/replace.py 成品.pptx 01-01 课堂.jpg 换图版.pptx
 python evals/test_layout.py
 ```
 
-选中照片右键“更改图片”也可以直接换图。请结合预览检查长文、裁切和表格。只有主题时，由调用技能的智能体准备大纲和配图，组装脚本本身不联网。参考图仅用于对照，不代表原稿中照片、人物和商标可供任意项目使用。
-## 复用与验证
-
-在 references/layout.md 查看全套字段和示例。使用 references/cover.pptx 的原生飘带和可编辑文字，在同一文件内生成封面。单图、并列图、时间线、人物、矩阵、图表和证据有不同的布局。默认使用 PowerPoint 图片对象，支持焦点裁切和完整展示。凭证文字为原件的一部分。
-
-安装 Python 3.10+、python-pptx 1.x 和 Pillow 后运行以下命令。
-
-```bash
-python scripts/build.py 方案.json 成品.pptx
-python scripts/audit.py 方案.json 成品.pptx
-python scripts/replace.py 成品.pptx 01-01 课堂.jpg 换图版.pptx
-python evals/test_layout.py
-```
-
-选中照片右键“更改图片”也可以直接换图。请结合预览检查长文、裁切和表格。只有主题时，由调用技能的智能体准备大纲和配图，组装脚本本身不联网。参考图仅用于对照，不代表原稿中照片、人物和商标可供任意项目使用。
+选中照片右键“更改图片”也可以直接换图。请结合预览检查长文、裁切和表格。只有主题时，由调用技能的智能体准备大纲和配图，组装脚本本身不联网。项目 PPT、图片和含个人信息的材料只在仓库外保存，不随技能发布。

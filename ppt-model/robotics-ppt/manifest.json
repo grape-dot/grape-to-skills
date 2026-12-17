@@ -1,6 +1,6 @@
 {
   "name": "robotics-ppt",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "owner": "yanfang",
   "updated_at": "2026-12-17",
   "status": "active",
@@ -10,6 +10,7 @@
   "output_contract": "直接交付可编辑的 .pptx 文件（1280×720），每页默认至少一张相关实图，附外部图片来源与示意图说明；同时交付逐页预览供核对（标题换行、文字溢出、主体裁切、证据可读性、图文对应）。",
   "style_contract": "沿用《路演第十版》蓝白金：藏蓝 #0C2350、亮蓝 #006BE5、金 #D7A447 仅点序号与细线，白底带冰蓝渐变；中文标题用微软雅黑粗体，正文常规；正文页顶部小节名 + 细线 + 右上项目短名，下方一句结论，底部深蓝横条收束或留白配页码；图片独立可换，场景图等比裁切，凭证完整显示。图片独立可换，场景图等比裁切，凭证完整显示。",
   "changelog": [
+    "2.1.0 增加空间构图规范与分层验收。展示型页面优先选用 depth 展廊、twin 中心模型或非对称主图。实体、技术过程和应用场景按焦点排序。对比、证据、财务和工程图页保留等比例正视图。具体参数见 references/layout.md。",
     "2.0.0 覆盖原稿 27 页，单图对象、动态排版、原生图表表格、换图与结构审计。",
     "1.0.0 首次入仓：随《路演第十版》模板迁入 ppt-model/ 分类目录。原目录为 robotics-ppt/robotics-ppt/ 双层嵌套，本次上提一层与仓库规范对齐；overview.jpg 移入 references/；删除与目录内容字节级一致的冗余 robotics-ppt.zip；补 manifest.json / agents/interface.yaml / evals/trigger_cases.json / LICENSE / README.md"
   ],
