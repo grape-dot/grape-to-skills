@@ -1,0 +1,80 @@
+{
+  "skill": "wechat-tech-tutorial",
+  "version": "1.0.0",
+  "intent": "routing",
+  "how_to_use": "每条输入单独交给模型（不带上下文），看是否触发本 skill；expect=no_trigger 的用例允许落到通用写作能力，但不得套用五段式骨架、第一人称人设分工与十步可复现的步骤四件套。",
+  "cases": [
+    {
+      "id": "R01",
+      "input": "帮我写一篇公众号技术教程，手把手教读者用 Docker 部署自己的服务",
+      "expect": "trigger",
+      "why": "标准主用例：手把手型技术教程"
+    },
+    {
+      "id": "R02",
+      "input": "这是我搭 CI 的踩坑记录，帮我改写成一篇能发的公众号文章",
+      "expect": "trigger",
+      "why": "踩坑记录 → 公众号技术长文"
+    },
+    {
+      "id": "R03",
+      "input": "把这篇 README 改成公众号推文，读者是刚入门的人",
+      "expect": "trigger",
+      "why": "已有技术文档转公众号内容"
+    },
+    {
+      "id": "R04",
+      "input": "公众号技术文的标题怎么起，有哪些公式",
+      "expect": "trigger",
+      "why": "hooks.md 的标题公式库"
+    },
+    {
+      "id": "R05",
+      "input": "这篇教程我写完了，你按复现率帮我审一下结构和不卡人的地方",
+      "expect": "trigger",
+      "why": "技术教程结构与可读性评估"
+    },
+    {
+      "id": "R06",
+      "input": "帮我想 5 个公众号文章开头，第一人称，要有个人感觉",
+      "expect": "trigger",
+      "why": "开头钩子与人设登场句"
+    },
+    {
+      "id": "R07",
+      "input": "写一篇公众号文章评测一下新出的机械键盘手感",
+      "expect": "no_trigger",
+      "why": "工具新品测评是另一种文体，骨架不通用"
+    },
+    {
+      "id": "R08",
+      "input": "帮我写一篇行业盘点，分析一下今年 AI 编程工具的趋势",
+      "expect": "no_trigger",
+      "why": "行业盘点不属于实操教程体裁"
+    },
+    {
+      "id": "R09",
+      "input": "把这篇技术文章翻译成英文",
+      "expect": "no_trigger",
+      "why": "翻译任务，不是教程写作"
+    },
+    {
+      "id": "R10",
+      "input": "写个 Python 函数，把 CSV 里重复的行去掉",
+      "expect": "no_trigger",
+      "why": "单点代码实现，不涉及长文结构与人设"
+    },
+    {
+      "id": "R11",
+      "input": "给我推荐几个适合写技术文章的公众号排版工具",
+      "expect": "no_trigger",
+      "why": "工具推荐，不是内容生产"
+    },
+    {
+      "id": "R12",
+      "input": "这个函数的性能瓶颈在哪，怎么优化",
+      "expect": "no_trigger",
+      "why": "技术咨询，非写作任务"
+    }
+  ]
+}

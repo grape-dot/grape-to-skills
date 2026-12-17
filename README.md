@@ -1,8 +1,12 @@
 # grape-to-skills
 
-AI Agent Skill 集合仓库。每个子目录是一个独立的 Agent Skill（提示词工程型 / 模板资产型），
-遵循 `SKILL.md` + 资源文件的标准结构，可整体复制到 Agent 的技能目录（如 WorkBuddy 的
+AI Agent Skill 集合仓库。遵循 `SKILL.md` + 资源文件的标准结构，可整体复制到 Agent 的技能目录（如 WorkBuddy 的
 `~/.workbuddy/skills/`、Claude 的 `~/.claude/skills/`）直接使用。
+
+目录分两层：
+
+- **顶层**是完整的 skill 包，一个目录即一个可独立安装的 Agent Skill；
+- **分类目录**（`ai-video/`、`ppt-model/`）按领域归拢同类 skill，其下每个子目录同样是一个完整 skill 包。
 
 ## 包含的 Skills
 
@@ -10,15 +14,17 @@ AI Agent Skill 集合仓库。每个子目录是一个独立的 Agent Skill（�
 | --- | --- | --- | --- | --- |
 | [`img-antiquity/`](img-antiquity/) | 东方文化编辑设计图像生成 | 组装「中国古典水墨卷轴 × 现代杂志编辑设计」风格的出图提示词，用于海报、封面、图录跨页等 | 1.1.0 | MIT |
 | [`storyboard-sheet-prompt/`](storyboard-sheet-prompt/) | 手绘分镜脚本提示词 | 把一段情景转成 16:9 九宫格手绘分镜脚本页的中英双语出图提示词，内置 Scene Bible 防止九格漂移，角色强制皮克斯风格化写实 | 1.4.0 | 见目录内 LICENSE |
-| [`rice-paper-ppt/`](rice-paper-ppt/) | 米纸质感 HTML 幻灯片（风格系统） | 暖米纸 + 深林绿 + 哑光金的中文编辑版式，投影级字号与十种版式配方；不限用途，汇报 / 路演 / 分享 / 课程皆可用，附 Playwright 逐页版式审计脚本 | 1.1.0 | MIT |
+| [`rice-paper-ppt/`](rice-paper-ppt/) | 米纸质感 HTML 幻灯片（风格系统） | 暖米纸 + 深林绿 + 哑光金的中文编辑版式，投影级字号与十种版式配方；不限用途，汇报 / 路演 / 分享 / 课程皆可用，附 Playwright 逐页版式审计脚本 | 1.12.2 | MIT |
+| [`ai-video/ad-video-pipeline/`](ai-video/ad-video-pipeline/) | AI 广告片分段生成全链路 | 把 30–60 秒广告片拆成 3–6 次 10 秒生成：产品形态 / 角色 / 首帧 / 声线四类资产定案 → 逐段可整段粘贴的提示词 → 出片接片 → 可量化验收返修 | 1.0.0 | MIT |
+| [`wechat-tech-tutorial/`](wechat-tech-tutorial/) | 公众号技术教程写作 | 产出「手把手教你做 X」型微信公众号技术教程长文，第一人称叙述 + 五段式骨架 + 十条语言硬规则 + 发布前自检 | 1.0.0 | MIT |
 
 ## Skill 包规范
 
-三个 skill 共用同一套工程契约，新增 skill 请照此对齐：
+所有 skill 共用同一套工程契约，新增 skill 请照此对齐：
 
 | 文件 / 目录 | 作用 | 是否必需 |
 | --- | --- | --- |
-| `SKILL.md` | frontmatter（`name` / `description` / `version`）+ 工作流、硬约束、边界 | 必需 |
+| `SKILL.md` | frontmatter（`name` / `description`）+ Skill type 声明 + 工作流、硬约束、边界 | 必需 |
 | `manifest.json` | `version` / `owner` / `updated_at` / `status` / `maturity_tier` / `lifecycle_stage` / `review_cadence` + 产出契约与已知限制 | 必需 |
 | `agents/interface.yaml` | 跨平台接口：默认 prompt、激活方式、信任边界、降级策略 | 必需 |
 | `evals/trigger_cases.json` | 机器可读路由用例（正例 + 近邻负例） | 可分发即必需 |
@@ -27,9 +33,11 @@ AI Agent Skill 集合仓库。每个子目录是一个独立的 Agent Skill（�
 | `examples/` | 效果样张或完整输入范例 | 建议 |
 | `LICENSE` / `README.md` | 许可与对外说明 | 必需 |
 
-约定：`version` 在三处（`SKILL.md`、`manifest.json`，Python 包另加 `pyproject.toml`）保持一致；
+约定：`name` 必须等于所在目录名（分类目录内的包用短名，如 `ai-video/ad-video-pipeline` 的 `name` 为 `ad-video-pipeline`）；
+`version` 以 `manifest.json` 为唯一真源，`SKILL.md` 正文开头第二行写「当前版本 x.y.z」，frontmatter 不再放 `version` 键；
 `maturity_tier` 与 `lifecycle_stage` 取值只能是 `scaffold` / `production` / `library` / `governed`；
 `review_cadence` 只能是 `monthly` / `quarterly` / `semiannual` / `annual` / `per-release`。
+
 
 ## img-antiquity
 
@@ -79,12 +87,58 @@ AI Agent Skill 集合仓库。每个子目录是一个独立的 Agent Skill（�
 - 工程外壳：`manifest.json`、`agents/interface.yaml`、
   `evals/trigger_cases.json`（12 条路由用例，含 6 条近邻负例）
 
+## ai-video/ad-video-pipeline
+
+一句话：把"一条 30–60 秒广告片"翻译成"3–6 次 10 秒的独立生成"，交付**能直接开跑的
+一整套素材 + 逐段可粘贴提示词 + 可量化验收**，而不只是"更漂亮的提示词"。
+
+**核心主张：产品变形、口型对不上、跨段音色不一致这类废片，改提示词基本无效，改资产才有效**，
+所以 70% 的工作量放在开工前的资产定案（P3）。
+
+- 核心逻辑在 `SKILL.md`（十八条硬规则、P0–P7 七阶段门禁、资产四件套、
+  七项提示词写法顺序、返修决策树、症状速查表、用户口味校准）
+- `references/` 共 16 篇，分两套命名：英文名组（`workflow` / `prompt-skeleton` /
+  `reference-image-rules` / `product-lock` / `audio-lipsync` / `failure-catalog` /
+  `transition-grammar` / `pitfalls` / `qa-checklists`）更新更晚，
+  `01–07` 组保留流程门禁与混音参数；**重叠时以英文名组为准**（裁决写进 SKILL.md 第九节）
+- `scripts/`：`plan_segments.py`（汉字数 → 按语速定时长 → 10 秒切点 → 节拍表）、
+  `last_frame.py`（抽末帧，自动绕黑帧）、`prep_still.py`（竖图裁水印 → 1080×1440）、
+  `voice_clean.py`（复刻素材清洗 → 48k 单声道）
+- `assets/`：`分镜执行表.template.md`（新项目起手骨架）、
+  `单段提示词.template.md`（每段提示词填空骨架）
+- 运行依赖仅脚本环节需要：`ffmpeg` / `ffprobe` + Python 标准库，无 numpy / PIL
+- **成片与音频拼接不在本包内**，走 `media-merge` skill
+- 工程外壳：`manifest.json`、`agents/interface.yaml`、
+  `evals/trigger_cases.json`（12 条路由用例，含 6 条近邻负例）
+
+## wechat-tech-tutorial
+
+一句话：产出可直接发布的「手把手教你做 X」型微信公众号技术教程长文，
+判断成败的**唯一标准是复现率**——读者能不能照着步骤在自己机器上做出来，中途不卡住。
+
+- 核心逻辑在 `SKILL.md`（六步工作流、五段式骨架与字数配比、发布前 12 项自检）
+- `references/` 六篇：`persona.md`（默认人设「小葡萄」与我/你人称分工）、
+  `structure.md`（五段式详解与步骤粒度）、`hooks.md`（标题公式与开头范式）、
+  `language-logic.md`（十条语言硬规则）、`layout.md`（排版与配图规格）、
+  `example.md`（约 2800 字第一人称完整范文，逐段标注字数）
+- 零依赖，不跑脚本、不联网；**不得臆造 API、参数、报错文本与性能数字**
+- 工程外壳：`manifest.json`、`agents/interface.yaml`、
+  `evals/trigger_cases.json`（12 条路由用例，含 6 条近邻负例）
+
 ## 使用方式
 
 把某个 skill 目录整体复制到 Agent 的技能目录即可；Agent 会根据 `SKILL.md` 的
-description 自动匹配触发词（如「水墨国风海报」「分镜脚本」「米纸风 PPT」）。
+description 自动匹配触发词（如「水墨国风海报」「分镜脚本」「米纸风 PPT」
+「分段生成提示词」「公众号技术教程」）。
+
+分类目录下的包需连同分类目录一起取，例如 `ai-video/ad-video-pipeline/` 复制到
+`~/.workbuddy/skills/ad-video-pipeline/`（安装后的目录名须与 `SKILL.md` 的 `name` 一致）。
 
 - `img-antiquity`、`storyboard-sheet-prompt` 为提示词工程型——**只产出提示词，
   不直接生成图片**，出图由当前环境的图像生成工具完成。
 - `rice-paper-ppt` 为模板资产型——**直接产出可运行的 HTML 幻灯片文件**，
   不需要 Office、不需要构建工具，浏览器打开即可放映。
+- `ad-video-pipeline` 为流程资产型——**产出可直接开跑的素材集 + 逐段提示词**，
+  视频与音频本身由外部视频模型生成。
+- `wechat-tech-tutorial` 为写作型——**直接产出可发布的 Markdown 长文**。
+

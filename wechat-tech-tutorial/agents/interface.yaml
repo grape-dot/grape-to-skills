@@ -1,0 +1,24 @@
+interface:
+  display_name: "WeChat Tech Tutorial"
+  short_description: "First-person WeChat official-account technical tutorials written for reproducibility, with a fixed five-part skeleton and hard language rules"
+  default_prompt: "Use $wechat-tech-tutorial to write a publish-ready WeChat official-account technical tutorial of the form 手把手教你做 X. Lock the inputs first - topic, reader level, runnable code, target length, the real pitfalls the author hit, and the persona (default 小葡萄); never invent APIs, parameters, error text or performance numbers, and mark anything unverifiable instead. Then work the five-part skeleton: ① opening hook (about 8%) ② result and prerequisites (12%) ③ step-by-step build (50%) ④ pitfalls and troubleshooting (20%) ⑤ extensions and wrap-up (10%). Write in first person 我 for the narrative and 你 for the instructions - never 我们; every step is a fixed quartet of goal, complete runnable code, the key line explained, and how to verify it succeeded; put a transition sentence before and after every code block; translate every technical term into plain words on first use; keep paragraphs at 4 lines or fewer with a visual break every 200-300 characters; put versions, dependencies and time cost up front; finish with what to try next plus links, not 以上就是全部内容. Apply references/language-logic.md throughout and references/persona.md for the voice; when general writing habits conflict with language-logic.md, language-logic.md wins. Finish with the 12-item pre-publish checklist and a word-count distribution table."
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "metadata-adapter"
+    claude: "neutral-source-plus-adapter"
+    generic: "neutral-source"

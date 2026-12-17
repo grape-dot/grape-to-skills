@@ -1,0 +1,33 @@
+{
+  "name": "wechat-tech-tutorial",
+  "version": "1.0.0",
+  "owner": "yanfang",
+  "updated_at": "2026-12-17",
+  "status": "active",
+  "maturity_tier": "production",
+  "lifecycle_stage": "production",
+  "review_cadence": "quarterly",
+  "output_contract": "交付一篇可直接发布的微信公众号技术教程长文：标准 Markdown（H2 为一级小节、H3 为步骤），全文第一人称「我」叙述、首句为人设登场句，叙述层用我、操作层用你，每个步骤固定四件套（目标 → 完整代码 → 关键行解释 → 验证方法），文末附字数分布表。用户要备选标题或开头版本时额外给 3 个。",
+  "style_contract": "第一性目标是复现率，不是文采：短句、确定性、少形容词。代码块前后必有过渡句；术语首次出现即用人话翻译；每个步骤必给验证方法；「我」讲经历、「你」做操作，全文不混入「我们」；段落不超过 4 行，每 200–300 字一次视觉中断；不用「非常简单」「众所周知」这类零信息填充。",
+  "changelog": [
+    "1.0.0 首次入仓：由 ~/.workbuddy/skills/wechat-tech-tutorial 迁入，补 manifest.json / agents/interface.yaml / evals/trigger_cases.json / LICENSE / README.md 与 Skill type 声明"
+  ],
+  "target_platforms": [
+    "openai",
+    "claude",
+    "generic",
+    "agent-skills-compatible"
+  ],
+  "factory_components": [
+    "references",
+    "evals"
+  ],
+  "core_invariant": "判断成败的唯一标准是复现率：读者能照着步骤在自己机器上做出来，中途不卡住",
+  "known_limits": [
+    "不得臆造 API、参数、报错文本、性能数字——需用户提供真实代码与踩坑记录，否则成文不可信",
+    "默认人设「小葡萄」是占位设定，实际发布需替换为用户本人身份与口吻",
+    "无脚本、无自动化校验：字数配比、段落长度、代码块行数全靠人工按 references/layout.md 核对",
+    "配图只给位置与画面描述，不生成图片；图片版权需人工确认",
+    "本包只覆盖「手把手教你做 X」型实操教程，不适用于测评、观点文、人物故事、行业盘点等文体"
+  ]
+}
