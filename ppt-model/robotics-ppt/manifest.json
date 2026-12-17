@@ -1,0 +1,35 @@
+{
+  "name": "robotics-ppt",
+  "version": "1.0.0",
+  "owner": "yanfang",
+  "updated_at": "2026-12-17",
+  "status": "active",
+  "maturity_tier": "production",
+  "lifecycle_stage": "production",
+  "review_cadence": "quarterly",
+  "output_contract": "直接交付可编辑的 .pptx 文件（1280×720），每页默认至少一张相关实图，附外部图片来源与示意图说明；同时交付逐页预览供核对（标题换行、文字溢出、主体裁切、证据可读性、图文对应）。",
+  "style_contract": "沿用《路演第十版》蓝白金：藏蓝 #0C2350、亮蓝 #006BE5、金 #D7A447 仅点序号与细线，白底带冰蓝渐变；中文标题用微软雅黑粗体，正文常规；正文页顶部小节名 + 细线 + 右上项目短名，下方一句结论，底部深蓝横条收束或留白配页码；图片一律等比完整显示，不裁切主体。",
+  "changelog": [
+    "1.0.0 首次入仓：随《路演第十版》模板迁入 ppt-model/ 分类目录。原目录为 robotics-ppt/robotics-ppt/ 双层嵌套，本次上提一层与仓库规范对齐；overview.jpg 移入 references/；删除与目录内容字节级一致的冗余 robotics-ppt.zip；补 manifest.json / agents/interface.yaml / evals/trigger_cases.json / LICENSE / README.md"
+  ],
+  "target_platforms": [
+    "openai",
+    "claude",
+    "generic",
+    "agent-skills-compatible"
+  ],
+  "factory_components": [
+    "references",
+    "scripts",
+    "agents",
+    "evals"
+  ],
+  "core_invariant": "每页默认至少一张相关实图，配图与结论必须对得上；无真实材料时明说示意，不编数字、成交、背书、人物与证书",
+  "known_limits": [
+    "版式只有 6 种（cover / end / split / focus / three / steps），特殊页面需自行改写 build.py；build.py 仅覆盖常用布局，是起点不是通用引擎",
+    "脚本依赖 Python 3 + python-pptx + Pillow",
+    "build.py 只实现常用布局，脚本路径相对技能目录、图片路径相对 JSON 文件所在目录，两者必须保持这一约定",
+    "没有自动化版式审计，导出预览靠人眼逐页核对",
+    "SKILL.md 短（约 1.1k tokens），版式细节已下沉到 references/layout.md"
+  ]
+}

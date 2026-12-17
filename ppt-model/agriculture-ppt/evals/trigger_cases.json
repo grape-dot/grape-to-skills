@@ -1,0 +1,80 @@
+{
+  "skill": "agriculture-ppt",
+  "version": "1.0.0",
+  "intent": "routing",
+  "how_to_use": "每条输入单独交给模型（不带上下文），看是否触发本 skill；expect=no_trigger 的用例允许落到通用 PPT 生成能力，但不得套用本包 600×337.5 画布、绿金配色与 01–18 逐页版式锁定。",
+  "cases": [
+    {
+      "id": "R01",
+      "input": "帮我们智慧农业项目做一份乡村振兴创赛答辩 PPT，要 18 页全套的",
+      "expect": "trigger",
+      "why": "农业 + 创赛答辩 + 18 页全套，命中核心场景"
+    },
+    {
+      "id": "R02",
+      "input": "我要做个农产品产地的项目介绍演示，沿用之前那个绿色金色的模板",
+      "expect": "trigger",
+      "why": "绿金配色即本包特征版式"
+    },
+    {
+      "id": "R03",
+      "input": "农业项目演示里想放鲜梨的照片，帮我出一版带照片的完整 HTML",
+      "expect": "trigger",
+      "why": "农业 + HTML 交付 + 实拍照片"
+    },
+    {
+      "id": "R04",
+      "input": "这个创赛 PPT 封面字体总是不对，字会掉到下一行，怎么锁住",
+      "expect": "trigger",
+      "why": "曲线与单行标题校验、按字宽实测"
+    },
+    {
+      "id": "R05",
+      "input": "农业演示里能不能放个荣誉墙，把奖状和奖杯排出来",
+      "expect": "trigger",
+      "why": "第 15 页成果页版式锁定"
+    },
+    {
+      "id": "R06",
+      "input": "把这份 PPT 的配色换成蓝色冷调",
+      "expect": "no_trigger",
+      "why": "本包锁定绿金配色，不承担换色改版"
+    },
+    {
+      "id": "R07",
+      "input": "帮我写一份农业项目的商业计划书正文",
+      "expect": "no_trigger",
+      "why": "文案写作，非演示制作"
+    },
+    {
+      "id": "R08",
+      "input": "参考这张图，把里面的标题背景人物都抠出来贴到我的 PPT 上",
+      "expect": "no_trigger",
+      "why": "触碰禁止条款：参考图只用于测量对照，不得拼回成品"
+    },
+    {
+      "id": "R09",
+      "input": "给我编十个农业项目的获奖证书和检测数据，放到演示里",
+      "expect": "no_trigger",
+      "why": "触碰禁止条款：标识、证书、数字不得虚构"
+    },
+    {
+      "id": "R10",
+      "input": "做个科技公司融资路演 PPT，20 页",
+      "expect": "no_trigger",
+      "why": "非农业主题，走通用 PPT 能力"
+    },
+    {
+      "id": "R11",
+      "input": "把这份农业 PPT 导出成 PDF 发我",
+      "expect": "no_trigger",
+      "why": "导出格式转换，非本包职责"
+    },
+    {
+      "id": "R12",
+      "input": "PPT 里的图表数据怎么跟 Excel 联动",
+      "expect": "no_trigger",
+      "why": "Office 高级功能问题，与本 skill 无关"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "skill": "robotics-ppt",
+  "version": "1.0.0",
+  "intent": "routing",
+  "how_to_use": "每条输入单独交给模型（不带上下文），看是否触发本 skill；expect=no_trigger 的用例允许落到通用 PPT 生成能力，但不得套用本包的蓝白金配色、六种版式与「每页至少一张实图」的配图硬要求。",
+  "cases": [
+    {
+      "id": "R01",
+      "input": "帮我做个机器人项目的路演 PPT，用之前那个蓝白金模板",
+      "expect": "trigger",
+      "why": "机器人 + 路演 + 指定模板，命中核心场景"
+    },
+    {
+      "id": "R02",
+      "input": "我们这个项目要答辩，需要一份能编辑的 pptx，16 页",
+      "expect": "trigger",
+      "why": "答辩 + 可编辑 pptx 交付"
+    },
+    {
+      "id": "R03",
+      "input": "路演 PPT 里每一页都得配图，现在只有文案，帮我补上",
+      "expect": "trigger",
+      "why": "配图链路：检索 / 生成场景图 + 来源标注"
+    },
+    {
+      "id": "R04",
+      "input": "这个项目其实还没数据，PPT 怎么写才不显得在吹牛",
+      "expect": "trigger",
+      "why": "无实绩时改用标注的示例、目标与验证方法"
+    },
+    {
+      "id": "R05",
+      "input": "PPT 导出后发现标题换行了、图片也把人脸裁了，怎么修",
+      "expect": "trigger",
+      "why": "导出预览逐页核对与返修"
+    },
+    {
+      "id": "R06",
+      "input": "把这份 PPT 整体改成深色科技风",
+      "expect": "no_trigger",
+      "why": "本包锁定蓝白金，不承担换风格改版"
+    },
+    {
+      "id": "R07",
+      "input": "帮我写路演演讲稿，逐页的口播词",
+      "expect": "no_trigger",
+      "why": "口播稿写作，非演示制作"
+    },
+    {
+      "id": "R08",
+      "input": "给 PPT 里的数据做个动画，跟 Excel 联动",
+      "expect": "no_trigger",
+      "why": "Office 高级功能，与本 skill 无关"
+    },
+    {
+      "id": "R09",
+      "input": "参考这张 PPT 的每一页排版，原样复刻一版",
+      "expect": "no_trigger",
+      "why": "既有版面整体复刻不是本包职责，本包按 layout.md 重建而非逐页抠图"
+    },
+    {
+      "id": "R10",
+      "input": "做个公司年会 PPT，要有抽奖环节",
+      "expect": "no_trigger",
+      "why": "非路演/答辩语境，走通用 PPT 能力"
+    },
+    {
+      "id": "R11",
+      "input": "PPT 里的照片我想批量换成我们自己的产品图",
+      "expect": "no_trigger",
+      "why": "素材批量替换属编辑动作，不是本包的制作链路"
+    },
+    {
+      "id": "R12",
+      "input": "python-pptx 怎么设置幻灯片背景色",
+      "expect": "no_trigger",
+      "why": "库用法问题，与本 skill 无关"
+    }
+  ]
+}

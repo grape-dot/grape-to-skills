@@ -1,0 +1,24 @@
+interface:
+  display_name: "农业主题 PPT"
+  short_description: "制作智慧农业、农产品与乡村振兴创赛答辩演示，沿用绿金版式和分层动画"
+  default_prompt: "请使用 $agriculture-ppt 制作一份农业主题演示文稿。主题、项目材料、交付格式（HTML 或可编辑 PPTX）、页数模式（18 页全套对照或 16 页正式答辩）、封面方案（1/2/3，默认 1）先行确认，然后按 SKILL.md 的逐页版式锁定直接产出成品并自查，不停在方案阶段。固定 600×337.5 逻辑画布，转 1920×1080 像素乘 3.2、转 960×540 磅乘 1.6；沿用绿金配色（主题绿 #165E1B、橙金 #BB6215）；参考图只用于测量对照，禁止把参考图的标题、背景、图标、人物、表格或页面局部截图拼回成品；无真实材料时改讲验证计划，不虚构标识、证书、数字与原话；交付附 3×6 总览图供逐页核对。"
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "metadata-adapter"
+    claude: "neutral-source-plus-adapter"
+    generic: "neutral-source"
