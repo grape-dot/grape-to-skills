@@ -120,7 +120,7 @@ AI Agent Skill 集合仓库。遵循 `SKILL.md` + 资源文件的标准结构，
 - 核心逻辑在 `SKILL.md`（接收材料规则、六种版式的内容组织、配图与交付四步）
 - `references/layout.md`：《路演第十版》27 页的选页对照表（按原页号 → 版式类型）
   与 JSON 结构说明
-- `references/overview.jpg`：模板总览图，对照选页用
+- `references/spatial.md`：空间构图与分层验收指南
 - `scripts/build.py`：JSON → `.pptx` 组装脚本；
   脚本路径相对技能目录，图片路径相对 JSON 所在目录
 - 六种版式：`cover` / `end`（一图）、`split` / `focus`（一图三项）、

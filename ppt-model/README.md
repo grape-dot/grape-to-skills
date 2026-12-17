@@ -6,7 +6,7 @@
 
 | 模板 | 适合的场景 | 预览与入口 |
 | --- | --- | --- |
-| [蓝白金路演](./robotics-ppt/) | 科技创业、机器人、项目答辩、成果展示。可按主题调整页数 | [27 页复刻总览](./robotics-ppt/references/RoboBridge27.jpg) · [可编辑参考稿](./robotics-ppt/references/RoboBridge27.pptx) |
+| [蓝白金路演](./robotics-ppt/) | 科技创业、机器人、项目答辩、成果展示。可按主题调整页数 | [使用说明](./robotics-ppt/README.md) · [版式指南](./robotics-ppt/references/layout.md) |
 | [绿金农业](./agriculture-ppt/) | 智慧农业、农产品、乡村振兴。可做 18 页完整版或 16 页答辩版 | [版式总览](./agriculture-ppt/references/重绘总览.png) · [离线演示](./agriculture-ppt/references/离线演示.html) |
 | 数字古建 | 建筑保护、文化遗产、数字化展示 | 若下载包中有 `heritage-ppt`，用 PowerPoint 打开 `Heritage.potx` 新建演示，从 `Layouts.pptx` 复制示例页 |
 
@@ -24,7 +24,7 @@ cd grape-to-skills
 git sparse-checkout set ppt-model/robotics-ppt
 ```
 
-安装时选取**直接包含 `SKILL.md` 的文件夹**，连同 `references/`、`scripts/` 等现有子目录一起保留。旧版压缩包可能多套一层同名目录。只想手动改稿，可以直接打开上表中的参考稿，在 GitHub 文件页点击 **Download raw file** 下载。
+安装时选取**直接包含 `SKILL.md` 的文件夹**，连同 `references/`、`scripts/` 等现有子目录一起保留。旧版压缩包可能多套一层同名目录。机器人版仅提供代码和版式规则，请自行准备项目素材。
 
 ## Codex
 
@@ -62,14 +62,14 @@ git sparse-checkout set ppt-model/robotics-ppt
 
 ## WorkBuddy
 
-1. 打开 **技能 → 添加技能 → 上传技能**。如果有 `robotics-ppt/stage2/robotics-ppt-v2.zip`，可直接选择它。也可把单个技能目录单独压缩为 ZIP，保留 `SKILL.md` 和配套资源。不要上传整个仓库或示例素材包。
+1. 打开 **技能 → 添加技能 → 上传技能**。把单个技能目录单独压缩为 ZIP，保留 `SKILL.md` 和配套资源。不要上传整个仓库或示例素材包。
 2. 在技能列表确认导入成功。在对话中指定技能名称，附上项目材料和预期格式。操作入口见 [WorkBuddy 官方指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
 
 > 请使用已导入的 robotics-ppt 技能，以“校园配送机器人”为主题制作 10 页项目路演 PPT。先核对素材，再补缺图，最后导出可编辑的 PPTX 和预览。
 
 ## 豆包
 
-建议使用**参考图加提示词**的方式，无需导入技能包。保存上表的版式总览，按需选取封面、图文页、数据页等代表页，与自己的素材一起上传。若当前入口支持生成 PPT，可直接提出文件要求。
+建议使用**参考图加提示词**的方式，无需导入技能包。使用可公开的版式图，按需选取封面、图文页、数据页等代表页，与自己的素材一起上传。若当前入口支持生成 PPT，可直接提出文件要求。
 
 > 参考我上传的版式图，为“智慧仓储机器人”制作 12 页中文路演 PPT。沿用蓝白金配色、深蓝标题和底部结论栏。按内容选择左右图文、三栏对比、流程或团队布局。只借鉴版式，换成我的项目文字与图片。每页都配相关图片，文字和照片分层，图表可编辑。不要把整页参考图贴进成品。若无法导出 PPTX，请给出逐页标题、正文、配图要求和版式建议。
 
