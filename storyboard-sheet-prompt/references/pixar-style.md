@@ -6,7 +6,7 @@
 
 > "It looked so real! ... we realized we had to go further with stylization than we'd ever gone before."
 > —— John Lasseter，谈《海底总动员》第一次珊瑚礁测试
-
+>
 > "Realism has never been a goal. You can just get pulled out of 'realistic' so quickly."
 > —— Danielle Feinberg，皮克斯灯光摄影指导
 

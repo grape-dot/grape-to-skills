@@ -14,7 +14,7 @@ import os
 import sys
 
 try:
-    from PIL import Image
+    from PIL import Image  # ty: ignore[import-not-found] 可选依赖：Pillow 未装时 except 分支给出安装提示，运行时不影响
 except ImportError:
     sys.exit("需要 Pillow：pip install pillow")
 
