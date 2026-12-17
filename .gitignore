@@ -21,3 +21,6 @@ Thumbs.db
 .idea/
 .vscode/
 .workbuddy/
+
+# 工具缓存
+.ruff_cache/
