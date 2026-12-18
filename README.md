@@ -17,8 +17,9 @@ AI Agent Skill 集合仓库。遵循 `SKILL.md` + 资源文件的标准结构，
 | [`rice-paper-ppt/`](rice-paper-ppt/) | 米纸质感 HTML 幻灯片（风格系统） | 暖米纸 + 深林绿 + 哑光金的中文编辑版式，投影级字号与十种版式配方；不限用途，汇报 / 路演 / 分享 / 课程皆可用，附 Playwright 逐页版式审计脚本 | 1.12.2 | MIT |
 | [`ai-video/ad-video-pipeline/`](ai-video/ad-video-pipeline/) | AI 广告片分段生成全链路 | 把 30–60 秒广告片拆成 3–6 次 10 秒生成：产品形态 / 角色 / 首帧 / 声线四类资产定案 → 逐段可整段粘贴的提示词 → 出片接片 → 可量化验收返修 | 1.0.0 | MIT |
 | [`wechat-tech-tutorial/`](wechat-tech-tutorial/) | 公众号技术教程写作 | 产出「手把手教你做 X」型微信公众号技术教程长文，第一人称叙述 + 五段式骨架 + 十条语言硬规则 + 发布前自检 | 1.0.0 | MIT |
-| [`ppt-model/agriculture-ppt/`](ppt-model/agriculture-ppt/) | 农业主题 PPT（乡村振兴创赛答辩） | 沿用绿金版式与 18 页逐页锁定，把智慧农业 / 农产品 / 乡村振兴演示直接做成品；含 3×6 总览对照与 14MB 离线演示 | 1.0.0 | MIT |
-| [`ppt-model/robotics-ppt/`](ppt-model/robotics-ppt/) | 蓝白金路演 PPT | 按《路演第十版》蓝白金风格产出带图、可编辑的 .pptx；每页至少一张实图 + 六种版式 + 脚本组装 | 1.0.0 | MIT |
+| [`ppt-model/agriculture-ppt/`](ppt-model/agriculture-ppt/) | 农业主题 PPT（乡村振兴创赛答辩） | 沿用绿金版式与 18 页逐页锁定，把智慧农业 / 农产品 / 乡村振兴演示直接做成品；含 3×6 总览对照与 14MB 离线演示 | 1.1.0 | MIT |
+| [`ppt-model/robotics-ppt/`](ppt-model/robotics-ppt/) | 蓝白金路演 PPT | 按《路演第十版》蓝白金风格产出带图、可编辑的 .pptx；每页至少一张实图 + 六种版式 + 脚本组装 | 2.1.0 | MIT |
+| [`ppt-model/heritage-ppt/`](ppt-model/heritage-ppt/) | 古建文博演示 | 暖金文化展陈风、可编辑的 PPT；古建数字化 / 非遗 / 文博展览 / 科研答辩，36 种图文及图表版式任选；附 PowerPoint 母版，不装技能也能改 | 未标注 | 见目录内 |
 
 ## Skill 包规范
 
@@ -129,6 +130,16 @@ AI Agent Skill 集合仓库。遵循 `SKILL.md` + 资源文件的标准结构，
 - 工程外壳：`manifest.json`、`agents/interface.yaml`、
   `evals/trigger_cases.json`（12 条路由用例，含 6 条近邻负例）
 
+## ppt-model/heritage-ppt
+
+一句话：制作或改写可编辑的暖金文化展陈风 PPT，适用于古建数字化保护、非遗传承、文博展览与科研答辩，按需组合 36 种图文及图表版式。
+
+- 技能本体在嵌套的 `heritage-ppt/heritage-ppt/`（直接含 `SKILL.md`），安装时取这一层；外层目录名与技能名重复，旧版压缩包可能整体多套一层
+- 核心逻辑在 `SKILL.md`（编辑流程、H01–H20 + L01–L16 版式索引、视觉规范）
+- `references/slots.md`：各版式的对象编号对照；`scripts/build.py`：JSON → `.pptx` 组装（Python 3.9+ / `lxml`）
+- `Cultural/`：可独立使用的 PowerPoint 母版（`Heritage.potx` / `Layouts.potx`）与预览图，**不装技能也能直接改**；配套 `空间构图.md` 为构图规范
+- 尚未按仓库工程契约补齐 `manifest.json` / `agents/interface.yaml` / `evals`，故版本与许可暂标「未标注 / 见目录内」
+
 ## ai-video/ad-video-pipeline
 
 一句话：把"一条 30–60 秒广告片"翻译成"3–6 次 10 秒的独立生成"，交付**能直接开跑的
@@ -167,14 +178,50 @@ AI Agent Skill 集合仓库。遵循 `SKILL.md` + 资源文件的标准结构，
 - 工程外壳：`manifest.json`、`agents/interface.yaml`、
   `evals/trigger_cases.json`（12 条路由用例，含 6 条近邻负例）
 
+## 下载
+
+仓库地址：`https://github.com/grape-dot/grape-to-skills`（主分支 `main`）。
+
+- **整仓下载**：仓库首页 **Code → Download ZIP**，或直接取
+  <https://github.com/grape-dot/grape-to-skills/archive/refs/heads/main.zip>，解压后所有 skill
+  都在 `grape-to-skills-main/` 下。
+- **只要一个 skill**：有 Git 的话用稀疏检出，例如只取蓝白金路演：
+  ```bash
+  git clone --depth 1 --filter=blob:none --sparse https://github.com/grape-dot/grape-to-skills.git
+  cd grape-to-skills
+  git sparse-checkout set ppt-model/robotics-ppt
+  ```
+  把路径换成对应目录即可。没有 Git 就整包下载后删掉不要的目录。
+
+安装时取**直接含 `SKILL.md` 的那一层目录**，连同 `references/`、`scripts/` 等子目录一起保留；
+安装后的目录名须与 `SKILL.md` 的 `name` 一致。旧版压缩包可能多套一层同名目录，需先去掉多余的一层。
+
+## 各 Agent 的用法
+
+**Codex（可导入 Skill）**：把 skill 目录复制到下列任一位置——当前项目
+`<项目根>/.agents/skills/<name>/`，或全局 `~/.agents/skills/<name>/`（Windows 为
+`%USERPROFILE%\.agents\skills\<name>\`）。新对话输入 `$` 选择技能，再说明主题与素材。
+没有列出时检查是否多套了一层目录并重启 Codex。也可不安装，直接在解压目录里让 Codex
+读取 `SKILL.md` 试做。详见 [Codex Skills 官方说明](https://developers.openai.com/codex/skills/)。
+
+**WorkBuddy（可导入 Skill）**：进入 **技能 → 添加技能 → 上传技能**，把单个 skill
+目录压成 ZIP 上传（保留 `SKILL.md` 和配套资源，不要传整个仓库或示例素材包），也可解压后
+放进 `~/.workbuddy/skills/`。在对话里点名技能并附材料。详见
+[WorkBuddy 技能市场指南](https://www.workbuddy.cn/docs/workbuddy/From-Beginner-to-Expert-Guide/Function-Description/Skills-Market)。
+
+**豆包（不导入 Skill，走「参考图 + 提示词」）**：把版式总览图与自己的素材一起上传，
+在对话里写明配色、版式和交付要求；若入口支持生成 PPT/文档就直接提出文件要求，
+否则先拿到逐页大纲，再交给 Codex 或 WorkBuddy 落成文件。
+
 ## 使用方式
 
-把某个 skill 目录整体复制到 Agent 的技能目录即可；Agent 会根据 `SKILL.md` 的
-description 自动匹配触发词（如「水墨国风海报」「分镜脚本」「米纸风 PPT」
-「分段生成提示词」「公众号技术教程」「农业创赛答辩 PPT」「蓝白金路演」）。
+已安装 Skill 的 Agent 会根据 `SKILL.md` 的 description 自动匹配触发词（如「水墨国风海报」
+「分镜脚本」「米纸风 PPT」「分段生成提示词」「公众号技术教程」「农业创赛答辩 PPT」
+「蓝白金路演」「古建文博演示」）。
 
 分类目录下的包需连同分类目录一起取，例如 `ai-video/ad-video-pipeline/` 复制到
 `~/.workbuddy/skills/ad-video-pipeline/`（安装后的目录名须与 `SKILL.md` 的 `name` 一致）。
+`heritage-ppt` 取嵌套层 `ppt-model/heritage-ppt/heritage-ppt/`。
 
 - `img-antiquity`、`storyboard-sheet-prompt` 为提示词工程型——**只产出提示词，
   不直接生成图片**，出图由当前环境的图像生成工具完成。
@@ -182,7 +229,7 @@ description 自动匹配触发词（如「水墨国风海报」「分镜脚本�
   不需要 Office、不需要构建工具，浏览器打开即可放映。
 - `ad-video-pipeline` 为流程资产型——**产出可直接开跑的素材集 + 逐段提示词**，
   视频与音频本身由外部视频模型生成。
-- `agriculture-ppt`、`robotics-ppt` 为模板资产型——**直接产出成品演示文件**
-  （前者为 HTML 或 PPTX，后者为可编辑 PPTX），按锁定版式落版后逐页核对交付。
+- `agriculture-ppt`、`robotics-ppt`、`heritage-ppt` 为模板资产型——**直接产出成品演示文件**
+  （agriculture 为 HTML 或 PPTX，后两者为可编辑 PPTX），按锁定版式落版后逐页核对交付。
 - `wechat-tech-tutorial` 为写作型——**直接产出可发布的 Markdown 长文**。
 
