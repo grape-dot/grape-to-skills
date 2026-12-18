@@ -1,0 +1,4 @@
+interface:
+  display_name: "蓝白金 · 木构空间汇报"
+  short_description: "复刻蓝白汇报版式，用轴测模型、弧幕和分层图片展示木构遗产"
+  default_prompt: "使用 $timber-depth-ppt 根据我的材料制作可编辑的蓝白空间汇报 PPT。"
