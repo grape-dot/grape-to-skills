@@ -14,17 +14,29 @@
 
 ## 下载
 
-**下载全部模板**　[下载 GitHub 主分支 ZIP](https://github.com/grape-dot/grape-to-skills/archive/refs/heads/main.zip)，解压后进入 `grape-to-skills-main/ppt-model/`。也可以在[仓库首页](https://github.com/grape-dot/grape-to-skills)选择 **Code → Download ZIP**。
+不用自己下载 ZIP 或跑命令。把下面对应的话复制给你在用的 Agent（WorkBuddy / Codex / 豆包等），它会从仓库取到当前工作区。
 
-**只取一套**　有 Git 的用户可以在终端运行以下命令。下载农业版时，把最后一行的 `robotics-ppt` 改为 `agriculture-ppt`。
+**蓝白金路演**
 
-```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/grape-dot/grape-to-skills.git
-cd grape-to-skills
-git sparse-checkout set ppt-model/robotics-ppt
-```
+> 仓库地址：https://github.com/grape-dot/grape-to-skills
+> 帮我下载 robotics-ppt skill，放到当前工作区，保留 SKILL.md 和 references/、scripts/ 等原有子目录。
 
-安装时选取**直接包含 `SKILL.md` 的文件夹**，连同 `references/`、`scripts/` 等现有子目录一起保留。旧版压缩包可能多套一层同名目录。机器人版仅提供代码和版式规则，请自行准备项目素材。
+**绿金农业**
+
+> 仓库地址：https://github.com/grape-dot/grape-to-skills
+> 帮我下载 agriculture-ppt skill，放到当前工作区，保留 SKILL.md 和 references/ 等原有子目录。
+
+**数字古建**（PowerPoint 模板，不需要装技能）
+
+> 仓库地址：https://github.com/grape-dot/grape-to-skills
+> 帮我下载 heritage-ppt 模板，放到当前工作区，保留 Cultural/ 里的 Heritage.potx、Layouts.potx 和 heritage-ppt/ 里的 SKILL.md。
+
+一次全取：
+
+> 仓库地址：https://github.com/grape-dot/grape-to-skills
+> 帮我下载 ppt-model 下全部 skill 和模板（robotics-ppt、agriculture-ppt、heritage-ppt），各自放在原目录，保留所有子目录。
+
+取回后，取**直接包含 `SKILL.md` 的那一层**安装（heritage-ppt 在 `heritage-ppt/heritage-ppt/`，多嵌套一层）；机器人版只给代码和版式规则，素材请自备。装成可反复使用的技能见下面 Codex / WorkBuddy 两节。
 
 ## Codex
 
