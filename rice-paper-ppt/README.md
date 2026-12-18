@@ -60,6 +60,74 @@ serif display type, projection-scaled typography, a writing-style spec, and a Pl
 
 ## 图片墙四十式 / Wall patterns
 
+每行四式，按编号从左到右排列。点击缩略图查看 1280×720 原图，点击下方选型表中的名称查看 HTML 源码。
+
+<table>
+  <tr>
+    <td width="25%" valign="top"><strong>01 齐边错落式</strong><br><a href="examples/wall-stagger.jpg"><img src="examples/wall-stagger.jpg" width="100%" alt="01 齐边错落式：四张照片卡等权并排，偶数张下移 66px 形成错落" /></a></td>
+    <td width="25%" valign="top"><strong>02 波浪贯通式</strong><br><a href="examples/wall-wave.jpg"><img src="examples/wall-wave.jpg" width="100%" alt="02 波浪贯通式：四张等宽通栏，上下缘一条连续大 S，只起伏一次" /></a></td>
+    <td width="25%" valign="top"><strong>03 纵深渐进式</strong><br><a href="examples/wall-depth.jpg"><img src="examples/wall-depth.jpg" width="100%" alt="03 纵深渐进式：八格沿垂直轴透视旋转，右缘出血贴边、近大远小" /></a></td>
+    <td width="25%" valign="top"><strong>04 不对称叶片式</strong><br><a href="examples/wall-fan.jpg"><img src="examples/wall-fan.jpg" width="100%" alt="04 不对称叶片式：一条遮罩裁出左厚中薄右回升的连续轮廓" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>05 螺旋长卷式</strong><br><a href="examples/wall-coil.jpg"><img src="examples/wall-coil.jpg" width="100%" alt="05 螺旋长卷式整页通栏：文字用与其他十式同一套规格，右半一条盘绕的图墙 637×720 三边出血，逐段投影、交替受光" /></a></td>
+    <td width="25%" valign="top"><strong>06 半圆扇面式</strong><br><a href="examples/wall-sec.jpg"><img src="examples/wall-sec.jpg" width="100%" alt="06 半圆扇面式：四片从同一圆心拉出的扇形，扇骨即放射接缝，标题贴条落在内弧下的空档" /></a></td>
+    <td width="25%" valign="top"><strong>07 弧形切幅式</strong><br><a href="examples/wall-crest.jpg"><img src="examples/wall-crest.jpg" width="100%" alt="07 弧形切幅式：只弯上缘，左低右高单向抬起，下缘齐平贴内容区底" /></a></td>
+    <td width="25%" valign="top"><strong>08 矩阵网格式</strong><br><a href="examples/wall-grid.jpg"><img src="examples/wall-grid.jpg" width="100%" alt="08 矩阵网格式：5×3 十五格卷成一段圆柱面，中列正对观众、越往外越窄越暗" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>09 折页长卷式</strong><br><a href="examples/wall-fold.jpg"><img src="examples/wall-fold.jpg" width="100%" alt="09 折页长卷式：四片等宽梯形折成之字形折屏，接缝处上下边严丝合缝" /></a></td>
+    <td width="25%" valign="top"><strong>10 弧幕连屏式</strong><br><a href="examples/wall-arc.jpg"><img src="examples/wall-arc.jpg" width="100%" alt="10 弧幕连屏式：四张竖幅沿外弧排列，端片放大、中段收进" /></a></td>
+    <td width="25%" valign="top"><strong>11 弧幕连屏式（内弧）</strong><br><a href="examples/wall-arc-inner.jpg"><img src="examples/wall-arc-inner.jpg" width="100%" alt="11 弧幕连屏式（内弧）：弧向反转，中段鼓起、两端收进" /></a></td>
+    <td width="25%" valign="top"><strong>12 峰谷天际线式</strong><br><a href="examples/wall-sky.jpg"><img src="examples/wall-sky.jpg" width="100%" alt="12 峰谷天际线式：九扇底边对齐，端塔 300 向中递减成谷，正中主塔满高 380 压暗做全页锚点" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>13 四季弧线式</strong><br><a href="examples/wall-tarc.jpg"><img src="examples/wall-tarc.jpg" width="100%" alt="13 四季弧线式：整页通栏贴边——顶边连续上拱贝塞尔弧（左沉→弧顶偏右→右端微落），底边反向缓抬，四栏左薄右厚（远小近大），金色节点落在弧线上即时间轴刻度" /></a></td>
+    <td width="25%" valign="top"><strong>14 弧形内凹式</strong><br><a href="examples/wall-conc.jpg"><img src="examples/wall-conc.jpg" width="100%" alt="14 弧形内凹式：三向出血——上缘一条从两侧向中间下沉的内凹弧，下缘平直铺满页底、左右贴住纸边，三栏等宽白缝随弧线贯通" /></a></td>
+    <td width="25%" valign="top"><strong>15 斜切折页式</strong><br><a href="examples/wall-tilt.jpg"><img src="examples/wall-tilt.jpg" width="100%" alt="15 斜切折页式：六扇竖幅顶边对齐，底边两段斜切向中央折脊逐级收拢，折脊下方漏斗托图注" /></a></td>
+    <td width="25%" valign="top"><strong>16 双层弧带式</strong><br><a href="examples/wall-duet.jpg"><img src="examples/wall-duet.jpg" width="100%" alt="16 双层弧带式：四栏要点下方，两排图片沿不同弧线起伏，拼成一条宽带。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>17 环幕中轴式</strong><br><a href="examples/wall-arena.jpg"><img src="examples/wall-arena.jpg" width="100%" alt="17 环幕中轴式：两侧各三行三列向内收拢，中间留出主题栏，底弧承接结论。" /></a></td>
+    <td width="25%" valign="top"><strong>18 透视胶片式</strong><br><a href="examples/wall-film.jpg"><img src="examples/wall-film.jpg" width="100%" alt="18 透视胶片式：五栏摘要下方，胶片沿弧线伸向右侧，画格和齿孔同步缩小。" /></a></td>
+    <td width="25%" valign="top"><strong>19 扇环横带式</strong><br><a href="examples/wall-dial.jpg"><img src="examples/wall-dial.jpg" width="100%" alt="19 扇环横带式：左侧四片扇环在右下方开口，横题带接出五幅并排小图。" /></a></td>
+    <td width="25%" valign="top"><strong>20 旋叶双栏式</strong><br><a href="examples/wall-rotor.jpg"><img src="examples/wall-rotor.jpg" width="100%" alt="20 旋叶双栏式：旋心偏右下，三组图文旋叶由左上向右逐级缩小，左右两栏各列三项说明。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>21 折脊时序式</strong><br><a href="examples/wall-timeline.jpg"><img src="examples/wall-timeline.jpg" width="100%" alt="21 折脊时序式：三幅竖排图片沿折脊接入时间表，右侧依次排四项、三项和两项。" /></a></td>
+    <td width="25%" valign="top"><strong>22 斜架展片式</strong><br><a href="examples/wall-easel.jpg"><img src="examples/wall-easel.jpg" width="100%" alt="22 斜架展片式：六幅图片并排立在斜架上，左端露出三角支脚，右端逐渐收窄。" /></a></td>
+    <td width="25%" valign="top"><strong>23 回环飘带式</strong><br><a href="examples/wall-loop.jpg"><img src="examples/wall-loop.jpg" width="100%" alt="23 回环飘带式：五段波形图带在中央翻折，露出背面和被遮住的第六幅图。" /></a></td>
+    <td width="25%" valign="top"><strong>24 五联弧窗式</strong><br><a href="examples/wall-windows.jpg"><img src="examples/wall-windows.jpg" width="100%" alt="24 五联弧窗式：上下两条弧线夹出五扇画窗，每扇下缘留一个短标题。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>25 撕纸夹景式</strong><br><a href="examples/wall-torn.jpg"><img src="examples/wall-torn.jpg" width="100%" alt="25 撕纸夹景式：左右各叠三幅图，两道斜向撕边围出中央纸面，容纳四项说明。" /></a></td>
+    <td width="25%" valign="top"><strong>26 卷轴节点式</strong><br><a href="examples/wall-scroll.jpg"><img src="examples/wall-scroll.jpg" width="100%" alt="26 卷轴节点式：四幅图沿卷轴展开，上缘起伏，下缘四个节点分别引出阶段说明。" /></a></td>
+    <td width="25%" valign="top"><strong>27 穿环箭头式</strong><br><a href="examples/wall-target.jpg"><img src="examples/wall-target.jpg" width="100%" alt="27 穿环箭头式：四幅扇形图围成圆环，水平箭头穿过环心，四角分列过程说明。" /></a></td>
+    <td width="25%" valign="top"><strong>28 斜窗弧桥式</strong><br><a href="examples/wall-bridge.jpg"><img src="examples/wall-bridge.jpg" width="100%" alt="28 斜窗弧桥式：五扇斜窗沿双弧上扬，中段收窄，右下方留出两组数字和四个标签。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>29 侧栏透视墙式</strong><br><a href="examples/wall-gallery.jpg"><img src="examples/wall-gallery.jpg" width="100%" alt="29 侧栏透视墙式：左侧叠放说明页，右侧两行四列画格向右逐渐放大，底边带倒影。" /></a></td>
+    <td width="25%" valign="top"><strong>30 滴叶环簇式</strong><br><a href="examples/wall-drops.jpg"><img src="examples/wall-drops.jpg" width="100%" alt="30 滴叶环簇式：八片大小不同的水滴形小图环绕主图，左侧三段文字逐项解读。" /></a></td>
+    <td width="25%" valign="top"><strong>31 经纬弧幕式</strong><br><a href="examples/wall-globe.jpg"><img src="examples/wall-globe.jpg" width="100%" alt="31 经纬弧幕式：单幅全景沿上缘下凹，弧形经纬线向远处收拢，中央留出三项数据。" /></a></td>
+    <td width="25%" valign="top"><strong>32 时轴地台式</strong><br><a href="examples/wall-plaza.jpg"><img src="examples/wall-plaza.jpg" width="100%" alt="32 时轴地台式：五个节点沿时间轴上下交错，下方四排画格向前逐排放大。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>33 撕边年表式</strong><br><a href="examples/wall-ridge.jpg"><img src="examples/wall-ridge.jpg" width="100%" alt="33 撕边年表式：六个节点分列时间轴两侧，底部全景沿不规则撕纸边露出。" /></a></td>
+    <td width="25%" valign="top"><strong>34 胶片展台式</strong><br><a href="examples/wall-podium.jpg"><img src="examples/wall-podium.jpg" width="100%" alt="34 胶片展台式：弯曲的胶片从双幅立画背后穿过，圆台正面承接主题。" /></a></td>
+    <td width="25%" valign="top"><strong>35 斜立胶卷式</strong><br><a href="examples/wall-reel.jpg"><img src="examples/wall-reel.jpg" width="100%" alt="35 斜立胶卷式：四格胶卷斜贯整页右侧，上下出血，左侧留出正文和三个季节标签。" /></a></td>
+    <td width="25%" valign="top"><strong>36 内收四联式</strong><br><a href="examples/wall-cinema.jpg"><img src="examples/wall-cinema.jpg" width="100%" alt="36 内收四联式：四格胶片上下对称内收，两端高、中间低，齿孔沿双弧排列。" /></a></td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top"><strong>37 远近八格式</strong><br><a href="examples/wall-vanish.jpg"><img src="examples/wall-vanish.jpg" width="100%" alt="37 远近八格式：八格胶片从左侧近景急剧收窄，越过转弯处后向右舒展。" /></a></td>
+    <td width="25%" valign="top"><strong>38 双轨夹题式</strong><br><a href="examples/wall-rails.jpg"><img src="examples/wall-rails.jpg" width="100%" alt="38 双轨夹题式：上下两条五格胶片平行排列，中间留出通栏标题与解读。" /></a></td>
+    <td width="25%" valign="top"><strong>39 斜叠双轨式</strong><br><a href="examples/wall-splice.jpg"><img src="examples/wall-splice.jpg" width="100%" alt="39 斜叠双轨式：上排五格胶片向右抬起，下排五格水平压住交叠处。" /></a></td>
+    <td width="25%" valign="top"><strong>40 回卷长片式</strong><br><a href="examples/wall-curl.jpg"><img src="examples/wall-curl.jpg" width="100%" alt="40 回卷长片式：胶片从右上向左回卷，绕过折返点后向右下展开，近景遮住远景。" /></a></td>
+  </tr>
+</table>
+
+<details>
+<summary>查看前 12 式的构图、裁切与螺旋长卷尺寸说明</summary>
+
 一组同题材图并置时，先定几何母题、再抬起整组。1–4 式共用一套做法：容器一条 `clip-path`
 （或一个 `perspective`）决定外轮廓，墙内等宽、2–3px 暖白缝，投影沿轮廓落下。
 5 式换几何语言：一条内联 SVG 里七块各裁各形、各填各图，白缝靠同一批 path 再描一遍。
@@ -69,27 +137,8 @@ serif display type, projection-scaled typography, a writing-style spec, and a Pl
 12 又回到平面：九扇竖幅底边对齐排成一行，高度对称起伏成峰谷，戏剧性全在高差与
 正中那扇深色主塔上——主塔是全页唯一的深色块，也是视线落点。
 
-下面 40 张均为 1280×720 整页实拍。16–40 式加入图文组合，沿用六幅画作，图数按画格计算。
-28–33 式涵盖斜窗、透视墙、水滴图簇与全景年表，34–40 式展示七种胶片排法。
-每张预览对应同名 HTML，具体路径见[图文组合选型表](references/page-patterns.md#图文组合-16-40)。
 1–4 式用同一组四张约 3:2 的横构图素材（`examples/img/vg1–vg4.jpg`），
 所以裁切差异可以直接对比。
-
-**01 齐边错落式** — 多张图片独立排列，通过上下错位形成节奏感。
-
-<p align="center"><img src="examples/wall-stagger.jpg" width="760" alt="01 齐边错落式：四张照片卡等权并排，偶数张下移 66px 形成错落" /></p>
-
-**02 波浪贯通式** — 多张图片沿连续波浪曲线拼接，形成整体画面。
-
-<p align="center"><img src="examples/wall-wave.jpg" width="760" alt="02 波浪贯通式：四张等宽通栏，上下缘一条连续大 S，只起伏一次" /></p>
-
-**03 纵深渐进式** — 图片按纵向层次递进排列，营造空间纵深感。
-
-<p align="center"><img src="examples/wall-depth.jpg" width="760" alt="03 纵深渐进式：八格沿垂直轴透视旋转，右缘出血贴边、近大远小" /></p>
-
-**04 不对称叶片式** — 图片以不对称弧形边缘连接，形成叶片般的视觉效果。
-
-<p align="center"><img src="examples/wall-fan.jpg" width="760" alt="04 不对称叶片式：一条遮罩裁出左厚中薄右回升的连续轮廓" /></p>
 
 同一组素材在 1–4 式下的裁切差异一眼可见：3 的格子最接近原比例、几乎不裁，
 1 保留 67%，2 / 4 的竖格只留 57%。
@@ -102,194 +151,54 @@ serif display type, projection-scaled typography, a writing-style spec, and a Pl
   15px 栏目名 + 40px 标题 + 导语 + 图注 + 页脚。缝 6（显约 10px）。
 - **内容页**：塔 430×485 收在右列、顶对齐不铺满；左列导语 + 标题 + 两段正文 + 图注。缝 2.2。
 
-**05 螺旋长卷式** — 图片沿 S 形曲线连续展开，形成叙事性长卷（示例为整页通栏落位）。
+</details>
 
-<p align="center">
-  <img src="examples/wall-coil.jpg" width="900" alt="05 螺旋长卷式整页通栏：文字用与其他十式同一套规格，右半一条盘绕的图墙 637×720 三边出血，逐段投影、交替受光" />
-</p>
+### 版式选型表
 
-**06 半圆扇面式** — 多张图片围绕半圆展开，呈扇形放射状布局。
-
-<p align="center"><img src="examples/wall-sec.jpg" width="760" alt="06 半圆扇面式：四片从同一圆心拉出的扇形，扇骨即放射接缝，标题贴条落在内弧下的空档" /></p>
-
-**07 弧形切幅式** — 通过弧形裁切形成横向视觉延伸，突出图片主体。
-
-<p align="center"><img src="examples/wall-crest.jpg" width="760" alt="07 弧形切幅式：只弯上缘，左低右高单向抬起，下缘齐平贴内容区底" /></p>
-
-**08 矩阵网格式** — 多张图片按照规则网格排列，整面卷成圆柱，强调整体性与秩序感。
-
-<p align="center"><img src="examples/wall-grid.jpg" width="760" alt="08 矩阵网格式：5×3 十五格卷成一段圆柱面，中列正对观众、越往外越窄越暗" /></p>
-
-**09 折页长卷式** — 图片以连续折页方式展开，形成空间层次与立体感。
-
-<p align="center"><img src="examples/wall-fold.jpg" width="760" alt="09 折页长卷式：四片等宽梯形折成之字形折屏，接缝处上下边严丝合缝" /></p>
-
-**10 弧幕连屏式** — 多张竖幅图片沿弧线连续排列，形成环幕视觉效果。
-
-<p align="center"><img src="examples/wall-arc.jpg" width="760" alt="10 弧幕连屏式：四张竖幅沿外弧排列，端片放大、中段收进" /></p>
-
-**11 弧幕连屏式（内弧）** — 同一组图反向弯曲，中段鼓起、两端收进，视线被压回画面中央。
-
-<p align="center"><img src="examples/wall-arc-inner.jpg" width="760" alt="11 弧幕连屏式（内弧）：弧向反转，中段鼓起、两端收进" /></p>
-
-**12 峰谷天际线式** — 多张竖幅底边对齐排成一行，高度对称起伏成峰谷，正中一扇深色主塔拔起压轴。
-
-<p align="center"><img src="examples/wall-sky.jpg" width="760" alt="12 峰谷天际线式：九扇底边对齐，端塔 300 向中递减成谷，正中主塔满高 380 压暗做全页锚点" /></p>
-
-**13 四季弧线式** — 图片沿弧形时间轴排列，适合表达季节、时间与变化。
-
-<p align="center"><img src="examples/wall-tarc.jpg" width="760" alt="13 四季弧线式：整页通栏贴边——顶边连续上拱贝塞尔弧（左沉→弧顶偏右→右端微落），底边反向缓抬，四栏左薄右厚（远小近大），金色节点落在弧线上即时间轴刻度" /></p>
-
-**14 弧形内凹式** — 图片顶部形成内凹弧线，底部铺满页底、左右贴边，整体呈现中间收拢、两侧舒展的视觉效果，搭配多图分栏，营造柔和的空间层次。
-
-<p align="center"><img src="examples/wall-conc.jpg" width="760" alt="14 弧形内凹式：三向出血——上缘一条从两侧向中间下沉的内凹弧，下缘平直铺满页底、左右贴住纸边，三栏等宽白缝随弧线贯通" /></p>
-
-**15 斜切折页式** — 左侧倾斜切口形成不规则几何形状，六张图片组成连续的立体折页，呈现从单一形态向完整画面展开的视觉效果。
-
-<p align="center"><img src="examples/wall-tilt.jpg" width="760" alt="15 斜切折页式：六扇竖幅顶边对齐，底边两段斜切向中央折脊逐级收拢，折脊下方漏斗托图注" /></p>
-
-**16 双层弧带式** — 四栏要点下方，两排图片沿不同弧线起伏，拼成一条宽带。
-
-<p align="center"><img src="examples/wall-duet.jpg" width="760" alt="16 双层弧带式：四栏要点下方，两排图片沿不同弧线起伏，拼成一条宽带。" /></p>
-
-**17 环幕中轴式** — 两侧各三行三列向内收拢，中间留出主题栏，底弧承接结论。
-
-<p align="center"><img src="examples/wall-arena.jpg" width="760" alt="17 环幕中轴式：两侧各三行三列向内收拢，中间留出主题栏，底弧承接结论。" /></p>
-
-**18 透视胶片式** — 五栏摘要下方，胶片沿弧线伸向右侧，画格和齿孔同步缩小。
-
-<p align="center"><img src="examples/wall-film.jpg" width="760" alt="18 透视胶片式：五栏摘要下方，胶片沿弧线伸向右侧，画格和齿孔同步缩小。" /></p>
-
-**19 扇环横带式** — 左侧四片扇环在右下方开口，横题带接出五幅并排小图。
-
-<p align="center"><img src="examples/wall-dial.jpg" width="760" alt="19 扇环横带式：左侧四片扇环在右下方开口，横题带接出五幅并排小图。" /></p>
-
-**20 旋叶双栏式** — 旋心偏右下，三组图文旋叶由左上向右逐级缩小，左右两栏各列三项说明。
-
-<p align="center"><img src="examples/wall-rotor.jpg" width="760" alt="20 旋叶双栏式：旋心偏右下，三组图文旋叶由左上向右逐级缩小，左右两栏各列三项说明。" /></p>
-
-**21 折脊时序式** — 三幅竖排图片沿折脊接入时间表，右侧依次排四项、三项和两项。
-
-<p align="center"><img src="examples/wall-timeline.jpg" width="760" alt="21 折脊时序式：三幅竖排图片沿折脊接入时间表，右侧依次排四项、三项和两项。" /></p>
-
-**22 斜架展片式** — 六幅图片并排立在斜架上，左端露出三角支脚，右端逐渐收窄。
-
-<p align="center"><img src="examples/wall-easel.jpg" width="760" alt="22 斜架展片式：六幅图片并排立在斜架上，左端露出三角支脚，右端逐渐收窄。" /></p>
-
-**23 回环飘带式** — 五段波形图带在中央翻折，露出背面和被遮住的第六幅图。
-
-<p align="center"><img src="examples/wall-loop.jpg" width="760" alt="23 回环飘带式：五段波形图带在中央翻折，露出背面和被遮住的第六幅图。" /></p>
-
-**24 五联弧窗式** — 上下两条弧线夹出五扇画窗，每扇下缘留一个短标题。
-
-<p align="center"><img src="examples/wall-windows.jpg" width="760" alt="24 五联弧窗式：上下两条弧线夹出五扇画窗，每扇下缘留一个短标题。" /></p>
-
-**25 撕纸夹景式** — 左右各叠三幅图，两道斜向撕边围出中央纸面，容纳四项说明。
-
-<p align="center"><img src="examples/wall-torn.jpg" width="760" alt="25 撕纸夹景式：左右各叠三幅图，两道斜向撕边围出中央纸面，容纳四项说明。" /></p>
-
-**26 卷轴节点式** — 四幅图沿卷轴展开，上缘起伏，下缘四个节点分别引出阶段说明。
-
-<p align="center"><img src="examples/wall-scroll.jpg" width="760" alt="26 卷轴节点式：四幅图沿卷轴展开，上缘起伏，下缘四个节点分别引出阶段说明。" /></p>
-
-**27 穿环箭头式** — 四幅扇形图围成圆环，水平箭头穿过环心，四角分列过程说明。
-
-<p align="center"><img src="examples/wall-target.jpg" width="760" alt="27 穿环箭头式：四幅扇形图围成圆环，水平箭头穿过环心，四角分列过程说明。" /></p>
-
-**28 斜窗弧桥式** — 五扇斜窗沿双弧上扬，中段收窄，右下方留出两组数字和四个标签。
-
-<p align="center"><img src="examples/wall-bridge.jpg" width="760" alt="28 斜窗弧桥式：五扇斜窗沿双弧上扬，中段收窄，右下方留出两组数字和四个标签。" /></p>
-
-**29 侧栏透视墙式** — 左侧叠放说明页，右侧两行四列画格向右逐渐放大，底边带倒影。
-
-<p align="center"><img src="examples/wall-gallery.jpg" width="760" alt="29 侧栏透视墙式：左侧叠放说明页，右侧两行四列画格向右逐渐放大，底边带倒影。" /></p>
-
-**30 滴叶环簇式** — 八片大小不同的水滴形小图环绕主图，左侧三段文字逐项解读。
-
-<p align="center"><img src="examples/wall-drops.jpg" width="760" alt="30 滴叶环簇式：八片大小不同的水滴形小图环绕主图，左侧三段文字逐项解读。" /></p>
-
-**31 经纬弧幕式** — 单幅全景沿上缘下凹，弧形经纬线向远处收拢，中央留出三项数据。
-
-<p align="center"><img src="examples/wall-globe.jpg" width="760" alt="31 经纬弧幕式：单幅全景沿上缘下凹，弧形经纬线向远处收拢，中央留出三项数据。" /></p>
-
-**32 时轴地台式** — 五个节点沿时间轴上下交错，下方四排画格向前逐排放大。
-
-<p align="center"><img src="examples/wall-plaza.jpg" width="760" alt="32 时轴地台式：五个节点沿时间轴上下交错，下方四排画格向前逐排放大。" /></p>
-
-**33 撕边年表式** — 六个节点分列时间轴两侧，底部全景沿不规则撕纸边露出。
-
-<p align="center"><img src="examples/wall-ridge.jpg" width="760" alt="33 撕边年表式：六个节点分列时间轴两侧，底部全景沿不规则撕纸边露出。" /></p>
-
-**34 胶片展台式** — 弯曲的胶片从双幅立画背后穿过，圆台正面承接主题。
-
-<p align="center"><img src="examples/wall-podium.jpg" width="760" alt="34 胶片展台式：弯曲的胶片从双幅立画背后穿过，圆台正面承接主题。" /></p>
-
-**35 斜立胶卷式** — 四格竖胶卷斜贯右侧，首尾出血，左侧留出正文和三项数字。
-
-<p align="center"><img src="examples/wall-reel.jpg" width="760" alt="35 斜立胶卷式：四格竖胶卷斜贯右侧，首尾出血，左侧留出正文和三项数字。" /></p>
-
-**36 内收四联式** — 四格胶片上下对称内收，两端高、中间低，齿孔沿双弧排列。
-
-<p align="center"><img src="examples/wall-cinema.jpg" width="760" alt="36 内收四联式：四格胶片上下对称内收，两端高、中间低，齿孔沿双弧排列。" /></p>
-
-**37 远近八格式** — 八格胶片从左侧近景急剧收窄，越过转弯处后向右舒展。
-
-<p align="center"><img src="examples/wall-vanish.jpg" width="760" alt="37 远近八格式：八格胶片从左侧近景急剧收窄，越过转弯处后向右舒展。" /></p>
-
-**38 双轨夹题式** — 上下两条五格胶片平行排列，中间留出通栏标题与解读。
-
-<p align="center"><img src="examples/wall-rails.jpg" width="760" alt="38 双轨夹题式：上下两条五格胶片平行排列，中间留出通栏标题与解读。" /></p>
-
-**39 斜叠双轨式** — 上排五格胶片向右抬起，下排五格水平压住交叠处。
-
-<p align="center"><img src="examples/wall-splice.jpg" width="760" alt="39 斜叠双轨式：上排五格胶片向右抬起，下排五格水平压住交叠处。" /></p>
-
-**40 回卷长片式** — 胶片从右上向左回卷，绕过折返点后向右下展开，近景遮住远景。
-
-<p align="center"><img src="examples/wall-curl.jpg" width="760" alt="40 回卷长片式：胶片从右上向左回卷，绕过折返点后向右下展开，近景遮住远景。" /></p>
+图数按画格计算，同一幅画可在多格中出现。第 16–40 式的换图与排版说明见[图文组合选型表](references/page-patterns.md#图文组合-16-40)。
 
 | 式 | 形态 | 用于 | 图数 | 单格 | 横构图保留宽度 |
 |---|---|---|---|---|---|
-| **01 齐边错落式** | 多张独立排列，靠上下错位形成节奏 | 并列、等权、可比较 | 4–5 | 283×300 照片卡 | 67% |
-| **02 波浪贯通式** | 沿连续波浪曲线拼接，形成整体画面 | 连续、推移、无断点 | 4 | 320×400，通栏大 S | 57% |
-| **03 纵深渐进式** | 按纵向层次递进排列，营造空间纵深 | 层进、体系、过程归档 | 8 | 275×210，`rotateY(-25deg)` | 几乎不裁 |
-| **04 不对称叶片式** | 以不对称弧形边缘连接，形成叶片效果 | 收束、汇总、收尾 | 4–5 | 318×420，一条遮罩 | 57% |
-| **05 螺旋长卷式** | 七块沿一条带子盘绕，有起点与终点 | 行进、绕行 | 7 块（5–7 张图） | 最大 241×146、最小 87×53 | 竖格同 4，但最深的块只有 164 |
-| **06 半圆扇面式** | 四片围绕半圆放射展开，扇骨即接缝 | 聚拢、围绕一个中心 | 4 | 扇片 320×449（径向厚 290） | ≈68%（扇片中段取景） |
-| **07 弧形切幅式** | 只弯上缘，左低右高单向抬起 | 延伸、推移、地平线 | 4 | 竖片 320×440 | ≈48% |
-| **08 矩阵网格式** | 5×3 十五格卷成一段圆柱面 | 秩序、整体、矩阵 | 15（5×3） | 202×132，居中 | 几乎不裁（格 3:2） |
-| **09 折页长卷式** | 四片等宽梯形折成之字折屏 | 层次、展开、折页 | 4 | ≈348×404（等宽） | 51% |
-| **10 弧幕连屏式** | 竖幅沿外弧连续排列，端片放大 | 环幕、连续、包围 | 4–5 | ≈320×404 | 51% |
-| **11 弧幕连屏式（内弧）** | 同 10，弧向反转、中段鼓起 | 聚焦、收拢 | 4 | 同 10 | 51% |
-| **12 峰谷天际线式** | 九扇底边对齐，高度对称起伏，主塔压暗压轴 | 压轴、锚点、收束 | 9（7–9） | 端塔 300 → 谷 158–198，主塔满高 380 | 几乎不裁（竖幅 1:1.4–2.7） |
-| **13 四季弧线式** | 整页通栏贴边，整面贝塞尔弧：顶边连续上拱左低右高、底边反向缓抬，四栏左薄右厚（远小近大） | 时间、季节、行进 | 4 | ≈314×181–368（左薄右厚） | 裁切多（左右端各按弧收） |
-| **14 弧形内凹式** | 三向出血：上缘内凹弧两侧舒展，下缘平直铺满页底、左右贴边 | 柔和收放、层次、分栏 | 3（3–5 栏） | ≈421×430（端栏）/≈421×330（中栏） | 端栏几乎不裁，中栏顶部收约两成 |
-| **15 斜切折页式** | 六扇竖幅顶边对齐，底边两段斜切向中央折脊收拢，中脊下漏斗托图注 | 展开、收拢、聚焦 | 6 | ≈185×310（六扇等宽，中脊 30px） | 竖幅优先（横图裁切约五成） |
-| **16 双层弧带式** | 四栏要点下方，两排图片沿不同弧线起伏，拼成一条宽带。 | 指标对照 | 12 | 198×90–130 | 保留大部分 |
-| **17 环幕中轴式** | 两侧各三行三列向内收拢，中间留出主题栏，底弧承接结论。 | 核心主张 | 18 | 140×100–140 | 略裁两侧 |
-| **18 透视胶片式** | 五栏摘要下方，胶片沿弧线伸向右侧，画格和齿孔同步缩小。 | 年度回顾 | 9 | 约130×80–150 | 近端裁两侧 |
-| **19 扇环横带式** | 左侧四片扇环在右下方开口，横题带接出五幅并排小图。 | 分组展示 | 9 | 外径386、横格196×114 | 扇片取中景 |
-| **20 旋叶双栏式** | 旋心偏右下，三组图文旋叶由左上向右逐级缩小，左右两栏各列三项说明。 | 三项策略 | 3 | 近景 260×270，远景 156×130 | 主体居中 |
-| **21 折脊时序式** | 三幅竖排图片沿折脊接入时间表，右侧依次排四项、三项和两项。 | 阶段对比 | 3 | 220×132 | 略裁上下 |
-| **22 斜架展片式** | 六幅图片并排立在斜架上，左端露出三角支脚，右端逐渐收窄。 | 作品陈列 | 6 | 约175×135–200 | 裁两侧 |
-| **23 回环飘带式** | 五段波形图带在中央翻折，露出背面和被遮住的第六幅图。 | 连续叙事 | 6 | 约235×170 | 中段遮挡 |
-| **24 五联弧窗式** | 上下两条弧线夹出五扇画窗，每扇下缘留一个短标题。 | 五个章节 | 5 | 约236×230–350 | 裁两侧 |
-| **25 撕纸夹景式** | 左右各叠三幅图，两道斜向撕边围出中央纸面，容纳四项说明。 | 职责分解 | 6 | 约330×170 | 内侧斜裁 |
-| **26 卷轴节点式** | 四幅图沿卷轴展开，上缘起伏，下缘四个节点分别引出阶段说明。 | 项目历程 | 4 | 约285×140–300 | 上缘裁切 |
-| **27 穿环箭头式** | 四幅扇形图围成圆环，水平箭头穿过环心，四角分列过程说明。 | 案例复盘 | 4 | 外径458、内径226 | 扇片取中景 |
-| **28 斜窗弧桥式** | 五扇斜窗沿双弧上扬，中段收窄，右下方留出两组数字和四个标签。 | 关键指标 | 5 | 宽约238，中段高140 | 斜边避开主体 |
-| **29 侧栏透视墙式** | 左侧叠放说明页，右侧两行四列画格向右逐渐放大，底边带倒影。 | 分组对照 | 8 | 宽150–210 | 略裁两侧 |
-| **30 滴叶环簇式** | 八片大小不同的水滴形小图环绕主图，左侧三段文字逐项解读。 | 主次关系 | 9 | 主图280×280 | 主体居中 |
-| **31 经纬弧幕式** | 单幅全景沿上缘下凹，弧形经纬线向远处收拢，中央留出三项数据。 | 全景概览 | 1 | 通宽1188 | 上下裁切 |
-| **32 时轴地台式** | 五个节点沿时间轴上下交错，下方四排画格向前逐排放大。 | 历程总览 | 20 | 每排5格，高52–115 | 横幅优先 |
-| **33 撕边年表式** | 六个节点分列时间轴两侧，底部全景沿不规则撕纸边露出。 | 阶段回顾 | 1 | 通宽1188 | 主体放在下半部 |
-| **34 胶片展台式** | 弯曲的胶片从双幅立画背后穿过，圆台正面承接主题。 | 重点作品 | 8 | 立画宽190–225 | 立画裁两侧 |
-| **35 斜立胶卷式** | 四格竖胶卷斜贯右侧，首尾出血，左侧留出正文和三项数字。 | 系列作品 | 4 | 约420×153 | 首尾局部露出 |
-| **36 内收四联式** | 四格胶片上下对称内收，两端高、中间低，齿孔沿双弧排列。 | 横向并置 | 4 | 宽297，高185–290 | 中间裁上下 |
-| **37 远近八格式** | 八格胶片从左侧近景急剧收窄，越过转弯处后向右舒展。 | 空间纵深 | 8 | 宽34–510 | 窄格仅放色块 |
-| **38 双轨夹题式** | 上下两条五格胶片平行排列，中间留出通栏标题与解读。 | 两组对比 | 10 | 约216×119 | 略裁上下 |
-| **39 斜叠双轨式** | 上排五格胶片向右抬起，下排五格水平压住交叠处。 | 两组变化 | 10 | 约220×130 | 左上格下缘遮挡 |
-| **40 回卷长片式** | 胶片从右上向左回卷，绕过折返点后向右下展开，近景遮住远景。 | 连续叙事 | 14 | 双排各6格、另2幅小图 | 转折处裁两侧 |
+| **[01 齐边错落式](examples/wall-stagger.html)** | 多张独立排列，靠上下错位形成节奏 | 并列、等权、可比较 | 4–5 | 283×300 照片卡 | 67% |
+| **[02 波浪贯通式](examples/wall-wave.html)** | 沿连续波浪曲线拼接，形成整体画面 | 连续、推移、无断点 | 4 | 320×400，通栏大 S | 57% |
+| **[03 纵深渐进式](examples/wall-depth.html)** | 按纵向层次递进排列，营造空间纵深 | 层进、体系、过程归档 | 8 | 275×210，`rotateY(-25deg)` | 几乎不裁 |
+| **[04 不对称叶片式](examples/wall-fan.html)** | 以不对称弧形边缘连接，形成叶片效果 | 收束、汇总、收尾 | 4–5 | 318×420，一条遮罩 | 57% |
+| **[05 螺旋长卷式](examples/wall-coil.html)** | 七块沿一条带子盘绕，有起点与终点 | 行进、绕行 | 7 块（5–7 张图） | 最大 241×146、最小 87×53 | 竖格同 4，但最深的块只有 164 |
+| **[06 半圆扇面式](examples/wall-sec.html)** | 四片围绕半圆放射展开，扇骨即接缝 | 聚拢、围绕一个中心 | 4 | 扇片 320×449（径向厚 290） | ≈68%（扇片中段取景） |
+| **[07 弧形切幅式](examples/wall-crest.html)** | 只弯上缘，左低右高单向抬起 | 延伸、推移、地平线 | 4 | 竖片 320×440 | ≈48% |
+| **[08 矩阵网格式](examples/wall-grid.html)** | 5×3 十五格卷成一段圆柱面 | 秩序、整体、矩阵 | 15（5×3） | 202×132，居中 | 几乎不裁（格 3:2） |
+| **[09 折页长卷式](examples/wall-fold.html)** | 四片等宽梯形折成之字折屏 | 层次、展开、折页 | 4 | ≈348×404（等宽） | 51% |
+| **[10 弧幕连屏式](examples/wall-arc.html)** | 竖幅沿外弧连续排列，端片放大 | 环幕、连续、包围 | 4–5 | ≈320×404 | 51% |
+| **[11 弧幕连屏式（内弧）](examples/wall-arc-inner.html)** | 同 10，弧向反转、中段鼓起 | 聚焦、收拢 | 4 | 同 10 | 51% |
+| **[12 峰谷天际线式](examples/wall-sky.html)** | 九扇底边对齐，高度对称起伏，主塔压暗压轴 | 压轴、锚点、收束 | 9（7–9） | 端塔 300 → 谷 158–198，主塔满高 380 | 几乎不裁（竖幅 1:1.4–2.7） |
+| **[13 四季弧线式](examples/wall-tarc.html)** | 整页通栏贴边，整面贝塞尔弧：顶边连续上拱左低右高、底边反向缓抬，四栏左薄右厚（远小近大） | 时间、季节、行进 | 4 | ≈314×181–368（左薄右厚） | 裁切多（左右端各按弧收） |
+| **[14 弧形内凹式](examples/wall-conc.html)** | 三向出血：上缘内凹弧两侧舒展，下缘平直铺满页底、左右贴边 | 柔和收放、层次、分栏 | 3（3–5 栏） | ≈421×430（端栏）/≈421×330（中栏） | 端栏几乎不裁，中栏顶部收约两成 |
+| **[15 斜切折页式](examples/wall-tilt.html)** | 六扇竖幅顶边对齐，底边两段斜切向中央折脊收拢，中脊下漏斗托图注 | 展开、收拢、聚焦 | 6 | ≈185×310（六扇等宽，中脊 30px） | 竖幅优先（横图裁切约五成） |
+| **[16 双层弧带式](examples/wall-duet.html)** | 四栏要点下方，两排图片沿不同弧线起伏，拼成一条宽带。 | 指标对照 | 12 | 198×90–130 | 保留大部分 |
+| **[17 环幕中轴式](examples/wall-arena.html)** | 两侧各三行三列向内收拢，中间留出主题栏，底弧承接结论。 | 核心主张 | 18 | 140×100–140 | 略裁两侧 |
+| **[18 透视胶片式](examples/wall-film.html)** | 五栏摘要下方，胶片沿弧线伸向右侧，画格和齿孔同步缩小。 | 年度回顾 | 9 | 约130×80–150 | 近端裁两侧 |
+| **[19 扇环横带式](examples/wall-dial.html)** | 左侧四片扇环在右下方开口，横题带接出五幅并排小图。 | 分组展示 | 9 | 外径386、横格196×114 | 扇片取中景 |
+| **[20 旋叶双栏式](examples/wall-rotor.html)** | 旋心偏右下，三组图文旋叶由左上向右逐级缩小，左右两栏各列三项说明。 | 三项策略 | 3 | 近景 260×270，远景 156×130 | 主体居中 |
+| **[21 折脊时序式](examples/wall-timeline.html)** | 三幅竖排图片沿折脊接入时间表，右侧依次排四项、三项和两项。 | 阶段对比 | 3 | 220×132 | 略裁上下 |
+| **[22 斜架展片式](examples/wall-easel.html)** | 六幅图片并排立在斜架上，左端露出三角支脚，右端逐渐收窄。 | 作品陈列 | 6 | 约175×135–200 | 裁两侧 |
+| **[23 回环飘带式](examples/wall-loop.html)** | 五段波形图带在中央翻折，露出背面和被遮住的第六幅图。 | 连续叙事 | 6 | 约235×170 | 中段遮挡 |
+| **[24 五联弧窗式](examples/wall-windows.html)** | 上下两条弧线夹出五扇画窗，每扇下缘留一个短标题。 | 五个章节 | 5 | 约236×230–350 | 裁两侧 |
+| **[25 撕纸夹景式](examples/wall-torn.html)** | 左右各叠三幅图，两道斜向撕边围出中央纸面，容纳四项说明。 | 职责分解 | 6 | 约330×170 | 内侧斜裁 |
+| **[26 卷轴节点式](examples/wall-scroll.html)** | 四幅图沿卷轴展开，上缘起伏，下缘四个节点分别引出阶段说明。 | 项目历程 | 4 | 约285×140–300 | 上缘裁切 |
+| **[27 穿环箭头式](examples/wall-target.html)** | 四幅扇形图围成圆环，水平箭头穿过环心，四角分列过程说明。 | 案例复盘 | 4 | 外径458、内径226 | 扇片取中景 |
+| **[28 斜窗弧桥式](examples/wall-bridge.html)** | 五扇斜窗沿双弧上扬，中段收窄，右下方留出两组数字和四个标签。 | 关键指标 | 5 | 宽约238，中段高140 | 斜边避开主体 |
+| **[29 侧栏透视墙式](examples/wall-gallery.html)** | 左侧叠放说明页，右侧两行四列画格向右逐渐放大，底边带倒影。 | 分组对照 | 8 | 宽150–210 | 略裁两侧 |
+| **[30 滴叶环簇式](examples/wall-drops.html)** | 八片大小不同的水滴形小图环绕主图，左侧三段文字逐项解读。 | 主次关系 | 9 | 主图280×280 | 主体居中 |
+| **[31 经纬弧幕式](examples/wall-globe.html)** | 单幅全景沿上缘下凹，弧形经纬线向远处收拢，中央留出三项数据。 | 全景概览 | 1 | 通宽1188 | 上下裁切 |
+| **[32 时轴地台式](examples/wall-plaza.html)** | 五个节点沿时间轴上下交错，下方四排画格向前逐排放大。 | 历程总览 | 20 | 每排5格，高52–115 | 横幅优先 |
+| **[33 撕边年表式](examples/wall-ridge.html)** | 六个节点分列时间轴两侧，底部全景沿不规则撕纸边露出。 | 阶段回顾 | 1 | 通宽1188 | 主体放在下半部 |
+| **[34 胶片展台式](examples/wall-podium.html)** | 弯曲的胶片从双幅立画背后穿过，圆台正面承接主题。 | 重点作品 | 8 | 立画宽190–225 | 立画裁两侧 |
+| **[35 斜立胶卷式](examples/wall-reel.html)** | 四格胶卷斜贯整页右侧，上下出血，左侧留出正文和三个季节标签。 | 系列作品 | 4 | 414×199 | 首尾局部露出 |
+| **[36 内收四联式](examples/wall-cinema.html)** | 四格胶片上下对称内收，两端高、中间低，齿孔沿双弧排列。 | 横向并置 | 4 | 宽297，高185–290 | 中间裁上下 |
+| **[37 远近八格式](examples/wall-vanish.html)** | 八格胶片从左侧近景急剧收窄，越过转弯处后向右舒展。 | 空间纵深 | 8 | 宽34–510 | 窄格仅放色块 |
+| **[38 双轨夹题式](examples/wall-rails.html)** | 上下两条五格胶片平行排列，中间留出通栏标题与解读。 | 两组对比 | 10 | 约216×119 | 略裁上下 |
+| **[39 斜叠双轨式](examples/wall-splice.html)** | 上排五格胶片向右抬起，下排五格水平压住交叠处。 | 两组变化 | 10 | 约220×130 | 左上格下缘遮挡 |
+| **[40 回卷长片式](examples/wall-curl.html)** | 胶片从右上向左回卷，绕过折返点后向右下展开，近景遮住远景。 | 连续叙事 | 14 | 双排各6格、另2幅小图 | 转折处裁两侧 |
 
 - **横构图素材优先 3**（格子接近 3:2），1 次之；2 / 4 的竖格会裁掉约四成宽，更适合承担氛围。
   要保住整幅构图，就别进图墙，改照片卡或图文分栏。
