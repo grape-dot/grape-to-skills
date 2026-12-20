@@ -1,5 +1,0 @@
-interface:
-  display_name: "古建文博演示"
-  short_description: "用暖金古建与文化展陈版式生成可编辑的文博、非遗和科研汇报演示文稿"
-  brand_color: "#994008"
-  default_prompt: "使用 $heritage-ppt 为传统木构技艺传承项目制作一份可编辑的暖金色演示文稿。"
