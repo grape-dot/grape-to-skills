@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <title>图片墙 第 43 式 · 五图波浪串联式 · rice-paper-ppt 示例</title>
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+
+<body>
+  <div class="pbar"></div>
+  <div id="deck">
+
+    <section class="slide">
+      <div class="sh">
+        <div class="kick">图片墙 · 第 43 式</div>
+        <h1 class="stitle">五图波浪串联式</h1>
+      </div>
+      <div class="sb">
+        <svg class="wall-panel w-ribbon" viewBox="0 0 1188 512" role="img" aria-label="一条蜜桃色波浪带横贯画布，五张横图沿带上下交错贴挂，淡金色胶囊竖条与引线把 01–05 五组标签接到带上的节点。">
+          <defs>
+            <linearGradient id="rb-cap" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f0dcc2"/>
+              <stop offset=".18" stop-color="#fbf3e6"/>
+              <stop offset=".82" stop-color="#fbf3e6"/>
+              <stop offset="1" stop-color="#edd6b8"/>
+            </linearGradient>
+            <filter id="rb-sh" x="-15%" y="-25%" width="130%" height="160%">
+              <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#3a2c14" flood-opacity=".2"/>
+            </filter>
+            <path id="rb-band" d="M0 228 C11.7 224.2 48.3 209.3 70 205 C91.7 200.7 108.3 197.0 130 202 C151.7 207.0 176.7 224.5 200 235 C223.3 245.5 249.7 257.8 270 265 C290.3 272.2 300.3 276.8 322 278 C343.7 279.2 373.7 278.3 400 272 C426.3 265.7 453.3 251.2 480 240 C506.7 228.8 535.0 215.0 560 205 C585.0 195.0 606.7 186.2 630 180 C653.3 173.8 678.3 168.3 700 168 C721.7 167.7 740.0 170.7 760 178 C780.0 185.3 800.0 200.0 820 212 C840.0 224.0 861.7 236.3 880 250 C898.3 263.7 913.3 284.0 930 294 C946.7 304.0 963.3 309.7 980 310 C996.7 310.3 1011.7 304.0 1030 296 C1048.3 288.0 1071.7 272.7 1090 262 C1108.3 251.3 1123.7 238.0 1140 232 C1156.3 226.0 1180.0 227.0 1188 226"/>
+            <clipPath id="rr1"><rect x="46" y="188" width="160" height="118" rx="3"/></clipPath>
+            <clipPath id="rr2"><rect x="346" y="290" width="156" height="118" rx="3"/></clipPath>
+            <clipPath id="rr3"><rect x="516" y="176" width="156" height="118" rx="3"/></clipPath>
+            <clipPath id="rr4"><rect x="724" y="240" width="156" height="118" rx="3"/></clipPath>
+            <clipPath id="rr5"><rect x="968" y="206" width="172" height="118" rx="3"/></clipPath>
+          </defs>
+
+          <!-- 蜜桃色波浪带：软影 + 主体 + 内高光 -->
+          <use href="#rb-band" fill="none" stroke="#5a3d1e" stroke-width="26" opacity=".12" transform="translate(0 4)"/>
+          <use href="#rb-band" fill="none" stroke="#e8bf95" stroke-width="26"/>
+          <use href="#rb-band" fill="none" stroke="#f9e6cf" stroke-width="10" opacity=".92"/>
+
+          <!-- 五张横图（沿带上下错落，带从图后穿过） -->
+          <g filter="url(#rb-sh)">
+            <rect x="46" y="188" width="160" height="118" rx="3" fill="#fffdf7"/>
+            <rect x="346" y="290" width="156" height="118" rx="3" fill="#fffdf7"/>
+            <rect x="516" y="176" width="156" height="118" rx="3" fill="#fffdf7"/>
+            <rect x="724" y="240" width="156" height="118" rx="3" fill="#fffdf7"/>
+            <rect x="968" y="206" width="172" height="118" rx="3" fill="#fffdf7"/>
+          </g>
+          <image href="img/vg1.jpg" x="46" y="188" width="160" height="118" preserveAspectRatio="xMidYMid slice" clip-path="url(#rr1)"/>
+          <image href="img/vg2.jpg" x="346" y="290" width="156" height="118" preserveAspectRatio="xMidYMid slice" clip-path="url(#rr2)"/>
+          <image href="img/vg3.jpg" x="516" y="176" width="156" height="118" preserveAspectRatio="xMidYMid slice" clip-path="url(#rr3)"/>
+          <image href="img/vg4.jpg" x="724" y="240" width="156" height="118" preserveAspectRatio="xMidYMid slice" clip-path="url(#rr4)"/>
+          <image href="img/vg5.jpg" x="968" y="206" width="172" height="118" preserveAspectRatio="xMidYMid slice" clip-path="url(#rr5)"/>
+
+          <!-- 五条胶囊竖条 + 带节点引线 -->
+          <!-- 01（上）节点 x=30 y=218.1，胶囊 y 26–136 -->
+          <rect x="22" y="26" width="16" height="110" rx="8" fill="url(#rb-cap)"/>
+          <path d="M30 136 V218.1" stroke="#b58a52" stroke-width="1.6"/>
+          <circle cx="30" cy="218.1" r="3.6" fill="#b07a3c"/>
+          <circle cx="30" cy="136" r="2.6" fill="#b07a3c"/>
+          <!-- 03（上）节点 x=488 y=236.5，胶囊 y 26–136 -->
+          <rect x="480" y="26" width="16" height="110" rx="8" fill="url(#rb-cap)"/>
+          <path d="M488 136 V236.5" stroke="#b58a52" stroke-width="1.6"/>
+          <circle cx="488" cy="236.5" r="3.6" fill="#b07a3c"/>
+          <circle cx="488" cy="136" r="2.6" fill="#b07a3c"/>
+          <!-- 05（上）节点 x=944 y=298.5，胶囊 y 26–136 -->
+          <rect x="936" y="26" width="16" height="110" rx="8" fill="url(#rb-cap)"/>
+          <path d="M944 136 V298.5" stroke="#b58a52" stroke-width="1.6"/>
+          <circle cx="944" cy="298.5" r="3.6" fill="#b07a3c"/>
+          <circle cx="944" cy="136" r="2.6" fill="#b07a3c"/>
+          <!-- 02（下）节点 x=322 y=278，胶囊 y 386–486 -->
+          <rect x="314" y="386" width="16" height="100" rx="8" fill="url(#rb-cap)"/>
+          <path d="M322 278 V386" stroke="#b58a52" stroke-width="1.6"/>
+          <circle cx="322" cy="278" r="3.6" fill="#b07a3c"/>
+          <circle cx="322" cy="386" r="2.6" fill="#b07a3c"/>
+          <!-- 04（下）节点 x=700 y=168，胶囊 y 380–480 -->
+          <rect x="692" y="380" width="16" height="100" rx="8" fill="url(#rb-cap)"/>
+          <path d="M700 168 V380" stroke="#b58a52" stroke-width="1.6"/>
+          <circle cx="700" cy="168" r="3.6" fill="#b07a3c"/>
+          <circle cx="700" cy="380" r="2.6" fill="#b07a3c"/>
+
+          <!-- 五组标签：淡金大号水印 + 19px 深绿标题 + 15px 正文 -->
+          <g font-family="Bahnschrift, DIN Alternate, HarmonyOS Sans, sans-serif" font-size="46" font-weight="700" fill="#e2ceb0" opacity=".9">
+            <text x="50" y="62">01</text>
+            <text x="508" y="62">03</text>
+            <text x="964" y="62">05</text>
+            <text x="162" y="402">02</text>
+            <text x="496" y="398">04</text>
+          </g>
+          <g font-size="19" font-weight="700" fill="#2f4a38">
+            <text x="54" y="96">规模与动态调优</text>
+            <text x="512" y="96">精益化成本革命</text>
+            <text x="968" y="96">绿色低碳竞争力</text>
+            <text x="166" y="428">分层运营体系</text>
+            <text x="500" y="424">技术场景落地</text>
+          </g>
+          <g font-size="15" fill="#4b584f">
+            <text x="54" y="120">编制年度投放手册，</text>
+            <text x="54" y="140">按季度评估各区域</text>
+            <text x="54" y="160">投放结构与转化。</text>
+            <text x="512" y="120">压缩运输仓储环节，</text>
+            <text x="512" y="140">周转天数下降，</text>
+            <text x="512" y="160">异常响应提速。</text>
+            <text x="968" y="120">年度预算向节能改造</text>
+            <text x="968" y="140">倾斜，覆盖重点园区。</text>
+            <text x="166" y="450">客户按价值与规模</text>
+            <text x="166" y="470">分档管理，匹配</text>
+            <text x="166" y="490">差异化服务资源。</text>
+            <text x="500" y="446">看板覆盖下单到</text>
+            <text x="500" y="466">回收全流程，异常</text>
+            <text x="500" y="486">件当日闭环。</text>
+          </g>
+        </svg>
+      </div>
+      <div class="foot"><span>图片墙 · 第 43 式　五图波浪串联式</span><span>43 / 48</span></div>
+    </section>
+  </div>
+  <script src="../assets/deck.js"></script>
+</body>
+
+</html>

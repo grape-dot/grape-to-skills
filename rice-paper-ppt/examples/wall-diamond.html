@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <title>图片墙 第 47 式 · 七图菱形拼贴式 · rice-paper-ppt 示例</title>
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+
+<body>
+  <div class="pbar"></div>
+  <div id="deck">
+
+    <section class="slide">
+      <div class="sh">
+        <div class="kick">图片墙 · 第 47 式</div>
+        <h1 class="stitle">七图菱形拼贴式</h1>
+      </div>
+      <div class="sb">
+        <svg class="wall-panel w-diamond" viewBox="0 0 1188 512" role="img" aria-label="左侧标题、两条进度与四张金色数据卡，右侧七张照片旋转四十五度排成菱形拼贴，穿插浅色菱形块与线框。">
+          <defs>
+            <filter id="dsh" x="-30%" y="-30%" width="170%" height="170%">
+              <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#4a3a22" flood-opacity=".2"/>
+            </filter>
+            <linearGradient id="gld48" x2="1" y2="1">
+              <stop stop-color="#c9975c"/>
+              <stop offset="1" stop-color="#b47f45"/>
+            </linearGradient>
+            <linearGradient id="fade48" x2="1" y2="0">
+              <stop stop-color="#c9975c" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#c9975c" stop-opacity="0"/>
+            </linearGradient>
+            <clipPath id="dc"><rect x="-64" y="-64" width="128" height="128"/></clipPath>
+          </defs>
+
+          <!-- 背景装饰菱形 -->
+          <g transform="translate(1058,98) rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#efd9bb"/></g>
+          <g transform="translate(1068,268) rotate(45)"><rect x="-62" y="-62" width="124" height="124" fill="#dbe7d7"/></g>
+          <g transform="translate(430,372) rotate(45)"><rect x="-52" y="-52" width="104" height="104" fill="#efd9bb" opacity=".85"/></g>
+          <g transform="translate(440,418) rotate(45)"><rect x="-66" y="-66" width="132" height="132" fill="none" stroke="#c9b48c" stroke-width="2"/></g>
+
+          <!-- 七张菱形照片：2-3-2 -->
+          <g transform="translate(615,100)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg1.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(825,100)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg2.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(510,205)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg3.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(720,205)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg4.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(930,205)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg5.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(615,310)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg6.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+          <g transform="translate(825,310)" filter="url(#dsh)">
+            <g transform="rotate(45)"><rect x="-70" y="-70" width="140" height="140" fill="#fffdf6"/></g>
+            <g transform="rotate(45)" clip-path="url(#dc)"><image href="img/vg1.jpg" x="-64" y="-64" width="128" height="128" preserveAspectRatio="xMidYMid slice"/></g>
+          </g>
+
+          <!-- 左侧信息区 -->
+          <text x="4" y="52" font-size="30" font-weight="700" fill="#2f4a38">规模复制与动态调优</text>
+          <rect x="4" y="70" width="104" height="28" rx="14" fill="#2f4a38"/>
+          <text x="56" y="90" font-size="16" font-weight="700" text-anchor="middle" fill="#fffdf6">核心目标</text>
+          <text x="4" y="128" font-size="18" fill="#22302a">实现项目收益规模化</text>
+
+          <rect x="4" y="152" width="104" height="28" rx="14" fill="#2f4a38"/>
+          <text x="56" y="172" font-size="16" font-weight="700" text-anchor="middle" fill="#fffdf6">关键进度</text>
+          <text x="4" y="206" font-size="15.5" fill="#22302a">完成全国 15 省渠道部署，激活网点 800+；</text>
+          <text x="4" y="230" font-size="15.5" fill="#22302a">建立营销资源智能调度系统。</text>
+
+          <!-- 四张数据卡 -->
+          <rect x="4" y="254" width="182" height="88" rx="5" fill="url(#gld48)"/>
+          <rect x="198" y="254" width="182" height="88" rx="5" fill="url(#gld48)"/>
+          <rect x="4" y="352" width="182" height="88" rx="5" fill="url(#gld48)"/>
+          <rect x="198" y="352" width="182" height="88" rx="5" fill="url(#gld48)"/>
+
+          <g fill="#fffdf6" font-weight="700">
+            <text x="20" y="300" font-size="36">6</text>
+            <text x="50" y="300" font-size="16" font-weight="400">个</text>
+            <text x="214" y="300" font-size="36">12</text>
+            <text x="262" y="300" font-size="16" font-weight="400">个</text>
+            <text x="20" y="398" font-size="36">8</text>
+            <text x="50" y="398" font-size="16" font-weight="400">个</text>
+            <text x="214" y="398" font-size="36">7</text>
+            <text x="244" y="398" font-size="16" font-weight="400">个</text>
+          </g>
+          <g fill="#fdf6e8" font-size="15">
+            <text x="20" y="326">市场营销类</text>
+            <text x="214" y="326">产品研发类</text>
+            <text x="20" y="424">电商平台类</text>
+            <text x="214" y="424">其他工作</text>
+          </g>
+          <!-- 卡片图标 -->
+          <g fill="none" stroke="#fdf3e2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="146" y="270" width="26" height="22" rx="2"/><path d="M150 285 L156 278 L162 283 L168 275"/>
+            <rect x="342" y="268" width="26" height="24" rx="2"/><path d="M342 276 H368 M354 268 V292"/>
+            <circle cx="158" cy="384" r="12"/><path d="M153 384 L158 389 L164 380"/>
+            <rect x="344" y="368" width="24" height="24" rx="2"/><path d="M344 376 H368 M350 364 V372 M362 364 V372"/>
+          </g>
+          <rect x="4" y="470" width="260" height="3" fill="url(#fade48)"/>
+        </svg>
+      </div>
+      <div class="foot"><span>图片墙 · 第 47 式　七图菱形拼贴式</span><span>47 / 48</span></div>
+    </section>
+  </div>
+  <script src="../assets/deck.js"></script>
+</body>
+
+</html>

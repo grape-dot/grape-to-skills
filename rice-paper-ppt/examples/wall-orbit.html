@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <title>图片墙 第 41 式 · 九图轨道环绕式 · rice-paper-ppt 示例</title>
+  <link rel="stylesheet" href="../assets/theme.css">
+</head>
+
+<body>
+  <div class="pbar"></div>
+  <div id="deck">
+
+    <section class="slide">
+      <div class="sh">
+        <div class="kick">图片墙 · 第 41 式</div>
+        <h1 class="stitle">九图轨道环绕式</h1>
+      </div>
+      <div class="sb">
+        <svg class="wall-panel w-orbit" viewBox="0 0 1188 512" role="img" aria-label="中央玻璃塔楼被一圈橙色椭圆轨道环绕，九张带缩略图的白色卡片分列左右与底部，以虚线接到轨道节点。">
+          <defs>
+            <linearGradient id="or-ring" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0" stop-color="#e8934c"/>
+              <stop offset=".55" stop-color="#eeae6c"/>
+              <stop offset="1" stop-color="#f1bd83"/>
+            </linearGradient>
+            <linearGradient id="or-tower" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e6efea"/>
+              <stop offset=".55" stop-color="#cfdfd8"/>
+              <stop offset="1" stop-color="#b6cbc3"/>
+            </linearGradient>
+            <linearGradient id="or-tower2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e9f0ec" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#c6d7d0" stop-opacity=".7"/>
+            </linearGradient>
+            <linearGradient id="or-ic" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#e2a05c"/>
+              <stop offset="1" stop-color="#c57c38"/>
+            </linearGradient>
+            <filter id="or-sh" x="-15%" y="-25%" width="130%" height="160%">
+              <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#3a2c14" flood-opacity=".14"/>
+            </filter>
+            <clipPath id="oc1"><rect x="165" y="42" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc2"><rect x="67" y="141" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc3"><rect x="26" y="254" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc4"><rect x="67" y="366" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc5"><rect x="840" y="42" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc6"><rect x="899" y="158" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc7"><rect x="903" y="287" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc8"><rect x="406" y="396" width="84" height="56" rx="3"/></clipPath>
+            <clipPath id="oc9"><rect x="758" y="401" width="84" height="56" rx="3"/></clipPath>
+          </defs>
+
+          <!-- 背景玻璃副塔 + 中央主塔（淡青瓷水洗剪影，窗格低透明度） -->
+          <g opacity=".9">
+            <path d="M672 400 V232 C672 216 676 210 682 204 L742 204 C748 210 752 216 752 232 V400 Z" fill="url(#or-tower2)"/>
+            <g stroke="#f6faf8" stroke-width="1" opacity=".75">
+              <path d="M676 240 H748 M676 262 H748 M676 284 H748 M676 306 H748 M676 328 H748 M676 350 H748 M676 372 H748"/>
+              <path d="M690 206 V400 M708 206 V400 M726 206 V400"/>
+            </g>
+            <path d="M650 12 L652 15 L653 46 L660 50 L661 46 L666 46 C677 120 686 190 693 270 L702 388 L709 397 L591 397 L598 388 L607 270 C614 190 623 120 634 46 L639 46 L640 50 L647 46 L648 15 Z" fill="url(#or-tower)"/>
+            <g stroke="#f7fbf9" stroke-width="1" opacity=".65">
+              <path d="M636 96 H664 M631 130 H671 M627 170 H676 M622 214 H681 M617 258 H686 M611 302 H692 M604 344 H699 M598 378 H705"/>
+              <path d="M642 48 L620 395 M650 48 V395 M658 48 L680 395"/>
+            </g>
+            <path d="M647 2 L650 12 L650 16 L645 16 Z" fill="#9fb8ae"/>
+          </g>
+
+          <!-- 椭圆轨道 -->
+          <ellipse cx="644.5" cy="258.4" rx="266.5" ry="140.3" transform="rotate(-3 644.5 258.4)" fill="none" stroke="url(#or-ring)" stroke-width="15"/>
+
+          <!-- 轨道内的两个职能标签 -->
+          <g transform="translate(435,238)">
+            <path d="M4 26 V9 H13 V26 Z M15 26 V3 H25 V26 Z" fill="url(#or-ic)"/>
+            <path d="M7 12 h3 v2.6 h-3 z M7 17 h3 v2.6 h-3 z M18 6 h4 v2.6 h-4 z M18 11 h4 v2.6 h-4 z M18 16 h4 v2.6 h-4 z" fill="#fffdf7" opacity=".9"/>
+            <text x="31" y="21" font-size="21" font-weight="700" fill="#c07c3a" letter-spacing="1.5">技术整合</text>
+          </g>
+          <g transform="translate(696,150)">
+            <path d="M14 0 L27 10 H24 V24 H4 V10 H1 Z" fill="url(#or-ic)"/>
+            <path d="M12 22 V15 H16 V22 Z M17 22 V12 H20 V22 Z" fill="#fffdf7" opacity=".9"/>
+            <text x="-5" y="47" font-size="21" font-weight="700" fill="#c07c3a" letter-spacing="1.5">数据整合</text>
+          </g>
+
+          <!-- 轨道节点（9 个）与虚线引线 -->
+          <g fill="#e89752" stroke="#fffdf7" stroke-width="2.5">
+            <circle cx="474.9" cy="156.6" r="6.5"/>
+            <circle cx="402.1" cy="209.5" r="6.5"/>
+            <circle cx="378.3" cy="265.0" r="6.5"/>
+            <circle cx="396.9" cy="319.4" r="6.5"/>
+            <circle cx="707.0" cy="392.5" r="6.5"/>
+            <circle cx="814.1" cy="360.2" r="6.5"/>
+            <circle cx="904.5" cy="278.8" r="6.5"/>
+            <circle cx="889.4" cy="209.6" r="6.5"/>
+            <circle cx="843.7" cy="157.7" r="6.5"/>
+          </g>
+          <g fill="none" stroke="#d59c62" stroke-width="1.4" stroke-dasharray="4 4" stroke-linecap="round">
+            <path d="M474.9 156.6 C458 138 448 122 431 104"/>
+            <path d="M402.1 209.5 C382 201 354 190 331 178"/>
+            <path d="M378.3 265 C346 270 322 276 292 282"/>
+            <path d="M396.9 319.4 C382 344 354 362 331 378"/>
+            <path d="M707 392.5 L672 397"/>
+            <path d="M814.1 360.2 C806 374 790 386 772 395"/>
+            <path d="M904.5 278.8 L901 281"/>
+            <path d="M889.4 209.6 C890 196 890 182 891 170"/>
+            <path d="M843.7 157.7 C842 132 840 118 838 104"/>
+          </g>
+
+          <!-- 九张图文卡：84×56 缩略图 + 17px 标题 + 两行 15px 说明 -->
+          <g filter="url(#or-sh)">
+            <rect x="159" y="36" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="61" y="135" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="20" y="248" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="61" y="360" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="834" y="36" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="893" y="152" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="897" y="281" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="400" y="390" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+            <rect x="752" y="395" width="272" height="68" rx="5" fill="#fffdf7" stroke="#d8cdb8"/>
+          </g>
+          <g>
+            <image href="img/vg1.jpg" x="165" y="42" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc1)"/>
+            <image href="img/vg2.jpg" x="68" y="142" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc2)"/>
+            <image href="img/vg3.jpg" x="27" y="255" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc3)"/>
+            <image href="img/vg4.jpg" x="68" y="367" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc4)"/>
+            <image href="img/vg5.jpg" x="840" y="42" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc5)"/>
+            <image href="img/vg6.jpg" x="899" y="158" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc6)"/>
+            <image href="img/vg3.jpg" x="903" y="287" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc7)"/>
+            <image href="img/vg1.jpg" x="406" y="396" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc8)"/>
+            <image href="img/vg2.jpg" x="758" y="401" width="84" height="56" preserveAspectRatio="xMidYMid slice" clip-path="url(#oc9)"/>
+          </g>
+
+          <g font-size="17" font-weight="700" fill="#2f4a38">
+            <text x="259" y="61">合作品牌</text>
+            <text x="161" y="160">品质控制</text>
+            <text x="120" y="273">品牌效应</text>
+            <text x="161" y="385">企业资质</text>
+            <text x="934" y="61">门店经营</text>
+            <text x="993" y="177">售后服务</text>
+            <text x="997" y="306">按时交付</text>
+            <text x="500" y="415">项目复盘</text>
+            <text x="852" y="420">评估价值</text>
+          </g>
+          <g font-size="15" fill="#5b665d">
+            <text x="259" y="80">行业头部供应商</text>
+            <text x="259" y="97">长协锁价稳供</text>
+            <text x="161" y="179">三级质检覆盖</text>
+            <text x="161" y="196">全批次可追溯</text>
+            <text x="120" y="292">统一视觉话术</text>
+            <text x="120" y="309">门店形象一致</text>
+            <text x="161" y="404">认证奖项归档</text>
+            <text x="161" y="421">逐年备查可溯</text>
+            <text x="934" y="80">新品同步上架</text>
+            <text x="934" y="97">陈列标准统一</text>
+            <text x="993" y="196">免费打样上门</text>
+            <text x="993" y="213">四十八时响应</text>
+            <text x="997" y="325">多产线并行排</text>
+            <text x="997" y="342">交期缩短两成</text>
+            <text x="500" y="434">交付四十八时</text>
+            <text x="500" y="451">复盘问题清单</text>
+            <text x="852" y="439">周期成本纳入</text>
+            <text x="852" y="456">次年预算评估</text>
+          </g>
+        </svg>
+      </div>
+      <div class="foot"><span>图片墙 · 第 41 式　九图轨道环绕式</span><span>41 / 48</span></div>
+    </section>
+  </div>
+  <script src="../assets/deck.js"></script>
+</body>
+
+</html>

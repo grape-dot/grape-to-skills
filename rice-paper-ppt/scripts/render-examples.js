@@ -1,4 +1,4 @@
-// 一式一页：examples/wall-*.html（40 页）→ 同名 *.jpg（1280×720、q92；需 playwright-core + chromium）
+// 一式一页：examples/wall-*.html（48 页）→ 同名 *.jpg（1280×720、q92；需 playwright-core + chromium）
 // 环境变量（都可选）：CHROME_PATH 指浏览器；PW_CORE 指 playwright-core 模块路径
 const path = require("path");
 const fs = require("fs");
@@ -102,6 +102,14 @@ const pages = [
   "wall-rails",
   "wall-splice",
   "wall-curl",
+  "wall-orbit",
+  "wall-mosaic",
+  "wall-ribbon",
+  "wall-peaks",
+  "wall-ripple",
+  "wall-wings",
+  "wall-diamond",
+  "wall-meander",
 ];
 (async () => {
   const browser = await pw.chromium.launch({ executablePath: EXE });
